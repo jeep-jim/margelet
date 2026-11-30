@@ -1,17 +1,3845 @@
 {
   "countryCode": "eg",
-  "updatedAt": "2026-11-29T21:33:12.876Z",
-  "totalPosts": 110,
-  "chunks": [
+  "updatedAt": "2026-11-30T03:41:11.123Z",
+  "totalPosts": 81,
+  "chunks": 1,
+  "items": [
     {
-      "id": 1,
-      "path": "/feeds/eg/1.json",
-      "posts": 100
+      "id": 3355937452,
+      "postUrl": "https://t.me/w_of_programming/1854?single",
+      "source": {
+        "title": "The World Of Programming",
+        "handle": "w_of_programming",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/kKsHwX5Gv5rOO64qveXep2rneAUv_lLpgL0bv-1r1KsNzTT2Tzp_xqWZ2XDyHd9gGgpIW5CuYAzmvRXb2nYGGNZ02-xG-k1-x0zVb0dLDNuS4-tK2JVvvgvlEHR03TaZQG1FSnFNUnz6lRYe8LMgOCWSTKUXy7Gb9hClNgpbtdWDXcp6WcrGU7-wtjlnB_XnrCkxYycUsvnOls4lesNXw-OnePlYtza58dWe10E5g_zHbrlcbWEiRlh9nnqjRFuFrUAuq42W-bnSsWzPc3fy3yQmG8Ib-ud1bpgYxUBXrr39t0A9Hk31xlyBCnZM7Q4v-zZo714cuIFYLC9Xkw_8vA.jpg"
+      },
+      "sourceId": "eg:w_of_programming",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "🚀 أسئلة مقابلة Power BI مع الإجابات — الجزء 8\n\n☁️ Power BI Service ولوحات المعلومات والتطبيقات\n\n71. ما الفرق بين لوحة المعلومات (Dashboard) والتقرير (Report) في الخدمة؟\n\n- لوحة المعلومات: عرض من صفحة واحدة\n- التقرير: تحليل متعدد الصفحات\n\n- لوحة المعلومات: تُبنى باستخدام مرئيات مثبتة (Pinned Visuals)\n- التقرير: يُبنى في Power BI Desktop\n\n- لوحة المعلومات: تُستخدم لمراقبة مؤشرات الأداء الرئيسية\n- التقرير: يُستخدم للاستكشاف التفصيلي\n\n- لوحة المعلومات: يمكنها دمج مرئيات من مجموعات بيانات متعددة\n- التقرير: عادةً متصل بمجموعة بيانات واحدة\n\nمثال:\n- لوحة المعلومات ← نظرة عامة على مؤشرات الأداء الرئيسية للرئيس التنفيذي\n- التقرير ← تحليل مفصل للمبيعات\n\n👉 لوحات المعلومات تركز على الملخص، بينما التقارير تركز على التحليل.\n\n72. كيف تثبت المرئيات من تقرير إلى لوحة معلومات؟\n\nالخطوات:\n1. افتح التقرير في Power BI Service\n2. مرر المؤشر فوق المرئي\n3. انقر على أيقونة تثبيت المرئي (Pin Visual)\n4. اختر:\n   • لوحة معلومات موجودة\n   • لوحة معلومات جديدة\n5. احفظ\n\nالفوائد:\n✅ مراقبة مركزية لمؤشرات الأداء الرئيسية\n✅ دمج المرئيات من تقارير متعددة\n✅ تقارير تنفيذية أسهل\n\n👉 المرئيات المثبتة تصبح بلاطات في لوحة المعلومات.\n\n73. كيف تنظم لوحات المعلومات حسب الفريق أو الوظيفة التجارية؟\n\nالنهج الموصى به:\nأنشئ لوحات معلومات منفصلة لـ:\n• المبيعات\n• التسويق\n• التمويل\n• الموارد البشرية\n• العمليات\n\nأفضل الممارسات:\n✅ استخدم الوصول القائم على الأدوار\n✅ أنشئ مساحات عمل مخصصة\n✅ احتفظ بمؤشرات الأداء الرئيسية ذات الصلة بالجمهور\n✅ استخدم اصطلاحات تسمية متسقة\n\nمثال:\n- لوحة معلومات التمويل\n- لوحة معلومات المبيعات الإقليمية\n- لوحة معلومات الحملة التسويقية\n\n👉 لوحات المعلومات المركزة تحسن سهولة الاستخدام واتخاذ القرار.\n\n74. كيف تستخدم البلاطات (Tiles) وميزة Q&A وعروض الجوال؟\n\nالبلاطات (Tiles):\nمكونات لوحة المعلومات التي تمثل المرئيات أو مؤشرات الأداء الرئيسية.\n\nميزة Q&A:\nتتيح للمستخدمين طرح الأسئلة باستخدام اللغة الطبيعية.\n\nمثال:\n\"اعرض المبيعات حسب المنطقة لعام 2025\"\n\nعروض الجوال (Mobile Views):\nتخطيطات محسّنة للأجهزة المحمولة.\n\nالفوائد:\n✅ وصول أفضل\n✅ اكتشاف أسرع للرؤى\n✅ تقارير ملائمة للتنفيذيين\n\n👉 Q&A هي قدرة قوية لذكاء الأعمال الذاتي.\n\n75. كيف تنشئ لوحات معلومات تجيب على أسئلة تجارية محددة؟\n\nالنهج:\n1. فهم متطلبات الأعمال\n2. تحديد مؤشرات الأداء الرئيسية\n3. تصميم مرئيات تركز على المستخدم\n4. استخدام مبادئ سرد القصص\n5. تقليل الفوضى\n\nأمثلة على الأسئلة:\n- أي منطقة لديها أعلى إيرادات؟\n- لماذا انخفضت المبيعات؟\n- أي المنتجات تؤدي بشكل أفضل؟\n\nأفضل الممارسات:\n✅ اجعل لوحات المعلومات بسيطة\n✅ أبرز الرؤى القابلة للتنفيذ\n✅ استخدم الفلاتر و Drill-through\n\n👉 لوحة المعلومات الجيدة تحل مشكلات الأعمال، وليس فقط عرض المخططات.\n\n76. كيف تُعد التنبيهات والاشتراكات (Alerts & Subscriptions) للوحات المعلومات؟\n\nتنبيهات البيانات (Data Alerts):\nتُستخدم بشكل أساسي لمرئيات مؤشرات الأداء الرئيسية/البطاقات.\n\nالخطوات:\n1. افتح بلاطة لوحة المعلومات\n2. انقر على \"Manage Alerts\"\n3. حدد الشرط:\n   • أعلى من الحد\n   • أقل من الحد\n\nالاشتراكات (Subscriptions):\nترسل التقارير تلقائيًا عبر البريد الإلكتروني.\n\nالخطوات:\n1. افتح التقرير/لوحة المعلومات\n2. انقر على \"Subscribe\"\n3. اضبط التكرار والمستلمين\n\n👉 تساعد التنبيهات الفرق على الاستجابة بسرعة للتغييرات المهمة.\n\n77. كيف تستخدم Power BI Service لمشاركة لوحات المعلومات عبر URL أو التضمين؟\n\nالطرق:\n• مشاركة الرابط\n• نشر تطبيق (Publish App)\n• التضمين في مواقع الويب/التطبيقات\n• التكامل مع Microsoft Teams\n\nأنواع التضمين:\n• Secure Embed\n• Publish to Web\n• Power BI Embedded\n\nمهم: اتبع دائمًا سياسات الأمان قبل المشاركة العامة.\n\n👉 التحليلات المضمنة شائعة في تطبيقات SaaS.\n\n78. كيف تستخدم \"My Workspace\" مقابل مساحات عمل الفريق؟\n\n- My Workspace: للاستخدام الشخصي\n- مساحة عمل الفريق: للتعاون\n\n- My Workspace: للتطوير الفردي\n- مساحة عمل الفريق: لتقارير الفريق\n\n- My Workspace: مشاركة محدودة\n- مساحة عمل الفريق: مشاركة مؤسسية\n\n- My Workspace: غير مثالية للإنتاج\n- مساحة عمل الفريق: موصى بها للإنتاج\n\nأفضل الممارسات:\nاستخدم:\n- My Workspace ← للتعلم/الاختبار\n- مساحة عمل الفريق ← لنشر الإنتاج\n\n👉 يجب أن تتجنب مشاريع المؤسسات الاعتماد على مساحات العمل الشخصية.\n\nقناة مفيده للامن السيبراني  \nhttps://t.me/Ninja_404_x_Cyber",
+      "links": [
+        {
+          "label": "https://t.me/Ninja_404_x_Cyber",
+          "url": "https://t.me/Ninja_404_x_Cyber"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:32.883Z",
+      "expiresAt": "2026-12-02T03:09:32.883Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:32.883Z",
+      "tag": "space",
+      "tags": [
+        "space",
+        "science"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:32.883Z"
+      }
     },
     {
-      "id": 2,
-      "path": "/feeds/eg/2.json",
-      "posts": 10
+      "id": 2276158025,
+      "postUrl": "https://t.me/tradsempire/4929?single",
+      "source": {
+        "title": "Trade Empire",
+        "handle": "tradsempire",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/WNv5CW8a3OQxS8soxQV7aFC1nvd3-vWhFUcw_fR8U6al73eN24W-6Kk75BALTpd1vURH56Q7qvAeW1nTnUZWstV2SF-crAGip8Cjii_i4nhTx3LTx0Kz109uqsZEHghpSoF4sstnGtUbDX7PSUI0KograPektcKKG_H2sI5hKISvEqgv4ewBCE4IsN7H2-uyKAsBfzzylDsHEYL3cREnZ7-QbvfGSaG5Uz_u68nF3BdFjV5et5PXbjGMpo1IYFGaA-KDDb7H5KZ3LXVNg3CD4POCL3vQ8LbqbkR4DXZqHmCFa49rqlfiK7PbqluZJ5ihvOj9mqCRoFg-ZT6sVuG53A.jpg"
+      },
+      "sourceId": "eg:tradsempire",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "صفقاتنا الأسبوعين هدول قليله بسبب الانشغال الشديد بس الحمدالله بننزل صفقات سريعه مضمونه",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:32.150Z",
+      "expiresAt": "2026-12-02T03:09:32.150Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:32.150Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:32.150Z"
+      }
+    },
+    {
+      "id": 2237903015,
+      "postUrl": "https://t.me/summaryegypt/6164?single",
+      "source": {
+        "title": "Summary Egypt",
+        "handle": "summaryegypt",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/AD6kEVKxrf7YQ4tBf1yLV-RmdDtV2ZoLV9qZb_kKVJjHJqpAbOGhdWdGLWNDjSUcGZwIYBFy3Qi9YvYDYyYtnUW4X2H5SBMBBhWmwy1Q54uk0asZ3rLGWuZLSIc1je1W_DK6COcokuVhj_QsSHRN5tFS9p4mjLSsvbxo5IbPMrIEmKngUYT5TnDUPZZAty-LMRFS2X6moDB5_mXgqRmwSZJ7mHqOxZ0KNAZ96KFeinl1QZ08wuqOEkx9vkJqUBjAYj2f2dasKabjszZbxf_09b_zzyozj87eUPvWWKCbZP_k-YFheaZI44glQGuqx_oiuv49CHjiNHH0WBAgc9Vo0g.jpg"
+      },
+      "sourceId": "eg:summaryegypt",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "🔔 إيران تخترق ستارلينك الأمريكية وتضرب قواعد واشنطن في الخليج.. هل أصبحت السعودية في خطر؟ 📌 شــــــاهد الآن..👇 https://youtu.be/ITsEqJVTcOA   https://youtu.be/ITsEqJVTcOA",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:31.546Z",
+      "expiresAt": "2026-12-02T03:09:31.546Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:31.546Z",
+      "tag": "sports_all",
+      "tags": [
+        "sports_all",
+        "sports",
+        "sports_news"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:31.546Z"
+      }
+    },
+    {
+      "id": 2400479808,
+      "postUrl": "https://t.me/seedoss/762?single",
+      "source": {
+        "title": "SeedOSS • foss, privacy, gems.",
+        "handle": "seedoss",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/hx09opBwKTX0svl3vu-ZonEqWpUeKbNlGq_OkCzKfsRFUHHNYQQTczvOvX5eSqUTxfmzoMGB8MME33MeSaeULHmx1B0LUcGx2BaxB2W5to8s240lg0Jg_yTuKqZMUp3N8wpaxpPMv2JpowDTb5HjH0tRH8U5W8k_uIMmDHGJ0nBfc4wvs7UDNntY8kwvgA9LJZ2zIGPGF6B6-wlU00TvzDCU2leqDmPcADBZJFyGJ5xvKsLYnDUhl6BWWaOk4osfk_cibQGC_ZZtJv1QJ05ba3HH2tyWOKl65CmP5SOScYRerKP7KZ5qH28t8qkbNPY83Z6TEMI3_F5QzHccVFeIgQ.jpg"
+      },
+      "sourceId": "eg:seedoss",
+      "sourceCountryCode": "eg",
+      "contentType": "image",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/EC6VXINZlQ34IISWVEUaqy0JVNJEa7hiJpk2AnyMitrRcTofDQWE0xF-DmN-L5lwOsvUdpbjyjgl8iYKK5dribzEhi23vskz6Maw0SS6ht5vN1U4mtZn-_iglN9MA5fnFZPrAOI8fgu8N_SWImUGRtgVWrWiMGFtWu8qrP-gWknGlRr2R_dr30qKGyx1TcOOqNi8OHgLk9OUDl3nZFgmb9deXWYy329IjBeLc9M_HVjOXLzKKnr_YLirS7Wl3x3vPS_-0cwpiWhZSwdAL2c-T1DqEu-Su9Z3Q4j2iCjnMgFVFygfgI2yiDAl2RQ3mKvbTro0Nt0rOfG9s_3wPf3JBQ.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "Twig — Kotlin/Android\nPull a file from a restic backup on Android by browsing its snapshots as dated folders. Twig is a file manager that puts backups, local storage and network shares in the same tree, with two panes for copying between sources.\n✨ Why it's amazing\n🔗 Get it: GitHub | F-Droid\n📲 Screenshots\n📁 Source Code\n\n❤️ Sincerely: @SeedOSS",
+      "links": [
+        {
+          "label": "Why it's amazing",
+          "url": "https://t.me/emadclouds/1956"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dev2ex/twig/releases/latest"
+        },
+        {
+          "label": "F-Droid",
+          "url": "https://f-droid.org/packages/com.twig.app/"
+        },
+        {
+          "label": "Screenshots",
+          "url": "https://t.me/emadclouds/1959"
+        },
+        {
+          "label": "Source Code",
+          "url": "https://github.com/dev2ex/twig"
+        },
+        {
+          "label": "@SeedOSS",
+          "url": "https://t.me/SeedOSS"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:30.901Z",
+      "expiresAt": "2026-12-02T03:09:30.901Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:30.901Z",
+      "tag": "finance_investing",
+      "tags": [
+        "finance_investing",
+        "finance"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:30.901Z"
+      }
+    },
+    {
+      "id": 4045030828,
+      "postUrl": "https://t.me/rusembeg/11355?single",
+      "source": {
+        "title": "Russian Embassy in Egypt",
+        "handle": "rusembeg",
+        "verified": true,
+        "avatar": "https://cdn4.telesco.pe/file/t-iYNaDbcuaHNJP_XYbEHzdT-iiLzjcUCyyw6YjsWzX_L0rFEaHzP-iHb4JKjUrDeT0KNsHLfZCzelV5TKXMn7MTCisZQ3yuwLAVwEw7MVIDCTu5wU9ToN2AZ0BaqUU2sWf2LSerdg2AtfxA50YCtKlaJpVHbKvbmHZ3X33k6CWMwznO4jdt1HcgqFivw-kP6TuGmL30wyr0n820UwMBe5AHWQMxkSRJDD6EYNeWBzypo7o7wv8ltZcnGR4EJTE6epL-M_d4jjrcHQ_-zwDUzYhHUEg51lcshDOa8GjfuDkpcu-wb9_iTYb1dWBZH0_FjcRRhDYwvxKMC77Fffbvtw.jpg"
+      },
+      "sourceId": "eg:rusembeg",
+      "sourceCountryCode": "eg",
+      "contentType": "image",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/bS4YZd32S4v5azl1kCWsAgMiDryYAtr7dE-pinA6R7I0OYiLfCvFBswzSffq9SikaW6chLNfOVuHKfcc9cw3S9HGeQmjj-gWqFbm-4NhpIHSZc1y0aeTTk8iPLNEhP29d-zPinSLDPnJqZoHZp0RosRxhYczWkrYvczyXccTFTl0SKcOswWKYjEo46hJ5QVFTCEvUSFHD0lnk3wJbZ0zVRFjBa9OEI7s_HkKNJhKnCKVbyx03RQk1XVza6GYimVPGaU-0cwcNvoR8my7IkM4iUEa0dr0PtwZ9fqgoAd-ZjQdmESa1EJfnOUEeNQhj-nRjenPEXTZlSrB1aCtJnVB9g.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "🖼🖼🖼\nشهد البيت الروسي بالقاهرة، مساء الأربعاء 25 نوفمبر، العرض الأول للفيلم الوثائقي الجديد «البحث عن بيليبين»، من إنتاج قناة RT Arabic، بالتعاون مع سفارة روسيا الاتحادية لدى مصر\n\nhttps://russiatoday.ru/world/news/1714247-kair-film-rt-arabic\n\n🇪🇬🇷🇺\n#روسيا_مصر",
+      "links": [
+        {
+          "label": "https://russiatoday.ru/world/news/1714247-kair-film-rt-arabic",
+          "url": "https://russiatoday.ru/world/news/1714247-kair-film-rt-arabic"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:30.135Z",
+      "expiresAt": "2026-12-02T03:09:30.135Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:30.135Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:30.135Z"
+      }
+    },
+    {
+      "id": 2693773199,
+      "postUrl": "https://t.me/rassd/209783?single",
+      "source": {
+        "title": "رصد نابلس",
+        "handle": "rassd",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/TjDjuxxhmCCEjzqEEFR20s8C2nUrkIyVQRSxYw3RpNlg8vaUo42i-Ej13vJj7F7il4kd42F2MQqIaWMw0qQN5o3P0lv9CC0m_knXbCaor6PDkrICW1N_B-luJYi94buGqpuQT4RncdYDmsdejz11c8USP2rB7sLJDcrGfUMW3naCgO3Xf_uyIICxfPK0oN0MdRGTgUK9hkRToiRaCZOBjdQl-gvDpbEaICGZlc_w6luyoYod0vsGai0yBhryleRRp_MUuHSg2bYUxrdB1zzEDMda1pL-GS18jZog_tSWXPtjl0eZTKb6LlslQ45MfnPuRebJVoBT5SHetNtNILnxBA.jpg"
+      },
+      "sourceId": "eg:rassd",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "جماعة الفجر هم تاج الراس🙆🏼  \nمن كان من اهل الفجر يحكي الحمد لله🤲🏻",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:28.467Z",
+      "expiresAt": "2026-12-02T03:09:28.467Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:28.467Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:28.467Z"
+      }
+    },
+    {
+      "id": 2324020689,
+      "postUrl": "https://t.me/rafahbordernews/12046?single",
+      "source": {
+        "title": "🇪🇬 اخبار معبر رفح - رفح نيوز🇵🇸",
+        "handle": "rafahbordernews",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/fVdYqNHDjNSb15D8xmvltiQtB37clLLfVKNewkmM2v2HWBQ8DoQJytloD-zsmA5PMHimgZCOB0g5Cy9NRo0naFX1F45Py9IiIvluM-zUz4I7w_uUL5e3tip7cremTkXpGHrf_El5weebHYa-9me-BB2kB-4hangIBsG9Frjh2w4Fivq9FjWYizNR2-r9JjJ1ZVmVRbaQj1A-o3N_uMle5fNYkU9nRwUHOJK4BFuax-4YRxNbIRr8GDNL2CsKZh0J8eGFd2N7GEFX85MLeicJnIx6QjqDut11HtG-bvLQYtX-5oeD7bk3EcYWS9PQUjkNr0y5OW384RD5eAFct3HhyQ.jpg"
+      },
+      "sourceId": "eg:rafahbordernews",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "ملادينوف يرحب بتوقيع إسرائيل اتفاق “قوة الاستقرار الدولية” في غزة\n\nhttps://rafahnow.com/post/60823/maldonif-gaza/",
+      "links": [
+        {
+          "label": "https://rafahnow.com/post/60823/maldonif-gaza/",
+          "url": "https://rafahnow.com/post/60823/maldonif-gaza/"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:27.827Z",
+      "expiresAt": "2026-12-02T03:09:27.827Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:27.827Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:27.827Z"
+      }
+    },
+    {
+      "id": 599689295,
+      "postUrl": "https://t.me/ngmsr/20968?single",
+      "source": {
+        "title": "نجوم مصرية",
+        "handle": "ngmsr",
+        "verified": true,
+        "avatar": "https://cdn4.telesco.pe/file/WWrUabp50_eLpaFGWcOSbuodWBknj8CuzcYP3XNb_BcuSn7GSNRH-FT0Rot0Hye9Rj5B6vEPyoAiXfaTpZHyA-wrO7eY4xsSnnZiddmjd-5jDwwzED_fd5y5vdqtw79zaV44jQAcnawwmh4Ip67E-CslG5Yx8krxTHmF4aTyLaoBDTC-9q3UBCUPteNvGdR28x1ae1KErsQK3KbK_REd2jMTqKgq7uaWahrfjIYEc46qZfK6sY3zJ_WghGXWV4d_4Pk09iY1tRluVG2gjCc3XTYxSZJxCO49SDhF4D7gvZCGiM9WDIiNI-96QZYRybvIFN_VOPh-5Tg-Y_yAcj4IuQ.jpg"
+      },
+      "sourceId": "eg:ngmsr",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "📢 برنامج الأغذية العالمي (WFP) يعلن تحديثات جديدة على رابط التسجيل الذاتي في غزة ابتداءً من ديسمبر!  \n✅ لكل مستفيد حتى 4 مرات دخول شهرياً لتسجيل/تحديث بيانات الأسرة—واستخدامها يكون للحالات الضرورية فقط 👨‍👩‍👧‍👦🏠.  \n💡 إذا كانت بياناتكم صحيحة ومكتملة فلستم بحاجة للدخول لمجرد التحقق، وعدم الدخول لا يؤثر على الاستحقاق.  \n📞 عند أي مشكلة تواصلوا مع الخط الساخن 1800124126 أو أقرب مكتب مساعدة.  \n#WFP #غزة #التسجيل_الذاتي\n\nhttps://www.ngmisr.com/?p=3872555",
+      "links": [
+        {
+          "label": "https://www.ngmisr.com/?p=3872555",
+          "url": "https://www.ngmisr.com/?p=3872555"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:26.693Z",
+      "expiresAt": "2026-12-02T03:09:26.693Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:26.693Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:26.693Z"
+      }
+    },
+    {
+      "id": 3186279300,
+      "postUrl": "https://t.me/nanafrica/42664?single",
+      "source": {
+        "title": "‎أخبار شمال إفريقيا / Northern Africa News",
+        "handle": "nanafrica",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/YyrfJ83CbVlaxf3XewBXlYqLjFMuYpJFe9SfQViwbk0lt560jzb7UMVF2niMxFTYGFeDRF4m7fCaPPjjhUqcfUm6kQmeH2QEZKXU0OT5nxrrZe0aq79bbtzOCsAUFt3EjsrkTXITZ06pusJ-aowwrtPp63t47ykO_Pklsg8kNTFmPUgCOYBFU7TEZFVnSXX2Iii8ZE23D3tWmOEtZhBTOa8GFrr3o8AB6Ke-I91SFXB1nUND_zMZmvK5cG6MsqD9A4aU_Lz-bjqKsp5VoIq9xuYTnpXPItBHm4yAzpzP6yf5c-iy1fbPMJirzAzgrCOpsXkOUvJXsbmXxnF3Gz6Snw.jpg"
+      },
+      "sourceId": "eg:nanafrica",
+      "sourceCountryCode": "eg",
+      "contentType": "image",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/Xn4yE6ZN00T4I7tXe2xADNSCDoKonAwSRxgkxE0sz504qwq2Yd1sva6qdM4PWyRtfkqNBU7l4nKZoTmE5nkWlNPs6yKBtN7Av4yFskBsptD4OR5jdcjzRr8ynwmqbLhUItrICd44BLYEwSkbgUsOsBJcQ55zFWT3LfDg2GxedGF1ZoB1E0u1y741b2GIm1FGL6cTvClHa98ThP_v2HL3gwi14Kf0BEX3eS1NEuhH30s3M37TN2q4NOyS81y3yKYUPoZvClpGDrErib617E9XIBONd6VE8TS2Kz8K8K_aYV8AWZh0HBjUiScj0-JM4UTQODj-Bj080TLpMeGwtAFqAw.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "🗯 تحرير شقيقين عراقيين اختُطفا في ليبيا\n\nأعلن جهاز المخابرات العراقي، الأحد، تحرير شقيقين من محافظة واسط اختطفتهما جماعة إجرامية في ليبيا، وطالبت عائلتهما بمبالغ مالية مقابل إطلاق سراحهما.\n\nوأوضح الجهاز أن العملية نُفذت بالتنسيق مع السلطات الأمنية الليبية، مشيراً إلى نقل الشقيقين إلى السفارة العراقية تمهيداً لإعادتهما إلى بلادهما.\n\n#ليبيا #العراق",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:26.007Z",
+      "expiresAt": "2026-12-02T03:09:26.007Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:26.007Z",
+      "tag": "news_all",
+      "tags": [
+        "news_all",
+        "news"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:26.007Z"
+      }
+    },
+    {
+      "id": 3059386940,
+      "postUrl": "https://t.me/n1nnnn3/56?single",
+      "source": {
+        "title": "عبارات واستوريات بنات",
+        "handle": "n1nnnn3",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/vRWrcGT8aMano44KLmx6IwjBQiHFYjo9FnV09Yu9hy0NT_oVZsJZV4m23Whlrbf3XXYKJePu1n6zZj--zVV9lIW8rlmDJTG1Qz7cLxIaKA-uj66J_GwqjRv1jSJj3xZLnvG5uH_R-_QK5Vrz7N2SNueq52uI-Ial_qlvgZkF6cWS_Tncev5TZ4Mal_tw804iV4AuSJSg-MQUTVykB-XBbUReDR21obZ9lXFU5QS3PAGlLey-3zvWUeZVmjtl94p2TobmhaF17UZVVZ-1IX0TfY8aWCaisKhiKPGi4WN0Kthnwp7gn9LzSxHuorWTmeBk7xNb4fZV6-dBKewaWAykIA.jpg"
+      },
+      "sourceId": "eg:n1nnnn3",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "هنا تُولد الكلمات من رحم الشعور، نصوص تختصر المسافات وتبوح بما تعجز عنه الألسن. لمحبّي الكتابات الراقية والخواطر الدافئة، يسعدني انضمامكم اللقناة.\n🔗 [ اضغط هنا للانضمام اللقناة ]",
+      "links": [
+        {
+          "label": "اضغط هنا للانضمام اللقناة",
+          "url": "https://t.me/Ahmap123"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:25.325Z",
+      "expiresAt": "2026-12-02T03:09:25.325Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:25.325Z",
+      "tag": "telegram_all",
+      "tags": [
+        "telegram_all",
+        "telegram",
+        "telegram_bots"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:25.325Z"
+      }
+    },
+    {
+      "id": 811926269,
+      "postUrl": "https://t.me/mr_trading000/8401?single",
+      "source": {
+        "title": "𝗠𝗥 𝗧𝗥𝗔𝗗𝗜𝗡𝗚",
+        "handle": "mr_trading000",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/oVhe2BS0cFe9aiGC1fNP3SbGe8i7AI0SGw041u7HTWGl5dxjPXZ39TSnBJooKH-ATyKysoPD5YYAajLn2RhF27wof_74x-KkGPSY-yNCZKItuYx4lQjIADEZJDKnK8U7LpavrLBFKOHAxWJPwvqXMOK5Sx34aUS9Zj-MIZ5I-BU_eot-v31IcKHW94JSZYYVf9F5aqG0cWPKf-kLrDMnitm7GKYmgdzhwkrGwQzOm9oRE7e9iSSf2LBBzL8CfxSn8ovpE9EA_5oso_wYyuYtTjOaoYeVqD-BkHsIMjXK6pxUfsiC4Mevj3go8lXHou3xZxLT5pWszInDlY8kHqFbIQ.jpg"
+      },
+      "sourceId": "eg:mr_trading000",
+      "sourceCountryCode": "eg",
+      "contentType": "video",
+      "media": [
+        {
+          "id": "video-1",
+          "kind": "video",
+          "url": "https://cdn4.telesco.pe/file/f6608a1005.mp4?token=tTmPl0EoM_l4fPNk4lN-F6nH1Y6mY5vywxPT_Z6L1NQakbdpV54TmqeIUXS365VWQWTgCm7zxQAmlOuffpSx_CL6vwyqQUdExlIJU46JjNX8tq8rfXpHK4v8-DaxMLYA0Dzq9HaLtgmfBto6fjjw38ntw5BgT97TJXW2UVVN5YA8Kz6cafL5i1KjTuuA8EZuUREt2qT-UniN8bTYTN8rZnj5WdDCFuf0LAlj0oI4JV6U8JC_dcMLTKOo26dZt3nYL64fBE7Upa8JtSMcauYDeYpON2lxHN4xMGh5cJWMyO6W8yx_MOHvAgCKccM0G11ZljVvs53TvdRiaxJrEOTWBQ",
+          "poster": null,
+          "mimeType": "video/mp4"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:24.646Z",
+      "expiresAt": "2026-12-02T03:09:24.646Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:24.646Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:24.646Z"
+      }
+    },
+    {
+      "id": 2584952799,
+      "postUrl": "https://t.me/mi_raculos/1812?single",
+      "source": {
+        "title": "حلقات ميراكولوس | اخبار 🐞",
+        "handle": "mi_raculos",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/hndxj-JcYit5y8GCo1acbgYYhhO-gWTkQOjkymTQTuChx7QDgBjhCNk9Ci_rMEYa6pzJHb6dkbAdZXEyHUI9w6w66IdXQAXjTn0pzGFfxPWocSAf2y6r6S_pH-4kaB-05rlnmv_lapsOqASoIEGZohO4-2-hJBwM5JcrzLAdBCo_QFN0A4t0gDCjmV7qko439p9_4gEIK_p30GiZurX0zU30o9U3eyFHqH0KT4SlBZIw4q-t58KhQ-z4tD0vrSga0ESBLBM7EYTCuYqF1d0G4IK8Wl88ItA3ByWCQeJztSm3xokcSRBsZnRHQ3MMjxgbc2CDZ-1BVautz3zeDJhWcg.jpg"
+      },
+      "sourceId": "eg:mi_raculos",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "🚨 ملخص جديد - الحلقة 7 \"كاميلو\"❗️\n\n\"في عيد الآباء والأمهات في باريس، تصنع مارينيت مجوهرات خاصة لتوم وسابين. وفي الوقت نفسه، تسعى ناتالي يائسةً لإيجاد طريقة تضمن ألا يشعر أدريان بالحزن في هذا اليوم\".\n\n🗓 | موعد الاصدار : 5 ديسمبر❗️\n\n- • شاهد جميع الحلقات من هنا. \n- • القناة الاحتياطية.",
+      "links": [
+        {
+          "label": "شاهد جميع الحلقات من هنا.",
+          "url": "https://t.me/Miraculoous_Bot"
+        },
+        {
+          "label": "القناة الاحتياطية",
+          "url": "https://t.me/M_iraculousLR"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:23.988Z",
+      "expiresAt": "2026-12-02T03:09:23.988Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:23.988Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:23.988Z"
+      }
+    },
+    {
+      "id": 1518957373,
+      "postUrl": "https://t.me/medmannews/48054?single",
+      "source": {
+        "title": "Mediterranean Man",
+        "handle": "medmannews",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/frhZ6qcWIovQFYZ2ERrwBUZClwWgjWUU_YFpa59AOj30mgzq6b9tIgjy905AQpK7_SdM8SguSZ3EdCcVa6p8nJA-mOL3h6WCJM7d-7UuD4SV08im6tyiPpHH4g67sKd4ZexyRi0xRNkuD82qzjWKBhA-q-N_cx67z3ELWDoEere6EahNVdX8mFCkw7b2npIgN7X3yziHVOTMR2Md8DZMhnojaP8XJmaVDS3d_OIc71aVx55MkBTg1M6NfCU7iRuyPJkM3E7j1ewC6gAH2_6IFymwr9WeogVw7eZjoQRdRIEKQz-VaySv_loxmLjOgIEnXZTtzF4wmBCWHIO_wZj_CQ.jpg"
+      },
+      "sourceId": "eg:medmannews",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "⚡️🇪🇸 The centre-right in coalition with VOX has just won the elections in Spain. Vote counting is still underway, but both parties have already secured a parliamentary majority.\n\n@MedmanNews",
+      "links": [
+        {
+          "label": "@MedmanNews",
+          "url": "https://t.me/MedmanNews"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:23.248Z",
+      "expiresAt": "2026-12-02T03:09:23.248Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:23.248Z",
+      "tag": "politics_government",
+      "tags": [
+        "politics_government",
+        "politics"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:23.248Z"
+      }
+    },
+    {
+      "id": 16381723,
+      "postUrl": "https://t.me/mabowaged_eg/18832?single",
+      "source": {
+        "title": "تيم عبواجد للثغرات|العتاولة نت | free internet Egypt |free esim انترنت مجاني",
+        "handle": "mabowaged_eg",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/C1qNPKMDRNPPPLYvD8zjSd3kz4_EwEzwJQ8c0ptnW8SzgtE867RHOrUo-nT724LScVEwGYvhNV9KOQbnZE--tNSak3qWIasKU1qfTrZXS9KunTQI0ECG3Vs3Q3YdzwtzwOaGEXsNPPHWOx273ekL1q7dLDECV2jYpC1uMYKKlTI2cExdBOcOz_0Af6NRCFI6oE2y_dGMSDGx_s4ZiiiZEXQg8TLFYC6VtPCK4lzSQj4FF4ZDD8kqmgBKc2RS0UT4vhW5NFFepMvbFf5ctUKE7qI88sAjg65k6qYIUdKgp2m2jFoxGnawqbfBksRHEdxLZYvuHJ-Ct3M61M1QJ-RhVw.jpg"
+      },
+      "sourceId": "eg:mabowaged_eg",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "بوت بيجبلك 50ج كاش باك فودافون  لازم تكون مشترك ف انظمه فلكس دي  115او 175 او 345.     البووت👇  @ch_bro_bot",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:22.047Z",
+      "expiresAt": "2026-12-02T03:09:22.047Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:22.047Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:22.047Z"
+      }
+    },
+    {
+      "id": 3339698204,
+      "postUrl": "https://t.me/life_in_sharm/7060?single",
+      "source": {
+        "title": "ЛАЙФ ин ШАРМ☀️ Египет Шарм-эль-Шейх",
+        "handle": "life_in_sharm",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/Em6ciHQlHQt3kV9wetx19lj98xwWG0ByIOwBRH7Yg9oo38Qot0iQ7QRwab5KSFVfFQzUEr961QK2H11Iqm82PIclQpuv3hc1IVB0Xq3nCernzgZcd7WTOz0eNZe0aJRh-EcozSpr5rAxkKUYRIKX3f2esJOFsfZdI5uW7GL5RS7jIB4LpBc-bknxUFiLIRatlNp7boVejqUTPXa9vm5Iviwo8-snvmkKPZMiG4g1QD8rmixcITUivNmcTVq8ziDLCTlEJBvmEehMe2p3IozOiXwnHOyEVbqOC2VUGJFtcz6mmx_r6c3b8MQhS88Kf7K9OaQWz4XW02ejjQ6hPyY4vA.jpg"
+      },
+      "sourceId": "eg:life_in_sharm",
+      "sourceCountryCode": "eg",
+      "contentType": "gallery",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/Eg88hxiJz0PIOvfC8q4X2ufgcQcE6qmgaA37X9lwJ4jm8giIf4DtMIMhg-lLhpcAYxGj8_rY0ea1C3f6j_sXA83-QmWICZOMSQe3f-yy83uzwBlK2JESgtD6HPjhKfo0z1QZTJwNkl6Ykmf2X6kj05gmbosuVyMRcXbOniVPaAdk1WGm3rSJxv7mZE0e_eYpdE0F3qT8hAPWMfei2foTefvZCMnib79y64tkpGZ7KOy4LKMJbyp3egCFIp8lT-nYKX7u-KoOF0S4wWbM8QOWrwPfhtYF0pyjsSM0gwnNwIQWtcjac0LM-SGSz3bLkmgqtlFnrmeBiHR8sqdFRsMfxg.jpg"
+        },
+        {
+          "id": "image-2",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/XIi8P-j_I-rykWct0A5LBfRqRu94aSXiLZteJpTegZGaKemGwpiACMtYur6Am5bmagGIuPTYkScJexanqI91RPxiOitqw85xrMefpIsA7d5P2L-mhVigYYjKkXphrpw78qEpo6cG5Vsad_ioY_LKKbrHE7rT434yFNAK79ITfFko0KbSc0iTvY__63_ScM1SfZFCnfQWu2AQLxgINOn-PlCJoeTCoUZ9c5XWejSJiJ077pX1sS6SBkARViLRBKwfkMh1oiILGk1WLYM5E8SSsIPGWQPZdtVOIGvDCZnrpJpXJFEF5zeWdbKTYoXtU0XSg51U4uw8OCNtUVL1XP9EAQ.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "🏥 В Sinaiсlinic Hospital (Хадаба) запустили два пакета комплексного обследования со скидкой - общий чекап и женскую программу.\n\nДату окончания акции пока не сообщают.\n\nКомплексный медицинский чекап 1999 ф вместо 2750 ф:\n✓ Консультации: терапия и кардиология\n✓ Анализы: общий анализ крови (CBC), показатели почек (мочевина и креатинин), гликированный гемоглобин (HbA1c), печеночные ферменты (SGPT и SGOT), липидный профиль\n✓ Диагностика: рентген грудной клетки, УЗИ брюшной полости, ЭКГ\n\nЖенский чекап здоровья - 4500 ф вместо 6200 ф:\n✓ Консультации: гинекология и кардиология\n✓ Обследования: 3D-маммография, мазок на цитологию (Pap smear), УЗИ органов брюшной полости и малого таза\n✓ Анализы и диагностика: развернутые анализы крови, липидный профиль, ЭКГ (объем зависит от возраста и медицинской оценки)\n✓ Повторный прием врача для разбора результатов\n\nПрограммы действительны для египтян и резидентов (при предъявлении ID-карты).\n\n📲 WhatsApp +201281999938, англ язык \n\n📍Sinaiсlinic Hospital в Хадабе",
+      "links": [
+        {
+          "label": "Sinaiсlinic Hospital в Хадабе",
+          "url": "https://maps.app.goo.gl/JXUDTyDxxHkMryVp9"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:21.317Z",
+      "expiresAt": "2026-12-02T03:09:21.317Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:21.317Z",
+      "tag": "health_medicine",
+      "tags": [
+        "health_medicine",
+        "health",
+        "recipes",
+        "food"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:21.317Z"
+      }
+    },
+    {
+      "id": 1696765295,
+      "postUrl": "https://t.me/kero_875/84183?single",
+      "source": {
+        "title": "اسئله امتحانات مسابقات الجهاز المركزي للتنظيم والإدارة",
+        "handle": "kero_875",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/Sqw1RTWmSlwc5Ru34dXI2fb-_qA4i4EMOacJ_57DIjVt64-r_hZ_ODvWC5KgIN3Mwa0gZERwTJSAzlr8fPCYgYJtBVcWYNjRQyvNWjxcJp2N6kimYW07kctHozXZx1naXDBkcKXTDnOwSwgGv6lJPJifcXBB2MkYYn2aJTBEk0uDli5poFpne1LCjdc7CoQpFq_dfIHqGvSvuT-Si3l75KqCGkWce1FMphDa7LbzP8iPTgClu3GXYhBtZ923miSqi6PPgAhcFCYmLMd7N1147BPz6YR_MjKYGJ8Arj96dZFXmO8c9rQKRQel2hq9wfI_1J7YOgLYMo6heTxHrHtUzQ.jpg"
+      },
+      "sourceId": "eg:kero_875",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "❤️❤️ كل مسابقات الجهاز المركزي للتنظيم والإدارة 💥💥 \n 🟢 مسابقات الحصه ➡️\n\n🤔 مسابقات التربيه والتعليم\n🤔 مسابقات الازهر كله\n🤔 مسابقات الوظائف الإداريه\n\n🗣️ مسابقات الحصه 🗣️\n\nوكل المسابقات🎤🎤",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:20.041Z",
+      "expiresAt": "2026-12-02T03:09:20.041Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:20.041Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:20.041Z"
+      }
+    },
+    {
+      "id": 3085385096,
+      "postUrl": "https://t.me/hadath_now/33653?single",
+      "source": {
+        "title": "الحدث الان",
+        "handle": "hadath_now",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/H3ZjEk5Jv08Jxs55RoUMjpLMjVtmp6IhEq5VgpIxSPkawo6wAtmGBtebWLm4675k6qvGoime9Mm0RCbH5xPmd1VD8u4nZ9bK7QxfKLwZmh0fJLrB2eAQUKwJE7yjTou1rI2KP64pdsfr3oL6zc2uFKCmvTJoRTCaql01PpIMU_4_tKGYa9DZP8fxQnYUrgBJcw-1Xo8ecHZ0d2JvS5Xin9KMgYtFxBtqZuw_ioWk7ftRvUL66TfF8llL3mhBilou9jTTTRlfL2db4Skc_Meam4hmH7yLlKcMJV8RRbZD_1aPt-uEWlzmFfYgbKhbmoH5ENbiZYcONTsEE5NdMjDWuw.jpg"
+      },
+      "sourceId": "eg:hadath_now",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:19.180Z",
+      "expiresAt": "2026-12-02T03:09:19.180Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:19.180Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:19.180Z"
+      }
+    },
+    {
+      "id": 4025950789,
+      "postUrl": "https://t.me/eliitrade/10639?single",
+      "source": {
+        "title": "Eliitrade",
+        "handle": "eliitrade",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/hWWj1F5Zwdb7-hsOXIruatyw8wgF35-8tUdaMi9RqlE5qUJWD5oiM9iRy3Ih1sF3XlGITd6NZsjfzy8bsaSus6Vcy1EwCHZy4t4ZxtMMRALp0mQC9zXmx9tH3sXON6wZcA4jhRaZHeWnCYiQ9sVqp6DvHjrPr9YKFFZNUhmTO58HfwOBUbaHaIz0hkVMQ8Lkofk8YgLNkL0GmHdefprymV848dZwOQ7CujbrtIz9f6jiMG6gCuEo6TlVRPyyHv4SBCwGyMsVjrvPU7732Olpr9MFVBC3f4SfIGjr-eJ6pi37uAn6W8SsERGUAeRwE1V-prpu0AiTOsGk2JhwmfEGTw.jpg"
+      },
+      "sourceId": "eg:eliitrade",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "https://youtu.be/iT_e8rA4ctY?si=Z3CBSeCKn8Bm__ua\nالفلم الوثائقي \nشغل اعلى جوده واستخدم سماعات واتمنى اسمع رأيكم",
+      "links": [
+        {
+          "label": "https://youtu.be/iT_e8rA4ctY?si=Z3CBSeCKn8Bm__ua",
+          "url": "https://youtu.be/iT_e8rA4ctY?si=Z3CBSeCKn8Bm__ua"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:18.060Z",
+      "expiresAt": "2026-12-02T03:09:18.060Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:18.060Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:18.060Z"
+      }
+    },
+    {
+      "id": 2406246582,
+      "postUrl": "https://t.me/elhaj_1999/376?single",
+      "source": {
+        "title": "Pronostics",
+        "handle": "elhaj_1999",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/h86hY0W1bh9weKWusUYvTUryhz4ns4Wm4XclyzgPysn4T3aZyEKZUOyy2tbk9Sibgc4AsIJ43XDF6Qm52wjyt1GFOV8vRRLKNV2HD1C6ncIxQp3Mi4FJdrgyVCpgNRsdkpt2N_qgjbCiuEXuK6kMs6c-X-SypKri69-CcoNxdjC-CGtec_Bfk-pvGur2RSjEWcdKSR6PJL-lR8WIXj3XahpvwLskDHlLMkGShsTUFphLy5zLcIayxGBMGcpo3SCw3KEGXmR2vmSunuu9_RLkW2rSEs2wJT0f3Jx6O65wmigT-d8PnM9KGXDB0pwGaIYspd4EohsO1UK7CyAokwp8jw.jpg"
+      },
+      "sourceId": "eg:elhaj_1999",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:17.415Z",
+      "expiresAt": "2026-12-02T03:09:17.415Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:17.415Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:17.415Z"
+      }
+    },
+    {
+      "id": 1588887563,
+      "postUrl": "https://t.me/cartondisney1/1225?single",
+      "source": {
+        "title": "افلام مسلسلات كرتون ديزني بالمصري",
+        "handle": "cartondisney1",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/YtP8me3oK58_2sAia3M30sLPFBN6g9zPlzPeqZOVEgG-UPyCOlkCQPKrsBgMmAYchxUaL1boOdSDOS01csn8f8pBpOG9TQVdzmo63y6aSYcySQ4k2VWUIf0lbSmSgmx1HkPcL3ydj5qXL3xuASvZBdG7Qszy7qlX16FdxhU3g2Ul17mvJgfaJ_O4SKd51_lB5P0Bhg7LQg9Croh483S615drtzCfS15ejj7mGNdwaHa-t8E4q0p9XLeh6ORw09Fklw9yAhaTM5z-LXdSr7fevwmvvFGmjOHu88A2UvYxoUWohPw1BUI1ai2Be4r08VtFIOZ_5ZU2JKLf0yOmCk3E7w.jpg"
+      },
+      "sourceId": "eg:cartondisney1",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "كومنت بطلبك ❤\n\nابحث الاول في القناة عنه يمكن موجود",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:16.113Z",
+      "expiresAt": "2026-12-02T03:09:16.113Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:16.113Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:16.113Z"
+      }
+    },
+    {
+      "id": 2106063235,
+      "postUrl": "https://t.me/agnabeyainfo_media/6430?single",
+      "source": {
+        "title": "Агнабея.info",
+        "handle": "agnabeyainfo_media",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/Q0SrdFbSmyqfKXck-Qw3PmGw-o893MmxXuTWWBIs0wEXj3NIfzl0uZFj4e7WO2CX1zVMBQbyfVa977iwCfYYX3U9JkDUToTPpl14axTgcH76oSE_zYHlH-AYuThZ6M9v-REfAeMy6kmrAahEMBFXOoU9f7bCWr372cySP-z8HMgHrzgSTi5Q4ltCxkSW3pOBD9Cs040tAsd75JPo0Uhe1FXSDWIlCsObNWml045VVO7Pg8tBh2wcrM2JX86MtxGPytPGxsL6H11vjfoVpLuey3cJP-U3dw-OrjmnFX6JqVDLK3E1nzti9xRk9FtucCEDC62mJ6xGvJf33WF4i2O7gw.jpg"
+      },
+      "sourceId": "eg:agnabeyainfo_media",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:15.466Z",
+      "expiresAt": "2026-12-02T03:09:15.466Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:15.466Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:15.466Z"
+      }
+    },
+    {
+      "id": 2541020659,
+      "postUrl": "https://t.me/naf3_ch/3261?single",
+      "source": {
+        "title": "🌴 نفع & استنفع Ch",
+        "handle": "naf3_ch",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/fPAiBA4AEjOI_xvmkphsiS14HcaRrBBw0Did1o02rtUKURN6h-IGUZseM_aW2HPEsbknv5ZQcBxJn-sEHkZ6mm1rMXgdeeAzfu1O0u38VyncP4ABnyvCt7U9MrV7kAW0CijHF-ByLsuxrL9OreeyfUIldEimqPQEfwv-sNgg4_Uk7amSWiK7zjWLGgTDqTDctncrEGM7NoI4rlGc1fyqEiNF1P35tlY9hqOS87RSr88jvuwzNdVLVwEgKVV3LytGEqCnK3-C7UVfVT-2ZkL5mfVfMiuCU0W6QX7ultdwQfGnWDWcQuTCWNz0pL2mmULta2tJf2miEcJQ1e-SrtmUYA.jpg"
+      },
+      "sourceId": "eg:naf3_ch",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "&rlm;﴿ أَنِّي مَسَّنِيَ الضُّرُّ وَأَنْتَ أَرْحَمُ الرَّاحِمِينَ ﴾",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:14.493Z",
+      "expiresAt": "2026-12-02T03:09:14.493Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:14.493Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:14.493Z"
+      }
+    },
+    {
+      "id": 3527352231,
+      "postUrl": "https://t.me/deals_trackers/23110?single",
+      "source": {
+        "title": "ملك الخصومات - Deals King",
+        "handle": "deals_trackers",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/ZOq79l_TRX331FXZ7DZKlsbMvsroVG3bNg0L9YG5xBU51ECFSeXiYLK_XTlD0jUCIP1SOQOg5fp3t-bZymBP45JlqLWo79ezjJKYCJ60i9CXxFE3JXHs5XSokHB1_Ire6kn43vHd4jMtPqzWiRtfD2Jpu937_0nRqQdaduIkmmKiq-Y6x1nMZLBgbAyVetF4kDMqr7zRjDDSKOCx4E3xwSL5tSfs7AVvegz-18jxSFksQg2ybClRzdcnT7826cJknr6634NvwL1tcbm2jseafhXQW1xcLdgiGwIn5wLYZQjJOcjGOLvAMqv1QZd1MpD_HfBI_3d9cTnWbTx_eMLr9Q.jpg"
+      },
+      "sourceId": "eg:deals_trackers",
+      "sourceCountryCode": "eg",
+      "contentType": "image",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/qGX_DIu-gjZcURw3KL2coh7ZE0HyA2KY-YjNJBDOC3EYbD637h9UuhD7VWkGRTHjPqlDbd_NTML7f1jxVeYwzr-6XnUIRCD87Y46VlgtSJa_T9V4xOBLI_aQW0LFNPdQimG1i3Sl3vAdAi_P11RlrSvYxcWS64eTIONwJcSop7P1vRF7GGG4hsOL2NT9MnDTUWK2zcaI8UDvsfpfbOg0nZsNDM4j9Py8JKv3RQhTsMZAoIoEuNKAAAvsrQ0LFysPfW-x7j8Kg9QWceZsFFYlxxCwM91vgR0Le5Hd-TQ_xzvvvyVuUnjpxNY-Qunwt5bD9yVPCG4RcROme-OIzEl4bQ.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "ابل آيفون 17 Pro Max (256 جيجابايت) - برتقالي كوني مع خاصية Face ID | مدفوع الضريبة | ضمان رسمي لمدة سنتين\nبـ 89,500 جنيه \nhttps://link.amazon/B0dJTbETi",
+      "links": [
+        {
+          "label": "https://link.amazon/B0dJTbETi",
+          "url": "https://link.amazon/B0dJTbETi"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:13.667Z",
+      "expiresAt": "2026-12-02T03:09:13.667Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:13.667Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:13.667Z"
+      }
+    },
+    {
+      "id": 3981415619,
+      "postUrl": "https://t.me/w_of_programming/1853?single",
+      "source": {
+        "title": "The World Of Programming",
+        "handle": "w_of_programming",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/kKsHwX5Gv5rOO64qveXep2rneAUv_lLpgL0bv-1r1KsNzTT2Tzp_xqWZ2XDyHd9gGgpIW5CuYAzmvRXb2nYGGNZ02-xG-k1-x0zVb0dLDNuS4-tK2JVvvgvlEHR03TaZQG1FSnFNUnz6lRYe8LMgOCWSTKUXy7Gb9hClNgpbtdWDXcp6WcrGU7-wtjlnB_XnrCkxYycUsvnOls4lesNXw-OnePlYtza58dWe10E5g_zHbrlcbWEiRlh9nnqjRFuFrUAuq42W-bnSsWzPc3fy3yQmG8Ib-ud1bpgYxUBXrr39t0A9Hk31xlyBCnZM7Q4v-zZo714cuIFYLC9Xkw_8vA.jpg"
+      },
+      "sourceId": "eg:w_of_programming",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "🚀 أسئلة مقابلة Power BI مع الإجابات — الجزء الأول\n\n🧠 أساسيات ومفاهيم Power BI\n\n1. ما هو Microsoft Power BI وما الغرض الرئيسي من استخدامه؟\nMicrosoft Power BI هو أداة ذكاء أعمال (BI) وتصور بيانات طورتها Microsoft.\n\nيُستخدم بشكل رئيسي لـ:\n• ربط البيانات من مصادر متعددة\n• تنظيف البيانات وتحويلها\n• إنشاء لوحات معلومات وتقارير تفاعلية\n• تحليل أداء الأعمال\n• مشاركة الرؤى مع الفرق والإدارة\n\nتستخدم الشركات Power BI لاتخاذ قرارات مبنية على البيانات باستخدام رؤى فورية وتحليلات مرئية.\n\n2. ما الفرق بين Power BI Desktop و Service و Mobile؟\n- Power BI Desktop: يُستخدم لإنشاء التقارير ونماذج البيانات ولوحات المعلومات على الكمبيوتر\n- Power BI Service: منصة سحابية تُستخدم للنشر والمشاركة والتعاون وجدولة التحديثات\n- Power BI Mobile: تطبيق جوال لعرض لوحات المعلومات والتقارير على الهواتف/الأجهزة اللوحية\n\n👉 Desktop = التطوير\n👉 Service = المشاركة والتعاون\n👉 Mobile = العرض من أي مكان\n\n3. ما هي مساحة عمل Power BI (Workspace) وكيف تستخدمها؟\nمساحة العمل هي بيئة تعاونية في Power BI Service حيث تعمل الفرق معًا على التقارير ومجموعات البيانات ولوحات المعلومات.\n\nتُستخدم لـ:\n• تخزين التقارير ولوحات المعلومات\n• إدارة أذونات الوصول\n• التعاون مع أعضاء الفريق\n• نشر التطبيقات لمستخدمي الأعمال\n\nأدوار مساحة العمل الشائعة:\n• Admin (مسؤول)\n• Member (عضو)\n• Contributor (مساهم)\n• Viewer (مشاهد)\n\n4. ما هو Dataset و Report و Dashboard في Power BI؟\n- Dataset: مجموعة بيانات مستوردة أو متصلة من المصادر\n- Report: تحليل مرئي متعدد الصفحات يُنشأ من مجموعة بيانات\n- Dashboard: عرض ملخص من صفحة واحدة يحتوي على مرئيات مهمة من التقارير\n\n👉 مجموعة بيانات واحدة يمكنها إنشاء تقارير متعددة.\n👉 لوحة معلومات واحدة يمكنها احتواء مرئيات من تقارير متعددة.\n\n5. ما الفرق بين \"Connect\" و \"Import\" و \"DirectQuery\" و \"Live Connection\"؟\n- Import: يتم نسخ البيانات إلى ذاكرة Power BI لأداء سريع\n- DirectQuery: تبقى البيانات في قاعدة بيانات المصدر وتُجرى الاستعلامات في الوقت الفعلي\n- Live Connection: اتصال مباشر بمصادر مثل SSAS دون تخزين البيانات\n- Connect: مصطلح عام لربط Power BI بمصدر بيانات\n\nالفرق الرئيسي:\n- Import = أسرع لكن يستهلك الذاكرة\n- DirectQuery = فوري لكن أبطأ\n- Live Connection = اتصال بنموذج دلالي مؤسسي\n\n6. كيف تنشر تقريرًا من Power BI Desktop إلى Power BI Service؟\nالخطوات:\n1. افتح التقرير في Power BI Desktop\n2. انقر على \"Publish\" من الشريط الرئيسي\n3. سجّل الدخول إلى حساب Power BI\n4. اختر مساحة العمل\n5. انقر على \"Publish\"\n\nبعد النشر:\n• تصبح التقارير متاحة في Power BI Service\n• يمكن إنشاء لوحات المعلومات\n• تصبح المشاركة وجدولة التحديث ممكنة\n\n7. ما دور Power BI في مؤسسة قائمة على البيانات؟\nيساعد Power BI المؤسسات على:\n• مراقبة مؤشرات الأداء الرئيسية في الوقت الفعلي\n• تتبع أداء الأعمال\n• تحديد الاتجاهات والأنماط\n• تحسين اتخاذ القرار\n• تقليل التقارير اليدوية\n\nيحوّل البيانات الخام إلى رؤى ذات معنى من خلال تصورات تفاعلية ولوحات معلومات.\n\nمثال:\n• تتبع المبيعات\n• تحليلات العملاء\n• التقارير المالية\n• مراقبة المخزون\n\n8. ما هو ذكاء الأعمال الذاتي (Self-service BI) وكيف يدعمه Power BI؟\nذكاء الأعمال الذاتي يعني أن مستخدمي الأعمال يمكنهم إنشاء التقارير وتحليل البيانات دون الاعتماد الكبير على فرق تقنية المعلومات.\n\nيدعم Power BI ذلك عبر:\n• توفير مرئيات بالسحب والإفلات\n• السماح باتصالات بيانات سهلة\n• تقديم أسئلة وأجوبة باللغة الطبيعية\n• تمكين مشاركة التقارير والتعاون\n• دعم التحليلات منخفضة الكود/بدون كود\n\nيزيد هذا من السرعة والمرونة وكفاءة اتخاذ القرار.\n\n9. كيف تشارك تقريرًا أو لوحة معلومات مع الزملاء؟\nيمكنك مشاركة التقارير باستخدام:\n• المشاركة المباشرة من Power BI Service\n• الوصول إلى مساحة العمل\n• نشر التطبيقات\n• روابط التضمين\n• التكامل مع Microsoft Teams\n\nالخطوات:\n1. افتح التقرير/لوحة المعلومات في Power BI Service\n2. انقر على \"Share\"\n3. أدخل عناوين البريد الإلكتروني\n4. اضبط الأذونات\n5. أرسل رابط الوصول\n\n👉 يحتاج المستخدمون عادةً إلى وصول Power BI Pro ما لم تستخدم سعة Premium.\n\nقناة مفيده للامن السيبراني  \nhttps://t.me/Ninja_404_x_Cyber",
+      "links": [
+        {
+          "label": "https://t.me/Ninja_404_x_Cyber",
+          "url": "https://t.me/Ninja_404_x_Cyber"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:32.883Z",
+      "expiresAt": "2026-12-02T03:09:32.883Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:32.883Z",
+      "tag": "space",
+      "tags": [
+        "space",
+        "science"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:32.883Z"
+      }
+    },
+    {
+      "id": 2390830088,
+      "postUrl": "https://t.me/tradsempire/4928?single",
+      "source": {
+        "title": "Trade Empire",
+        "handle": "tradsempire",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/WNv5CW8a3OQxS8soxQV7aFC1nvd3-vWhFUcw_fR8U6al73eN24W-6Kk75BALTpd1vURH56Q7qvAeW1nTnUZWstV2SF-crAGip8Cjii_i4nhTx3LTx0Kz109uqsZEHghpSoF4sstnGtUbDX7PSUI0KograPektcKKG_H2sI5hKISvEqgv4ewBCE4IsN7H2-uyKAsBfzzylDsHEYL3cREnZ7-QbvfGSaG5Uz_u68nF3BdFjV5et5PXbjGMpo1IYFGaA-KDDb7H5KZ3LXVNg3CD4POCL3vQ8LbqbkR4DXZqHmCFa49rqlfiK7PbqluZJ5ihvOj9mqCRoFg-ZT6sVuG53A.jpg"
+      },
+      "sourceId": "eg:tradsempire",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "مبروك عليكم الهدف",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:32.150Z",
+      "expiresAt": "2026-12-02T03:09:32.150Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:32.150Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:32.150Z"
+      }
+    },
+    {
+      "id": 2875229320,
+      "postUrl": "https://t.me/summaryegypt/6163?single",
+      "source": {
+        "title": "Summary Egypt",
+        "handle": "summaryegypt",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/AD6kEVKxrf7YQ4tBf1yLV-RmdDtV2ZoLV9qZb_kKVJjHJqpAbOGhdWdGLWNDjSUcGZwIYBFy3Qi9YvYDYyYtnUW4X2H5SBMBBhWmwy1Q54uk0asZ3rLGWuZLSIc1je1W_DK6COcokuVhj_QsSHRN5tFS9p4mjLSsvbxo5IbPMrIEmKngUYT5TnDUPZZAty-LMRFS2X6moDB5_mXgqRmwSZJ7mHqOxZ0KNAZ96KFeinl1QZ08wuqOEkx9vkJqUBjAYj2f2dasKabjszZbxf_09b_zzyozj87eUPvWWKCbZP_k-YFheaZI44glQGuqx_oiuv49CHjiNHH0WBAgc9Vo0g.jpg"
+      },
+      "sourceId": "eg:summaryegypt",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "🔔 إيران تخترق ستارلينك الأمريكية وتضرب قواعد واشنطن في الخليج.. هل أصبحت السعودية في خطر؟\n📌 شــــــاهد الآن..👇\nhttps://youtu.be/ITsEqJVTcOA \n\nhttps://youtu.be/ITsEqJVTcOA",
+      "links": [
+        {
+          "label": "https://youtu.be/ITsEqJVTcOA",
+          "url": "https://youtu.be/ITsEqJVTcOA"
+        },
+        {
+          "label": "https://youtu.be/ITsEqJVTcOA",
+          "url": "https://youtu.be/ITsEqJVTcOA"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:31.546Z",
+      "expiresAt": "2026-12-02T03:09:31.546Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:31.546Z",
+      "tag": "sports_all",
+      "tags": [
+        "sports_all",
+        "sports",
+        "sports_news"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:31.546Z"
+      }
+    },
+    {
+      "id": 1242650659,
+      "postUrl": "https://t.me/seedoss/761?single",
+      "source": {
+        "title": "SeedOSS • foss, privacy, gems.",
+        "handle": "seedoss",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/hx09opBwKTX0svl3vu-ZonEqWpUeKbNlGq_OkCzKfsRFUHHNYQQTczvOvX5eSqUTxfmzoMGB8MME33MeSaeULHmx1B0LUcGx2BaxB2W5to8s240lg0Jg_yTuKqZMUp3N8wpaxpPMv2JpowDTb5HjH0tRH8U5W8k_uIMmDHGJ0nBfc4wvs7UDNntY8kwvgA9LJZ2zIGPGF6B6-wlU00TvzDCU2leqDmPcADBZJFyGJ5xvKsLYnDUhl6BWWaOk4osfk_cibQGC_ZZtJv1QJ05ba3HH2tyWOKl65CmP5SOScYRerKP7KZ5qH28t8qkbNPY83Z6TEMI3_F5QzHccVFeIgQ.jpg"
+      },
+      "sourceId": "eg:seedoss",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:30.901Z",
+      "expiresAt": "2026-12-02T03:09:30.901Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:30.901Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:30.901Z"
+      }
+    },
+    {
+      "id": 3231278685,
+      "postUrl": "https://t.me/rusembeg/11354?single",
+      "source": {
+        "title": "Russian Embassy in Egypt",
+        "handle": "rusembeg",
+        "verified": true,
+        "avatar": "https://cdn4.telesco.pe/file/t-iYNaDbcuaHNJP_XYbEHzdT-iiLzjcUCyyw6YjsWzX_L0rFEaHzP-iHb4JKjUrDeT0KNsHLfZCzelV5TKXMn7MTCisZQ3yuwLAVwEw7MVIDCTu5wU9ToN2AZ0BaqUU2sWf2LSerdg2AtfxA50YCtKlaJpVHbKvbmHZ3X33k6CWMwznO4jdt1HcgqFivw-kP6TuGmL30wyr0n820UwMBe5AHWQMxkSRJDD6EYNeWBzypo7o7wv8ltZcnGR4EJTE6epL-M_d4jjrcHQ_-zwDUzYhHUEg51lcshDOa8GjfuDkpcu-wb9_iTYb1dWBZH0_FjcRRhDYwvxKMC77Fffbvtw.jpg"
+      },
+      "sourceId": "eg:rusembeg",
+      "sourceCountryCode": "eg",
+      "contentType": "image",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/hbraHAHVty965Sr8MRhDtcWcd_HGwkYdVk6iH6jwTRauuo68mW9ss0B3RKgk6naryoaOhMhKNMgTBLHO5MLc5qIOQUirg2qupw4JL6AQWx1o1iFCJsNiktusyolVyeJehgFPcPHyJanz_BoMnCfOeU6Wdfpf8VwZh2fKs8Yd7k2WMKCkk0NNL0qi7EwTv9V1vS5BuCq8D-8KZnBgWmbBQO1J9_zOemDX2rpI4orMwU_Bsv-RlQDpM78q8C5B_QWzAAAv_UAweuuelfXXk143CZPA2rCGjxj6txhdYSaSwXKQg5qE9uuuJ5b4aYVJz9QpT71b4ULCfnTp6aJTbn7X8g.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "تلقينا ببالغ الأسى نبأ انفجار سيارة محملة بالموارد البترولية على الطريق الدائري في منطقة الوراق بمحافظة الجيزة، وهو الحادث الذي أسفر عن وفاة أكثر من ٣٠ شخصاً وإصابة ما يزيد عن ٢٠ آخرين. \n\nنعرب عن خالص تعازينا لأسر الضحايا وذويهم، ونتمنى الشفاء العاجل لجميع المصابين.",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:30.135Z",
+      "expiresAt": "2026-12-02T03:09:30.135Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:30.135Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:30.135Z"
+      }
+    },
+    {
+      "id": 3262785846,
+      "postUrl": "https://t.me/rassd/209782?single",
+      "source": {
+        "title": "رصد نابلس",
+        "handle": "rassd",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/TjDjuxxhmCCEjzqEEFR20s8C2nUrkIyVQRSxYw3RpNlg8vaUo42i-Ej13vJj7F7il4kd42F2MQqIaWMw0qQN5o3P0lv9CC0m_knXbCaor6PDkrICW1N_B-luJYi94buGqpuQT4RncdYDmsdejz11c8USP2rB7sLJDcrGfUMW3naCgO3Xf_uyIICxfPK0oN0MdRGTgUK9hkRToiRaCZOBjdQl-gvDpbEaICGZlc_w6luyoYod0vsGai0yBhryleRRp_MUuHSg2bYUxrdB1zzEDMda1pL-GS18jZog_tSWXPtjl0eZTKb6LlslQ45MfnPuRebJVoBT5SHetNtNILnxBA.jpg"
+      },
+      "sourceId": "eg:rassd",
+      "sourceCountryCode": "eg",
+      "contentType": "video",
+      "media": [
+        {
+          "id": "video-1",
+          "kind": "video",
+          "url": "https://cdn4.telesco.pe/file/003242a4b3.mp4?token=JMOqO4QguDgXCPMXHm0ojQbCnfDXWsD1ohi5z_rqH7MCsugWWlVreuPQTO-9xfpLi896YscxmbsiwOBpefL77l3a1_uVA1U5FV2zWGKb4UtoPsL4pcrDTfIebftHTJWtvsj7y6CNGZb_-q8E9g9ru-gHb7HbnWrJ7WHidm5K6JRTk13wGOkmAvwdnzOdUe9HbFJrxW7xq2d1LJpdhKxZgEopmSYUmm7U3YQfWb5JhUn9uZl4MekuEz4S0F1q0tQYX39ZyBZyUmogSfyO8RR74RUiigy_9YEDf7wsMPNcxy03uUFcsc1bCKXg1cMbEFPYpLZdmfgJrKqNoi97IILulA",
+          "poster": null,
+          "mimeType": "video/mp4"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "😊 🔴 فيديو| جانب من الخراب والدمار الذي خلفته قوات الاحتلال عقب مداهمة أحد المنازل خلال اقتحام قرية كفر قليل شرق #نابلس.",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:28.467Z",
+      "expiresAt": "2026-12-02T03:09:28.467Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:28.467Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:28.467Z"
+      }
+    },
+    {
+      "id": 2389564826,
+      "postUrl": "https://t.me/rafahbordernews/12045?single",
+      "source": {
+        "title": "🇪🇬 اخبار معبر رفح - رفح نيوز🇵🇸",
+        "handle": "rafahbordernews",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/fVdYqNHDjNSb15D8xmvltiQtB37clLLfVKNewkmM2v2HWBQ8DoQJytloD-zsmA5PMHimgZCOB0g5Cy9NRo0naFX1F45Py9IiIvluM-zUz4I7w_uUL5e3tip7cremTkXpGHrf_El5weebHYa-9me-BB2kB-4hangIBsG9Frjh2w4Fivq9FjWYizNR2-r9JjJ1ZVmVRbaQj1A-o3N_uMle5fNYkU9nRwUHOJK4BFuax-4YRxNbIRr8GDNL2CsKZh0J8eGFd2N7GEFX85MLeicJnIx6QjqDut11HtG-bvLQYtX-5oeD7bk3EcYWS9PQUjkNr0y5OW384RD5eAFct3HhyQ.jpg"
+      },
+      "sourceId": "eg:rafahbordernews",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "الهلال الأحمر الفلسطيني يشارك في إجلاء 22 مريضًا ويستقبل 47 عائدًا إلى قطاع غزة\n\nhttps://rafahnow.com/post/60820/helel-falstini/",
+      "links": [
+        {
+          "label": "https://rafahnow.com/post/60820/helel-falstini/",
+          "url": "https://rafahnow.com/post/60820/helel-falstini/"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:27.827Z",
+      "expiresAt": "2026-12-02T03:09:27.827Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:27.827Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:27.827Z"
+      }
+    },
+    {
+      "id": 4209248920,
+      "postUrl": "https://t.me/ngmsr/20967?single",
+      "source": {
+        "title": "نجوم مصرية",
+        "handle": "ngmsr",
+        "verified": true,
+        "avatar": "https://cdn4.telesco.pe/file/WWrUabp50_eLpaFGWcOSbuodWBknj8CuzcYP3XNb_BcuSn7GSNRH-FT0Rot0Hye9Rj5B6vEPyoAiXfaTpZHyA-wrO7eY4xsSnnZiddmjd-5jDwwzED_fd5y5vdqtw79zaV44jQAcnawwmh4Ip67E-CslG5Yx8krxTHmF4aTyLaoBDTC-9q3UBCUPteNvGdR28x1ae1KErsQK3KbK_REd2jMTqKgq7uaWahrfjIYEc46qZfK6sY3zJ_WghGXWV4d_4Pk09iY1tRluVG2gjCc3XTYxSZJxCO49SDhF4D7gvZCGiM9WDIiNI-96QZYRybvIFN_VOPh-5Tg-Y_yAcj4IuQ.jpg"
+      },
+      "sourceId": "eg:ngmsr",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "صناعة المحتوى مش بس أرقام مشاهدة—هي أفكار مختلفة تترك أثر حقيقي في جمهورك ✨  \nابدأ باختيار فكرة قوية وحدد جمهورك، وقدّمها بأسلوب بسيط وجذاب يناسب كل منصة 🎯  \nالاستمرارية + التطوير = بناء قاعدة جماهيرية، ومع كل تفاعل خليك بتتعلم وتطور بدون ما تفقد هويتك 💡  \nخلّ الابتكار شعارك وتجنب التقليد؛ التميز الحقيقي بيطلع من أسلوبك ورؤيتك الخاصة 🚀  \nأنا مرتضى محمد مستمر في تقديم قيمة جديدة وترسيخ بصمتي على السوشيال! 🤝  \n#صناعة_المحتوى #تسويق_رقمي #إبداع\n\nhttps://www.ngmisr.com/?p=3872549",
+      "links": [
+        {
+          "label": "https://www.ngmisr.com/?p=3872549",
+          "url": "https://www.ngmisr.com/?p=3872549"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:26.693Z",
+      "expiresAt": "2026-12-02T03:09:26.693Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:26.693Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:26.693Z"
+      }
+    },
+    {
+      "id": 4287455163,
+      "postUrl": "https://t.me/nanafrica/42663?single",
+      "source": {
+        "title": "‎أخبار شمال إفريقيا / Northern Africa News",
+        "handle": "nanafrica",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/YyrfJ83CbVlaxf3XewBXlYqLjFMuYpJFe9SfQViwbk0lt560jzb7UMVF2niMxFTYGFeDRF4m7fCaPPjjhUqcfUm6kQmeH2QEZKXU0OT5nxrrZe0aq79bbtzOCsAUFt3EjsrkTXITZ06pusJ-aowwrtPp63t47ykO_Pklsg8kNTFmPUgCOYBFU7TEZFVnSXX2Iii8ZE23D3tWmOEtZhBTOa8GFrr3o8AB6Ke-I91SFXB1nUND_zMZmvK5cG6MsqD9A4aU_Lz-bjqKsp5VoIq9xuYTnpXPItBHm4yAzpzP6yf5c-iy1fbPMJirzAzgrCOpsXkOUvJXsbmXxnF3Gz6Snw.jpg"
+      },
+      "sourceId": "eg:nanafrica",
+      "sourceCountryCode": "eg",
+      "contentType": "image",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/Z_mluuvdm6YvkQiNLuQeHDSjvr43TZf_Nuli7ZuOoPZkJw-zW2qTUpYM82ONhcKhgxxnXBMzPkUyKb_Y3izzF2310axCS_WPh1mjN2T_pqXPw76_pL5wEit_ikV8Yf5WoiIwY59gis4JxprjYDCWc7RZX_sopEc88U-6F4TDkC_sIHYYyHxyZ4wBPiJq13Ie9AsaYNfa-v4P96PaeqxDPKParY7Bdp1v40zCXtMeGcchZBQYzVtGFV96c8i97T1xG7WcvePB85BNLyYTsTEz-bA2V7n_uKjiHkaqD8T-xZrNl86xXNuzO7dbeCgEsuAp3VGwZR1IRnMRl0QGNvV4VQ.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "🗯 تقرير: تونس الثالثة عالمياً في زيادة الوزن بين الأطفال دون الخامسة\n\nصنّف تقرير \"كيدز رايتس\" لعام 2026 تونس في المرتبة الثالثة عالمياً من حيث انتشار زيادة الوزن بين الأطفال دون الخامسة، بنسبة بلغت 17.5%.\n\nوأشار التقرير إلى تراجع تونس في مؤشر حقوق الأطفال، وتسجيل ارتفاع بنسبة 44% في معدل ولادات المراهقات بين 15 و19 عاماً.\n\n#تونس",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:26.007Z",
+      "expiresAt": "2026-12-02T03:09:26.007Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:26.007Z",
+      "tag": "news_all",
+      "tags": [
+        "news_all",
+        "news"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:26.007Z"
+      }
+    },
+    {
+      "id": 644522255,
+      "postUrl": "https://t.me/n1nnnn3/55?single",
+      "source": {
+        "title": "عبارات واستوريات بنات",
+        "handle": "n1nnnn3",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/vRWrcGT8aMano44KLmx6IwjBQiHFYjo9FnV09Yu9hy0NT_oVZsJZV4m23Whlrbf3XXYKJePu1n6zZj--zVV9lIW8rlmDJTG1Qz7cLxIaKA-uj66J_GwqjRv1jSJj3xZLnvG5uH_R-_QK5Vrz7N2SNueq52uI-Ial_qlvgZkF6cWS_Tncev5TZ4Mal_tw804iV4AuSJSg-MQUTVykB-XBbUReDR21obZ9lXFU5QS3PAGlLey-3zvWUeZVmjtl94p2TobmhaF17UZVVZ-1IX0TfY8aWCaisKhiKPGi4WN0Kthnwp7gn9LzSxHuorWTmeBk7xNb4fZV6-dBKewaWAykIA.jpg"
+      },
+      "sourceId": "eg:n1nnnn3",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "- لكَ الحَمدُ يا الله فَإنَّ عَطَايَاكَ حِينَ تَأتِي ، تَأتِي جَزِيلةً .🎀🎀🎀",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:25.325Z",
+      "expiresAt": "2026-12-02T03:09:25.325Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:25.325Z",
+      "tag": "telegram_all",
+      "tags": [
+        "telegram_all",
+        "telegram",
+        "telegram_bots"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:25.325Z"
+      }
+    },
+    {
+      "id": 837193036,
+      "postUrl": "https://t.me/mr_trading000/8400?single",
+      "source": {
+        "title": "𝗠𝗥 𝗧𝗥𝗔𝗗𝗜𝗡𝗚",
+        "handle": "mr_trading000",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/oVhe2BS0cFe9aiGC1fNP3SbGe8i7AI0SGw041u7HTWGl5dxjPXZ39TSnBJooKH-ATyKysoPD5YYAajLn2RhF27wof_74x-KkGPSY-yNCZKItuYx4lQjIADEZJDKnK8U7LpavrLBFKOHAxWJPwvqXMOK5Sx34aUS9Zj-MIZ5I-BU_eot-v31IcKHW94JSZYYVf9F5aqG0cWPKf-kLrDMnitm7GKYmgdzhwkrGwQzOm9oRE7e9iSSf2LBBzL8CfxSn8ovpE9EA_5oso_wYyuYtTjOaoYeVqD-BkHsIMjXK6pxUfsiC4Mevj3go8lXHou3xZxLT5pWszInDlY8kHqFbIQ.jpg"
+      },
+      "sourceId": "eg:mr_trading000",
+      "sourceCountryCode": "eg",
+      "contentType": "image",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/nktMni5UiOtfqd_8Zir0lAMwskyYHFexoO7WASufTecKidYjjXsuTdwFZzcepqIAaqhKAXjeEsj1p0Lws3rQgt1mpcVoBQQQBPw_uH7n-erRHZ6BWsg8WfGJY7P6jCQNpzoGw_h_rJtxgqPnIEvTl6RnUQMoyTWHw_sSxYzfngsItJXwHHyqqKxccQ5mCZdLgJuwPQWRwvYucjKIorqc0IL1d3nY96WQFCG_9zgA4FQS_2HpdGOOe3LPb_siKFV3Ikk9Ez3O_6l-B0EJBj2UnYUyCvIwYM85XHpAH7n-sotMzERcShhyta0ADTxQkO-3r2rmZqcuuBsp9_VTzh_hXg.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:24.646Z",
+      "expiresAt": "2026-12-02T03:09:24.646Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:24.646Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:24.646Z"
+      }
+    },
+    {
+      "id": 1110612108,
+      "postUrl": "https://t.me/mi_raculos/1811?single",
+      "source": {
+        "title": "حلقات ميراكولوس | اخبار 🐞",
+        "handle": "mi_raculos",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/hndxj-JcYit5y8GCo1acbgYYhhO-gWTkQOjkymTQTuChx7QDgBjhCNk9Ci_rMEYa6pzJHb6dkbAdZXEyHUI9w6w66IdXQAXjTn0pzGFfxPWocSAf2y6r6S_pH-4kaB-05rlnmv_lapsOqASoIEGZohO4-2-hJBwM5JcrzLAdBCo_QFN0A4t0gDCjmV7qko439p9_4gEIK_p30GiZurX0zU30o9U3eyFHqH0KT4SlBZIw4q-t58KhQ-z4tD0vrSga0ESBLBM7EYTCuYqF1d0G4IK8Wl88ItA3ByWCQeJztSm3xokcSRBsZnRHQ3MMjxgbc2CDZ-1BVautz3zeDJhWcg.jpg"
+      },
+      "sourceId": "eg:mi_raculos",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "• لطلب اعلانات وترويج : @m_edoq",
+      "links": [
+        {
+          "label": "@m_edoq",
+          "url": "https://t.me/m_edoq"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:23.988Z",
+      "expiresAt": "2026-12-02T03:09:23.988Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:23.988Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:23.988Z"
+      }
+    },
+    {
+      "id": 1253313738,
+      "postUrl": "https://t.me/medmannews/48053?single",
+      "source": {
+        "title": "Mediterranean Man",
+        "handle": "medmannews",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/frhZ6qcWIovQFYZ2ERrwBUZClwWgjWUU_YFpa59AOj30mgzq6b9tIgjy905AQpK7_SdM8SguSZ3EdCcVa6p8nJA-mOL3h6WCJM7d-7UuD4SV08im6tyiPpHH4g67sKd4ZexyRi0xRNkuD82qzjWKBhA-q-N_cx67z3ELWDoEere6EahNVdX8mFCkw7b2npIgN7X3yziHVOTMR2Md8DZMhnojaP8XJmaVDS3d_OIc71aVx55MkBTg1M6NfCU7iRuyPJkM3E7j1ewC6gAH2_6IFymwr9WeogVw7eZjoQRdRIEKQz-VaySv_loxmLjOgIEnXZTtzF4wmBCWHIO_wZj_CQ.jpg"
+      },
+      "sourceId": "eg:medmannews",
+      "sourceCountryCode": "eg",
+      "contentType": "image",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/qDI6O-O8fj95zAo358NkYWRq7_WMyqfTDmSu3Wl9vbozU6lUwr0y0JtYzPcwtpy8XWvREdi4MMcR4oMLizvKqehgLkrEYuisbcFpECjm1I7EmpLiUC9fx_3cYtlnggekDHT50JAt_q3R85jHAkAjD3s548sOShckYHJv2W00trJ6T8OwTjdJQcrDompSDYGSlrqne1rjltC_KYteVbmEuoVV3u-a1CnM4R0ug8U1ABSJ9SpXu6hNnJTKb0mecgPLtylI1WbKRYVowkaasyeTTYnBGKjhb2jTNusJY79hESEypq6VRLurpdmEdpBU_DgwEBN0sVJSI38_W2grx6miPg.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "🇪🇸📊 In Spain, polls conducted over the past week are now being published, during which, under Spanish electoral law, polls cannot be published.\n\nThey show the People's Party at 34%, PSOE at 29%, and VOX at 17%.\n\nIn addition, the right-wing bloc PP + VOX has between 173 and 182 seats, which does not determine a parliamentary majority for the right, but suggests that this is the most likely option.\n\nThe majority is 176 seats in parliament.",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:23.248Z",
+      "expiresAt": "2026-12-02T03:09:23.248Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:23.248Z",
+      "tag": "politics_government",
+      "tags": [
+        "politics_government",
+        "politics"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:23.248Z"
+      }
+    },
+    {
+      "id": 3506161752,
+      "postUrl": "https://t.me/mabowaged_eg/18831?single",
+      "source": {
+        "title": "تيم عبواجد للثغرات|العتاولة نت | free internet Egypt |free esim انترنت مجاني",
+        "handle": "mabowaged_eg",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/C1qNPKMDRNPPPLYvD8zjSd3kz4_EwEzwJQ8c0ptnW8SzgtE867RHOrUo-nT724LScVEwGYvhNV9KOQbnZE--tNSak3qWIasKU1qfTrZXS9KunTQI0ECG3Vs3Q3YdzwtzwOaGEXsNPPHWOx273ekL1q7dLDECV2jYpC1uMYKKlTI2cExdBOcOz_0Af6NRCFI6oE2y_dGMSDGx_s4ZiiiZEXQg8TLFYC6VtPCK4lzSQj4FF4ZDD8kqmgBKc2RS0UT4vhW5NFFepMvbFf5ctUKE7qI88sAjg65k6qYIUdKgp2m2jFoxGnawqbfBksRHEdxLZYvuHJ-Ct3M61M1QJ-RhVw.jpg"
+      },
+      "sourceId": "eg:mabowaged_eg",
+      "sourceCountryCode": "eg",
+      "contentType": "image",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/qnNXdwC55OVUnkwdaKQprJhixorajTLhFO-vGk_QCntdjHqhLG5YgViTyVGUwVhgY0nDiRz5E1d39iSwWKF81Jrc8ndmP3QXOcv63Jj7M2tSk5NDuSbJ5mDJLgXm6St848TIhXbTe9Xr2Ni5D5PGwZtCulIQIFk5znGHP2g5zFzvjHkR5S5KAxs9eUkGFMO28HvGndXeJTphUduAqZ2nyuKz3V02ra0XBIWzwSPnmeqEhxn0ERH-wDMbryyqAKOcP3zubusdSjgCMlAcrYSZtiY5-FW152MSUUsDEtEtaI-DCY4CcR_YqdMhzBWlctqMPcNqBSoYLYZ8ZIXnf1CovQ.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "احلى قناه ي عم ❤️😘",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:22.047Z",
+      "expiresAt": "2026-12-02T03:09:22.047Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:22.047Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:22.047Z"
+      }
+    },
+    {
+      "id": 2398951070,
+      "postUrl": "https://t.me/life_in_sharm/7053?single",
+      "source": {
+        "title": "ЛАЙФ ин ШАРМ☀️ Египет Шарм-эль-Шейх",
+        "handle": "life_in_sharm",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/Em6ciHQlHQt3kV9wetx19lj98xwWG0ByIOwBRH7Yg9oo38Qot0iQ7QRwab5KSFVfFQzUEr961QK2H11Iqm82PIclQpuv3hc1IVB0Xq3nCernzgZcd7WTOz0eNZe0aJRh-EcozSpr5rAxkKUYRIKX3f2esJOFsfZdI5uW7GL5RS7jIB4LpBc-bknxUFiLIRatlNp7boVejqUTPXa9vm5Iviwo8-snvmkKPZMiG4g1QD8rmixcITUivNmcTVq8ziDLCTlEJBvmEehMe2p3IozOiXwnHOyEVbqOC2VUGJFtcz6mmx_r6c3b8MQhS88Kf7K9OaQWz4XW02ejjQ6hPyY4vA.jpg"
+      },
+      "sourceId": "eg:life_in_sharm",
+      "sourceCountryCode": "eg",
+      "contentType": "gallery",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/RHZYl6UlP1_YaQ9Vr8d6HdsKSlXvJHknvazsxbv4Z8ARN9wg-a00UqAAfbiw8RJHPDDbRLeClvXjTTHviSKHh60hafKRuXecoWZahAr1aelX0myHWkfZYeAPSORtZ_fPcv_Ezj8ypx5wD2C2r4D4jclBcJnY2TMkT_6RR1elpt6h_EwCxNdKSDWHXfURInAgX_pgYyV3XQ8QbAFcT2ITqZHaLtwoi3bPL4prjYBdvRMH2_x1zMncyn52Szy53NWB62YGEFgHNLT8GxeZs5JQ5mNgv_EMbtzcBCmVPn9t3G3PsUXcNPd_9Jt47EL0Ohfmnwyib3MdERQCApEOgztQHg.jpg"
+        },
+        {
+          "id": "image-2",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/SVWTv-JaaiR9qzjMZ2w7vAhBs7k6l8yX7Q6aiLB9ipANNJwCyQ5Z_s_PljQc5dRfkMCVShibKp9aT5-p6zeR9LqcMfMAYZblwR2QmVDGkG4VsxPFbYtEZQMonzBpWrjC9WWc9qLgFrZjWWCdU7Id1BIaTvUmGtOtP1FVvwqIEGRIZ4jWLWeV0ZOisuISx4lwEjP0WfiIISbYdhSqyru8C-5rXAbdlL_TL5vvkHYcQfGecNsh7_fBmLFV-HML7pzRtl75xPitvFv3RK7RwEcVxta_qlzlDh6MT3OdrH5jFMdrUeHSbO_zAwO2kbHQDaE7iKydePWC-u-hQeJl1mXz3Q.jpg"
+        },
+        {
+          "id": "image-3",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/rK41Hj_San2gmMwghwMbI9oK88jIaYOM03PD-zSX_lMnOTNMWq_dGYUJf7VPlopN3Th-hxqmYsA1ciakXiNavBBOd2C7d_ZU9yqvBdJoiHoYM2FkauP3U0a9bKB4Bc4TIgGlPV6NMYpy3ZofcSjPyfyuKeT6c6UOAmOwjZFqSwRbaKvs2bQooxXUOElsSj6yc8I_Po1-AdtynNF6qLygeIKJvZVOIVrFh4L6ITXTIYU8JLAJjzlyxUz-Pg68S4J2K3kzyFBsotRydB4-ENKucHGXfh-sQM4PIQ7lDjMUzcy5RKjK15vjloJd7iKiwLIgvPjeMsjv1u7qQ8FyDJMd3A.jpg"
+        },
+        {
+          "id": "image-4",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/BVXSHPfwpqQn6EVlb85Y25iajozIhG_VF0fDKBME2cu-ALH4bN8_nE39b94pWeHH0PbtFdPbAyj_f06dEGrRQ42F73c_VcNEW5fLqqd_hP3THa43GRZ6AY1JoKDOD16eW_KNNF61sPiRFEcU9GVzFteSzu-J64d_4HWKOt9tOnHO9T7Tsas4JUyAq22bmqZWWIpXTasx3ODhc2GvlGKHbxy3s9HEvD5f6svcsfatnMB51p9lBCWR09KkDkjuRe-4mc9k6Z0F8BqXkJLTSuBZ8ks6mb11EXwAJHOqZ_VtROuiEmY74GRM5SYr_ju_kDKMqK2MPYVMvK2-DzMLc_Nq-g.jpg"
+        },
+        {
+          "id": "image-5",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/BfiGmaG5VlAjbdYQ8CW0MO4h_qtXgO3grDokr0U6OeIRdJmIfuYK17ucYCxNH0e3l4hI3EdiFWqu5d1A0y1F1crm6RHI6ZVALRPCKYcoQot-_ihBCPjIoDiQ8Cq9bAUcJvBWMoB6l6Mpgs-9T54s78gzs9MH2a6uvOZ71nF6P7WM6ObCA_VILBc4YWb7wuq1jUI_CLbVdwWwea1kEQo6nAOweRZnyLBs2NQiIGVE6xLYdvvP6HbCQCAZC0yKzCY6Dq5J8vbAZVuYRKfMHNAZXLQ0a7EdUnixJed9bH5_yeVN5tq5V5MNjdcPmGs_lvrv1VNhj7pjy_omeVJgkZIXSA.jpg"
+        },
+        {
+          "id": "image-6",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/m_L0EMShnF7rlyONP8kwWgBfg1d8tUpiKnC_NVT8txv9Tf3b1CEZdO7PYggQV8ZQcRl31QJtvguG5fvGobVPExQbR2kol_WDqt0Tccodma1QkZiYWv4QNtHKFFEO1-jiXNVulMxqDpsPl475x53cyzawjqfjLX-UxuqrGD7oJAzjuSh0QZbSdbAZX-fmQ3pULPiPoHanfHCJWQXQep075VfHWAdaINd7YUy7ln3_5mhImbL66tzInmhLEG3dUuMb97rqcBfoZtEQBqZiQSPEaLRnf9gDGmUj6yxlq1Uhd0rtAwENOwPb0nHRjbxjeM2Hczp6cVSJERWiqqYdI-ttjA.jpg"
+        },
+        {
+          "id": "image-7",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/cLCO7a1CkAYjOif668jnqbV0-Z2f5vqt5wveV8KXHFUicxj4Kxvnyv1CP1SdnZyXgbkG20XJ-A6U-SZ7U8aICOdsn4A5O2PtXdThLp-5aB0BixhG2Mibluwj5CBn6Qbt9jrwK5_ng8BYet4f_xpTr7bhSDqFHU58iBZAAPiLwkx0GdnbjYp9rpXg_SomqDAnk6Z9RhZ0IkGeWWjGL3mkhQksWEodGCKNR6lMk5nUMNEwLTMfOg1QmXSe5vHzg0Hi-21dPdzV7DBnhoOdCvo2aXiqijQe0pZOduUV1YHLvOiaax97VTK0sN1B_nbHsnjYewfcjyWH_Q-gE4NEHROYvA.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "🪩 Афиша на сегодня, воскресенье, 29 ноября\n\nЛаунж бар Motion\nRnB Sensations \nВход 750 ф, девушкам бесплатно (регистрация заранее), 23:00\n+201091991755\n📍https://maps.app.goo.gl/tMnnYhYw9BpCTQtDA\n\nКлуб Bus Stop\nSwagga Party\nВход 1200-1400 ф, 23:00\n+201280426426\n📍https://maps.app.goo.gl/LfzAUAz7KenMasMQ7\n\nRed Lounge в клубе Taj Mahal\nSunday Party\nВход 1000 ф, 23:00\n+201228220601\n📍https://maps.app.goo.gl/8hrfE5VGRkCWEu376\n\nКлуб Nunus\nBounce\nВход 1000 ф, 23:00\n+201060226015\n📍https://maps.app.goo.gl/Lr7GCsmowNtHh2pZ7\n\nGigi's Cafe\nLatin Party\nВход свободный, 21:30\n📍https://maps.app.goo.gl/YDFDSHWP6aQ5kaWb9\n\nHard Rock Cafe в Наама Бэй \nКараоке\nВход свободный, 20:00\n📍https://maps.app.goo.gl/pzQ4PhqRyibuG9oRA\n\nSoho Square\nПрограмма прикреплена\nЦену 50 ф включают в чек кафе у сцены\n📍https://maps.app.goo.gl/sBZtJQmeWsjXgpis5\n\n#афиша@life_in_sharm",
+      "links": [
+        {
+          "label": "https://maps.app.goo.gl/tMnnYhYw9BpCTQtDA",
+          "url": "https://maps.app.goo.gl/tMnnYhYw9BpCTQtDA"
+        },
+        {
+          "label": "https://maps.app.goo.gl/LfzAUAz7KenMasMQ7",
+          "url": "https://maps.app.goo.gl/LfzAUAz7KenMasMQ7"
+        },
+        {
+          "label": "https://maps.app.goo.gl/8hrfE5VGRkCWEu376",
+          "url": "https://maps.app.goo.gl/8hrfE5VGRkCWEu376"
+        },
+        {
+          "label": "https://maps.app.goo.gl/Lr7GCsmowNtHh2pZ7",
+          "url": "https://maps.app.goo.gl/Lr7GCsmowNtHh2pZ7"
+        },
+        {
+          "label": "https://maps.app.goo.gl/YDFDSHWP6aQ5kaWb9",
+          "url": "https://maps.app.goo.gl/YDFDSHWP6aQ5kaWb9"
+        },
+        {
+          "label": "https://maps.app.goo.gl/pzQ4PhqRyibuG9oRA",
+          "url": "https://maps.app.goo.gl/pzQ4PhqRyibuG9oRA"
+        },
+        {
+          "label": "https://maps.app.goo.gl/sBZtJQmeWsjXgpis5",
+          "url": "https://maps.app.goo.gl/sBZtJQmeWsjXgpis5"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:21.317Z",
+      "expiresAt": "2026-12-02T03:09:21.317Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:21.317Z",
+      "tag": "recipes",
+      "tags": [
+        "recipes",
+        "food"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:21.317Z"
+      }
+    },
+    {
+      "id": 3008108566,
+      "postUrl": "https://t.me/kero_875/84182?single",
+      "source": {
+        "title": "اسئله امتحانات مسابقات الجهاز المركزي للتنظيم والإدارة",
+        "handle": "kero_875",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/Sqw1RTWmSlwc5Ru34dXI2fb-_qA4i4EMOacJ_57DIjVt64-r_hZ_ODvWC5KgIN3Mwa0gZERwTJSAzlr8fPCYgYJtBVcWYNjRQyvNWjxcJp2N6kimYW07kctHozXZx1naXDBkcKXTDnOwSwgGv6lJPJifcXBB2MkYYn2aJTBEk0uDli5poFpne1LCjdc7CoQpFq_dfIHqGvSvuT-Si3l75KqCGkWce1FMphDa7LbzP8iPTgClu3GXYhBtZ923miSqi6PPgAhcFCYmLMd7N1147BPz6YR_MjKYGJ8Arj96dZFXmO8c9rQKRQel2hq9wfI_1J7YOgLYMo6heTxHrHtUzQ.jpg"
+      },
+      "sourceId": "eg:kero_875",
+      "sourceCountryCode": "eg",
+      "contentType": "file",
+      "media": [
+        {
+          "id": "file-1",
+          "kind": "file",
+          "url": "https://t.me/kero_875/84182",
+          "fileName": null
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "ملف مراجعة ما قبل الامتحان  بعد التحديث شامل أسئلة وردت بالفعل في الأسبوع الأول والثاني \n( IQ - معلومات عامة - الحاسب الآلي - اللغة العربية - التربوي )\n\n\n\n🔽 المزيد من الملخصات والملفات 🔽\n\n\nhttps://t.me/kero_875/9999999999",
+      "links": [
+        {
+          "label": "https://t.me/kero_875/9999999999",
+          "url": "https://t.me/kero_875/9999999999"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:20.041Z",
+      "expiresAt": "2026-12-02T03:09:20.041Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:20.041Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:20.041Z"
+      }
+    },
+    {
+      "id": 2970713033,
+      "postUrl": "https://t.me/hadath_now/33652?single",
+      "source": {
+        "title": "الحدث الان",
+        "handle": "hadath_now",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/H3ZjEk5Jv08Jxs55RoUMjpLMjVtmp6IhEq5VgpIxSPkawo6wAtmGBtebWLm4675k6qvGoime9Mm0RCbH5xPmd1VD8u4nZ9bK7QxfKLwZmh0fJLrB2eAQUKwJE7yjTou1rI2KP64pdsfr3oL6zc2uFKCmvTJoRTCaql01PpIMU_4_tKGYa9DZP8fxQnYUrgBJcw-1Xo8ecHZ0d2JvS5Xin9KMgYtFxBtqZuw_ioWk7ftRvUL66TfF8llL3mhBilou9jTTTRlfL2db4Skc_Meam4hmH7yLlKcMJV8RRbZD_1aPt-uEWlzmFfYgbKhbmoH5ENbiZYcONTsEE5NdMjDWuw.jpg"
+      },
+      "sourceId": "eg:hadath_now",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "ده مش محتوي القناة الي هينزل الايام دي ده عبارة عن محتوي ترويجي",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:19.180Z",
+      "expiresAt": "2026-12-02T03:09:19.180Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:19.180Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:19.180Z"
+      }
+    },
+    {
+      "id": 156079476,
+      "postUrl": "https://t.me/eliitrade/10638?single",
+      "source": {
+        "title": "Eliitrade",
+        "handle": "eliitrade",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/hWWj1F5Zwdb7-hsOXIruatyw8wgF35-8tUdaMi9RqlE5qUJWD5oiM9iRy3Ih1sF3XlGITd6NZsjfzy8bsaSus6Vcy1EwCHZy4t4ZxtMMRALp0mQC9zXmx9tH3sXON6wZcA4jhRaZHeWnCYiQ9sVqp6DvHjrPr9YKFFZNUhmTO58HfwOBUbaHaIz0hkVMQ8Lkofk8YgLNkL0GmHdefprymV848dZwOQ7CujbrtIz9f6jiMG6gCuEo6TlVRPyyHv4SBCwGyMsVjrvPU7732Olpr9MFVBC3f4SfIGjr-eJ6pi37uAn6W8SsERGUAeRwE1V-prpu0AiTOsGk2JhwmfEGTw.jpg"
+      },
+      "sourceId": "eg:eliitrade",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "+4,250 pips",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:18.060Z",
+      "expiresAt": "2026-12-02T03:09:18.060Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:18.060Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:18.060Z"
+      }
+    },
+    {
+      "id": 3975046253,
+      "postUrl": "https://t.me/elhaj_1999/375?single",
+      "source": {
+        "title": "Pronostics",
+        "handle": "elhaj_1999",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/h86hY0W1bh9weKWusUYvTUryhz4ns4Wm4XclyzgPysn4T3aZyEKZUOyy2tbk9Sibgc4AsIJ43XDF6Qm52wjyt1GFOV8vRRLKNV2HD1C6ncIxQp3Mi4FJdrgyVCpgNRsdkpt2N_qgjbCiuEXuK6kMs6c-X-SypKri69-CcoNxdjC-CGtec_Bfk-pvGur2RSjEWcdKSR6PJL-lR8WIXj3XahpvwLskDHlLMkGShsTUFphLy5zLcIayxGBMGcpo3SCw3KEGXmR2vmSunuu9_RLkW2rSEs2wJT0f3Jx6O65wmigT-d8PnM9KGXDB0pwGaIYspd4EohsO1UK7CyAokwp8jw.jpg"
+      },
+      "sourceId": "eg:elhaj_1999",
+      "sourceCountryCode": "eg",
+      "contentType": "image",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/EJqISnZxNOYaZ3Snv_GWyqXukY5XsHPbpXaGsldi-p_kgdKt2sg93FIbdq2I8hMad7rMc9OrmfLcSL83BN0HwwwUUsAE5OL81-omfc-7hHKITskQqVZTHS0PqMPdScCQZbJsXH1_fSuTPlOtmQPLZUJS4JBYiyRKBOJE7bAPShWBYeFDElfvOgJH2JGcG9Bpa_UMgG0l6lQPaKOxYgIwbau57RJ3l3mfPuolYyrXvb1CPgIFn3U0quL-NA-yzPyC_cTWJmECFtrZ_d0K4KJDnG2L6HLY6eDNpO1_AxuOeXnbXGBOSukXYL0jTfLhVeZtAfVwuoXdHr351zdmtB6PJw.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "Thursday 25/06/2026  Free single   17:00 Jyvaskyla 🆚 Inter II   Total odds: 1.44  Bet Responsibly",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:17.415Z",
+      "expiresAt": "2026-12-02T03:09:17.415Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:17.415Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:17.415Z"
+      }
+    },
+    {
+      "id": 2336120850,
+      "postUrl": "https://t.me/cartondisney1/1224?single",
+      "source": {
+        "title": "افلام مسلسلات كرتون ديزني بالمصري",
+        "handle": "cartondisney1",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/YtP8me3oK58_2sAia3M30sLPFBN6g9zPlzPeqZOVEgG-UPyCOlkCQPKrsBgMmAYchxUaL1boOdSDOS01csn8f8pBpOG9TQVdzmo63y6aSYcySQ4k2VWUIf0lbSmSgmx1HkPcL3ydj5qXL3xuASvZBdG7Qszy7qlX16FdxhU3g2Ul17mvJgfaJ_O4SKd51_lB5P0Bhg7LQg9Croh483S615drtzCfS15ejj7mGNdwaHa-t8E4q0p9XLeh6ORw09Fklw9yAhaTM5z-LXdSr7fevwmvvFGmjOHu88A2UvYxoUWohPw1BUI1ai2Be4r08VtFIOZ_5ZU2JKLf0yOmCk3E7w.jpg"
+      },
+      "sourceId": "eg:cartondisney1",
+      "sourceCountryCode": "eg",
+      "contentType": "image",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/glEL-KbaxGd4PoAuxSLB3h-NZt2SG6kw9yQ6_rfzpUoeubOIRINqwG7oXd70WhVmTJFjyyHEcLsNk_Bk82ZLl02KQ0Bda-Gdacuy-MO3DECTMiozZrUh1MxZBGiUjhPrEzHazpBs9YQLnxBRYloqutfSD9pnq6gKChapSjkjLwRK3PK5PANDMrgQkSIbXRwxNqRh0TA5VgyAE0NDBjUib7kZYM44hjBVg7WdMPEioS-UO-fShdmD586x8e7fU__YK1qnvcI2VDr_NivunX_h-1W1fI55gLPfcltS5VtiWKecZ1iTx95AtpjX6O92zut-GSEmpSM0la23VHr_Wz9u6w.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "المحقق كونان: الملاك الساقط في الطريق السريع | Detective Conan: Fallen Angel of the Highway\n\nيتوجه كونان مع ران وسونوكو وكوغورو إلى يوكوهاما لحضور مهرجان للدراجات النارية، فتظهر فجأة دراجة سوداء غامضة تطاردها تشيهايا هاغيوارا، شرطية المرور الملقبة بإلهة الرياح. ومع تكرار ظهور الدراجة المتمردة، التي تشبه دراجة الشرطة الجديدة «أنجل»، يبدأ كونان التحقيق لكشف هوية سائقها ودوافعه، في مغامرة مليئة بالإثارة والمطاردات السريعة\n\nللمشاهدة اضغط هنا 👇\nhttps://t.me/+Js9Htv9Ni89hYTFk",
+      "links": [
+        {
+          "label": "https://t.me/+Js9Htv9Ni89hYTFk",
+          "url": "https://t.me/+Js9Htv9Ni89hYTFk"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:16.113Z",
+      "expiresAt": "2026-12-02T03:09:16.113Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:16.113Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:16.113Z"
+      }
+    },
+    {
+      "id": 2879185301,
+      "postUrl": "https://t.me/agnabeyainfo_media/6429?single",
+      "source": {
+        "title": "Агнабея.info",
+        "handle": "agnabeyainfo_media",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/Q0SrdFbSmyqfKXck-Qw3PmGw-o893MmxXuTWWBIs0wEXj3NIfzl0uZFj4e7WO2CX1zVMBQbyfVa977iwCfYYX3U9JkDUToTPpl14axTgcH76oSE_zYHlH-AYuThZ6M9v-REfAeMy6kmrAahEMBFXOoU9f7bCWr372cySP-z8HMgHrzgSTi5Q4ltCxkSW3pOBD9Cs040tAsd75JPo0Uhe1FXSDWIlCsObNWml045VVO7Pg8tBh2wcrM2JX86MtxGPytPGxsL6H11vjfoVpLuey3cJP-U3dw-OrjmnFX6JqVDLK3E1nzti9xRk9FtucCEDC62mJ6xGvJf33WF4i2O7gw.jpg"
+      },
+      "sourceId": "eg:agnabeyainfo_media",
+      "sourceCountryCode": "eg",
+      "contentType": "video",
+      "media": [
+        {
+          "id": "video-1",
+          "kind": "video",
+          "url": "https://cdn4.telesco.pe/file/19d9533157.mp4?token=CYft6t4sDN_YQCE27bBmaxOlZbl7djMUT6j3t7TL0iOgXvtMUMvYxsXXV2N_w52lxuyCFhGfNyGHD7WqpyPoKmqr2OBp0j682LOpWEF11RX6BJbCvziCZJz7cjgcVtq-TGyTKfo1pQ0f8AxzE3_Ds4Uso6oGNQfNgBaXKnP0rV2ZXAf9g8kqBCWHeyi9bfUKI7NNwjGK85B_xJTJ-P53bLRcEhBxSnera51errTnk6fhy_NUSO5dBhW7-nE81ZsK5aT_r9a85SGThUNzgFKCrq4N3wQvaPEuYdoGwP1kz88ckdc6wFjwpByG5gsoPWEKCRQM_lg2QjhcWcWpueshuQ",
+          "poster": null,
+          "mimeType": "video/mp4"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "# В Египте задержали водителя, причастного к смертельной аварии с бензовозом на кольцевой дороге  Каир, Египет. — Генеральная прокуратура Египта сообщила о задержании водителя автомобиля, причастного к масштабной аварии с бензовозом и последовавшему за ней…",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:15.466Z",
+      "expiresAt": "2026-12-02T03:09:15.466Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:15.466Z",
+      "tag": "transport_auto",
+      "tags": [
+        "transport_auto",
+        "auto"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:15.466Z"
+      }
+    },
+    {
+      "id": 756825434,
+      "postUrl": "https://t.me/naf3_ch/3260?single",
+      "source": {
+        "title": "🌴 نفع & استنفع Ch",
+        "handle": "naf3_ch",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/fPAiBA4AEjOI_xvmkphsiS14HcaRrBBw0Did1o02rtUKURN6h-IGUZseM_aW2HPEsbknv5ZQcBxJn-sEHkZ6mm1rMXgdeeAzfu1O0u38VyncP4ABnyvCt7U9MrV7kAW0CijHF-ByLsuxrL9OreeyfUIldEimqPQEfwv-sNgg4_Uk7amSWiK7zjWLGgTDqTDctncrEGM7NoI4rlGc1fyqEiNF1P35tlY9hqOS87RSr88jvuwzNdVLVwEgKVV3LytGEqCnK3-C7UVfVT-2ZkL5mfVfMiuCU0W6QX7ultdwQfGnWDWcQuTCWNz0pL2mmULta2tJf2miEcJQ1e-SrtmUYA.jpg"
+      },
+      "sourceId": "eg:naf3_ch",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "﴿ &rlm;وَمَن يَتَّقِ اللَّهَ يَجعَل لَهُ مِن أَمرِهِ يُسرًا ﴾",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:14.493Z",
+      "expiresAt": "2026-12-02T03:09:14.493Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:14.493Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:14.493Z"
+      }
+    },
+    {
+      "id": 7998248,
+      "postUrl": "https://t.me/deals_trackers/23108?single",
+      "source": {
+        "title": "ملك الخصومات - Deals King",
+        "handle": "deals_trackers",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/ZOq79l_TRX331FXZ7DZKlsbMvsroVG3bNg0L9YG5xBU51ECFSeXiYLK_XTlD0jUCIP1SOQOg5fp3t-bZymBP45JlqLWo79ezjJKYCJ60i9CXxFE3JXHs5XSokHB1_Ire6kn43vHd4jMtPqzWiRtfD2Jpu937_0nRqQdaduIkmmKiq-Y6x1nMZLBgbAyVetF4kDMqr7zRjDDSKOCx4E3xwSL5tSfs7AVvegz-18jxSFksQg2ybClRzdcnT7826cJknr6634NvwL1tcbm2jseafhXQW1xcLdgiGwIn5wLYZQjJOcjGOLvAMqv1QZd1MpD_HfBI_3d9cTnWbTx_eMLr9Q.jpg"
+      },
+      "sourceId": "eg:deals_trackers",
+      "sourceCountryCode": "eg",
+      "contentType": "image",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/Lq_nL_s6WGlS7_GjFZcsniuncl45R3rNsN30AHX7_KwYShpPoZaKu7zPjoejYyuobge-pjeRlwkEgeUNHfu-FPJHjC3w8vJRhl_osX8porKbYjqDQijSlHCqsj1AiubqpR2xu3TfKyN34mYOA_CDkH3PetHXN-lRgwLy6ZAHUxNoM5eq0_gdbKBV-nJRARffBClVGL_8yXEcmLvgUP-i8wumOFt2kwUUXN-rqZMIr6ZhG6mckl5KhE8AaxC8YWxrJqFGvpzDa4nPfs4Ut-s9lQ4pz43UfgTOrv0avX4Rj1FJwe6-x-i4vXlvF3_Bn5l3hvI7kPqMoRG8jCmMOuK_dA.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "⚡️ مزيل أوكسي من Oxi خصم 20%\nhttps://link.amazon/A04na5LKW",
+      "links": [
+        {
+          "label": "https://link.amazon/A04na5LKW",
+          "url": "https://link.amazon/A04na5LKW"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:13.667Z",
+      "expiresAt": "2026-12-02T03:09:13.667Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:13.667Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:13.667Z"
+      }
+    },
+    {
+      "id": 1560463210,
+      "postUrl": "https://t.me/w_of_programming/1852?single",
+      "source": {
+        "title": "The World Of Programming",
+        "handle": "w_of_programming",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/kKsHwX5Gv5rOO64qveXep2rneAUv_lLpgL0bv-1r1KsNzTT2Tzp_xqWZ2XDyHd9gGgpIW5CuYAzmvRXb2nYGGNZ02-xG-k1-x0zVb0dLDNuS4-tK2JVvvgvlEHR03TaZQG1FSnFNUnz6lRYe8LMgOCWSTKUXy7Gb9hClNgpbtdWDXcp6WcrGU7-wtjlnB_XnrCkxYycUsvnOls4lesNXw-OnePlYtza58dWe10E5g_zHbrlcbWEiRlh9nnqjRFuFrUAuq42W-bnSsWzPc3fy3yQmG8Ib-ud1bpgYxUBXrr39t0A9Hk31xlyBCnZM7Q4v-zZo714cuIFYLC9Xkw_8vA.jpg"
+      },
+      "sourceId": "eg:w_of_programming",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "فاوتشر لمن يريد و باسعار مميزه\n👩‍🎓INE SECURITY\neJPT: $200 USD (regular $250 USD).\neCPPT: $370 USD (regular $450 USD).\neMAPT: $370 USD (regular $450 USD).\neCTHP: $370 USD (regular $450 USD).\n\n🛡 EC-COUNCIL iLEARN\nIncluye material de estudio, laboratorios y voucher.\nCEHv13: $850 USD (regular $1,199 USD).\nCCISO v4: $850 USD (regular $1,000 USD).\nCHFI: $830 USD (regular $900 USD).\nCND: $830 USD (regular $900 USD).\nCCSEv2: $830 USD (regular $900 USD).\nTambién tenemos opciones de CPENT, CCT, WAH y Blockchain. Consulta disponibilidad y precios.\n\n☁️ CLOUD, INFRAESTRUCTURA Y CERTIFICACIONES IT\nCompTIA\nSecurity+, CySA+, Network+ y PenTest+: $325 USD c/u (precio regular de hasta $404 USD).\nInfraestructura\nRed Hat RHCSA (EX200): $420 USD (regular $500 USD).\nFortinet NSE 4–7: $270 USD (regular $400 USD).\nAWS\nAssociate: $110 USD (regular $150 USD).\nFoundational: $75 USD (regular $100 USD).\nMicrosoft Azure\nAZ-104: $120 USD (regular $165 USD).\nSC-200: $120 USD (regular $165 USD).\nAzure Expert: $120 USD (regular $165 USD).\nAZ-900: $70 USD (regular $99 USD).\nللشراء تواصل هنا👇🏻\n@Ninja_404_X\n@Ninja_404_X",
+      "links": [
+        {
+          "label": "@Ninja_404_X",
+          "url": "https://t.me/Ninja_404_X"
+        },
+        {
+          "label": "@Ninja_404_X",
+          "url": "https://t.me/Ninja_404_X"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:32.883Z",
+      "expiresAt": "2026-12-02T03:09:32.883Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:32.883Z",
+      "tag": "crypto",
+      "tags": [
+        "crypto",
+        "finance"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:32.883Z"
+      }
+    },
+    {
+      "id": 1197323903,
+      "postUrl": "https://t.me/tradsempire/4927?single",
+      "source": {
+        "title": "Trade Empire",
+        "handle": "tradsempire",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/WNv5CW8a3OQxS8soxQV7aFC1nvd3-vWhFUcw_fR8U6al73eN24W-6Kk75BALTpd1vURH56Q7qvAeW1nTnUZWstV2SF-crAGip8Cjii_i4nhTx3LTx0Kz109uqsZEHghpSoF4sstnGtUbDX7PSUI0KograPektcKKG_H2sI5hKISvEqgv4ewBCE4IsN7H2-uyKAsBfzzylDsHEYL3cREnZ7-QbvfGSaG5Uz_u68nF3BdFjV5et5PXbjGMpo1IYFGaA-KDDb7H5KZ3LXVNg3CD4POCL3vQ8LbqbkR4DXZqHmCFa49rqlfiK7PbqluZJ5ihvOj9mqCRoFg-ZT6sVuG53A.jpg"
+      },
+      "sourceId": "eg:tradsempire",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "SL : 4088",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:32.150Z",
+      "expiresAt": "2026-12-02T03:09:32.150Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:32.150Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:32.150Z"
+      }
+    },
+    {
+      "id": 2760557257,
+      "postUrl": "https://t.me/summaryegypt/6162?single",
+      "source": {
+        "title": "Summary Egypt",
+        "handle": "summaryegypt",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/AD6kEVKxrf7YQ4tBf1yLV-RmdDtV2ZoLV9qZb_kKVJjHJqpAbOGhdWdGLWNDjSUcGZwIYBFy3Qi9YvYDYyYtnUW4X2H5SBMBBhWmwy1Q54uk0asZ3rLGWuZLSIc1je1W_DK6COcokuVhj_QsSHRN5tFS9p4mjLSsvbxo5IbPMrIEmKngUYT5TnDUPZZAty-LMRFS2X6moDB5_mXgqRmwSZJ7mHqOxZ0KNAZ96KFeinl1QZ08wuqOEkx9vkJqUBjAYj2f2dasKabjszZbxf_09b_zzyozj87eUPvWWKCbZP_k-YFheaZI44glQGuqx_oiuv49CHjiNHH0WBAgc9Vo0g.jpg"
+      },
+      "sourceId": "eg:summaryegypt",
+      "sourceCountryCode": "eg",
+      "contentType": "video",
+      "media": [
+        {
+          "id": "video-1",
+          "kind": "video",
+          "url": "https://cdn4.telesco.pe/file/0dd9a58ecf.mp4?token=aexX5mFvv1JkxtqX4ICjImdOkprVxhTifaRxBHP0-1oq92FVfXOS7oLdCaABOlR5quNN_UQeWtpW71Krjah-fRATmbV5FX6x1pHkKyQWvjbXzGjXMh5ih5rN3TswMBbWJ6m3TTP2rKY4aFWn5jADMPRHp-NPOCTmeEvZLmL-CfqCHD8sgAI3kL5Y1ph7fB0GvwRUw6pB2o5S_IVMPeqbA6IKRkOk58G98tBAlNuluNptz2bQT415gddfmufBBI07O1hx2FRwTA5eC9Ve3zTHYOiis2F-qEoa5pS0r9104PKw_PLRGnc7-r56b32qcmnpVlrX7wtrv2kxSHcFrPECZw",
+          "poster": null,
+          "mimeType": "video/mp4"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "منذ تلك اللحظة، انكشفت الأقنعة وبدأت حملات الهجوم على محمود الخطيب والنادي الأهلي، ومجلس إدارته وأجهزته الفنية ولاعبيه، متجاهلةً الإنجازات التاريخية والبطولات التي تحققت في عهده.\n\nورغم كل محاولات التشكيك والهجوم، يظل الأهلي مستمرًا في مسيرته.\n\nكل الدعم لأسطورتنا محمود الخطيب، ومجلس إدارته، ولكل من ينتمي إلى الكيان العظيم. ❤️🦅\n\nالقافلة تسير.. وجمهور الأهلي هو الدرع والسند.\n\n#الأهلي #محمود_الخطيب #جمهور_الأهلي #الأهلي_فوق_الجميع",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:31.546Z",
+      "expiresAt": "2026-12-02T03:09:31.546Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:31.546Z",
+      "tag": "sports_all",
+      "tags": [
+        "sports_all",
+        "sports",
+        "sports_news"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:31.546Z"
+      }
+    },
+    {
+      "id": 540309194,
+      "postUrl": "https://t.me/seedoss/760?single",
+      "source": {
+        "title": "SeedOSS • foss, privacy, gems.",
+        "handle": "seedoss",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/hx09opBwKTX0svl3vu-ZonEqWpUeKbNlGq_OkCzKfsRFUHHNYQQTczvOvX5eSqUTxfmzoMGB8MME33MeSaeULHmx1B0LUcGx2BaxB2W5to8s240lg0Jg_yTuKqZMUp3N8wpaxpPMv2JpowDTb5HjH0tRH8U5W8k_uIMmDHGJ0nBfc4wvs7UDNntY8kwvgA9LJZ2zIGPGF6B6-wlU00TvzDCU2leqDmPcADBZJFyGJ5xvKsLYnDUhl6BWWaOk4osfk_cibQGC_ZZtJv1QJ05ba3HH2tyWOKl65CmP5SOScYRerKP7KZ5qH28t8qkbNPY83Z6TEMI3_F5QzHccVFeIgQ.jpg"
+      },
+      "sourceId": "eg:seedoss",
+      "sourceCountryCode": "eg",
+      "contentType": "image",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/vuYfqpW1igFWg065ktJspADGqyoxXjb9U3IJHTnkmrhIDLTxNlhZxPMMG8V8GOeZEVriIN4CtV8zSOghKG44puCTpBP1_jvr0gqxvgIk-JY50Lt7Q3szICz2GRheOlHRoAdPZGwqraHZkLZa1AQfWyojWTvVL8LIvb-qId1_QlH9VrVPX7TYi2u6dwv_dUnKSKGY6IB00qfBcbloQVhvM_7tEs5ftAg-yjcfjKZZ7hR0MYte5qRaB-Y7rXQOtsMnXwcF9VpaZkPIdC_eLLiszJEh_gWCwlwX6saA0qjxV3OJbBSp9B03D34ea8koN22Tp0VRsDZY-hclXqnH3N0AcA.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "Omalauncher — Kotlin/Android\nRun Arch Linux ARM without root from an Android home screen with Omarchy themes and widgets you can edit on your phone. Linux is optional. If you install it, Linux apps get their own cards in Recents, and the app search bar doubles as a prompt box for coding agents.\n✨ Why it's amazing\n🔗 Get it: GitHub | Play Store\n📲 Screenshots\n📁 Source Code\n\n❤️ Sincerely: @SeedOSS",
+      "links": [
+        {
+          "label": "Why it's amazing",
+          "url": "https://t.me/emadclouds/1950"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/SimonSchubert/omalauncher/releases/latest"
+        },
+        {
+          "label": "Play Store",
+          "url": "https://play.google.com/store/apps/details?id=dev.omalauncher"
+        },
+        {
+          "label": "Screenshots",
+          "url": "https://t.me/emadclouds/1952"
+        },
+        {
+          "label": "Source Code",
+          "url": "https://github.com/SimonSchubert/omalauncher"
+        },
+        {
+          "label": "@SeedOSS",
+          "url": "https://t.me/SeedOSS"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:30.901Z",
+      "expiresAt": "2026-12-02T03:09:30.901Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:30.901Z",
+      "tag": "technology_software",
+      "tags": [
+        "technology_software",
+        "technology"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:30.901Z"
+      }
+    },
+    {
+      "id": 2249556586,
+      "postUrl": "https://t.me/rusembeg/11353?single",
+      "source": {
+        "title": "Russian Embassy in Egypt",
+        "handle": "rusembeg",
+        "verified": true,
+        "avatar": "https://cdn4.telesco.pe/file/t-iYNaDbcuaHNJP_XYbEHzdT-iiLzjcUCyyw6YjsWzX_L0rFEaHzP-iHb4JKjUrDeT0KNsHLfZCzelV5TKXMn7MTCisZQ3yuwLAVwEw7MVIDCTu5wU9ToN2AZ0BaqUU2sWf2LSerdg2AtfxA50YCtKlaJpVHbKvbmHZ3X33k6CWMwznO4jdt1HcgqFivw-kP6TuGmL30wyr0n820UwMBe5AHWQMxkSRJDD6EYNeWBzypo7o7wv8ltZcnGR4EJTE6epL-M_d4jjrcHQ_-zwDUzYhHUEg51lcshDOa8GjfuDkpcu-wb9_iTYb1dWBZH0_FjcRRhDYwvxKMC77Fffbvtw.jpg"
+      },
+      "sourceId": "eg:rusembeg",
+      "sourceCountryCode": "eg",
+      "contentType": "image",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/rXbkESYTUFcYeGFDYOiJXZfYx9qMHqnazX0SgsIP2kN6D-a1jtTIDgSGjIKfLfjCrqB690i1CqWwQMWP5ckAKNxQMkg1HIr6pJEJj5ekcau_3luJPrzYm2TGe9aT7DGoayQvSuatPaaB4lZCgeiZMeBw1UB3A3phiApAHvlhoO0YXI1kVEVtgOw87X5FtTCjpILgeVHmApB2d_Wot54tsh02GnVK5MMiIHLIS7AEVFvvnwajTwYN2zeHgaDoPQIBdMZ54Zoxt7Hlg58Y--UIMCJ7K80co4dD16ECW2mBnZV6_SlIp_0S4_HM-MRHfl9DEVc6jLufTW3zTlnvxB4ubw.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "🔬 أجرى متخصصو قسم المركز الوطني للبحوث الطبية في مجال الأشعة التابع لوزارة الصحة الروسية جراحة معقدة للغدة الدرقية باستخدام روبوت. \n\nقرر الأطباء أن يقوموا في أول مرة في أوروبا بعملية جراحية لإزالة جزء من الغدة الدرقية للمريضة المصابة بالسرطان الحليمي من خلال شقوق قليلة تحت الذقن بمساعدة الروبوت.\n\n➡️ يتميز مثل هذا التدخل الجراحي باستخدام وصول جراحي غير عادي. بدلا من الشق التقليدي في السطح الأمامي, يقوم الأطباء ثلاثة شقوق قليلة تحت الذقن.\n\n❤️ كانت الجراحة ناجحة, وفي اليوم الثاني سمح للمريض بمغادرة المستشفى والعودة إلى المنزل.\n\n#وزارة _الصحة_الروسية\n#rusembegypt",
+      "links": [
+        {
+          "label": "وزارة الصحة الروسية",
+          "url": "https://t.me/minzdrav_ru/16387"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:30.135Z",
+      "expiresAt": "2026-12-02T03:09:30.135Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:30.135Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:30.135Z"
+      }
+    },
+    {
+      "id": 536618221,
+      "postUrl": "https://t.me/rassd/209781?single",
+      "source": {
+        "title": "رصد نابلس",
+        "handle": "rassd",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/TjDjuxxhmCCEjzqEEFR20s8C2nUrkIyVQRSxYw3RpNlg8vaUo42i-Ej13vJj7F7il4kd42F2MQqIaWMw0qQN5o3P0lv9CC0m_knXbCaor6PDkrICW1N_B-luJYi94buGqpuQT4RncdYDmsdejz11c8USP2rB7sLJDcrGfUMW3naCgO3Xf_uyIICxfPK0oN0MdRGTgUK9hkRToiRaCZOBjdQl-gvDpbEaICGZlc_w6luyoYod0vsGai0yBhryleRRp_MUuHSg2bYUxrdB1zzEDMda1pL-GS18jZog_tSWXPtjl0eZTKb6LlslQ45MfnPuRebJVoBT5SHetNtNILnxBA.jpg"
+      },
+      "sourceId": "eg:rassd",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "😊🔴اقتحام منزل الضابط في جهاز الامن الوطني ناصر ابو السعود في كفر قليل",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:28.467Z",
+      "expiresAt": "2026-12-02T03:09:28.467Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:28.467Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:28.467Z"
+      }
+    },
+    {
+      "id": 2529575219,
+      "postUrl": "https://t.me/rafahbordernews/12044?single",
+      "source": {
+        "title": "🇪🇬 اخبار معبر رفح - رفح نيوز🇵🇸",
+        "handle": "rafahbordernews",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/fVdYqNHDjNSb15D8xmvltiQtB37clLLfVKNewkmM2v2HWBQ8DoQJytloD-zsmA5PMHimgZCOB0g5Cy9NRo0naFX1F45Py9IiIvluM-zUz4I7w_uUL5e3tip7cremTkXpGHrf_El5weebHYa-9me-BB2kB-4hangIBsG9Frjh2w4Fivq9FjWYizNR2-r9JjJ1ZVmVRbaQj1A-o3N_uMle5fNYkU9nRwUHOJK4BFuax-4YRxNbIRr8GDNL2CsKZh0J8eGFd2N7GEFX85MLeicJnIx6QjqDut11HtG-bvLQYtX-5oeD7bk3EcYWS9PQUjkNr0y5OW384RD5eAFct3HhyQ.jpg"
+      },
+      "sourceId": "eg:rafahbordernews",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "رابط فحص كشوفات الغاز في غزة اليوم الأحد 29-11-2026\n\nhttps://rafahnow.com/post/60818/gaza-gas-3/",
+      "links": [
+        {
+          "label": "https://rafahnow.com/post/60818/gaza-gas-3/",
+          "url": "https://rafahnow.com/post/60818/gaza-gas-3/"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:27.827Z",
+      "expiresAt": "2026-12-02T03:09:27.827Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:27.827Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:27.827Z"
+      }
+    },
+    {
+      "id": 3064185241,
+      "postUrl": "https://t.me/ngmsr/20966?single",
+      "source": {
+        "title": "نجوم مصرية",
+        "handle": "ngmsr",
+        "verified": true,
+        "avatar": "https://cdn4.telesco.pe/file/WWrUabp50_eLpaFGWcOSbuodWBknj8CuzcYP3XNb_BcuSn7GSNRH-FT0Rot0Hye9Rj5B6vEPyoAiXfaTpZHyA-wrO7eY4xsSnnZiddmjd-5jDwwzED_fd5y5vdqtw79zaV44jQAcnawwmh4Ip67E-CslG5Yx8krxTHmF4aTyLaoBDTC-9q3UBCUPteNvGdR28x1ae1KErsQK3KbK_REd2jMTqKgq7uaWahrfjIYEc46qZfK6sY3zJ_WghGXWV4d_4Pk09iY1tRluVG2gjCc3XTYxSZJxCO49SDhF4D7gvZCGiM9WDIiNI-96QZYRybvIFN_VOPh-5Tg-Y_yAcj4IuQ.jpg"
+      },
+      "sourceId": "eg:ngmsr",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "📢 جمعية أرض الإنسان الفلسطينية تعلن عن وظيفة شاغرة: مساعد مشتريات (عدد 1) في محافظة غزة بدوام جزئي لمدة 6 أشهر!  \n💼 الراتب 770 دولار أمريكي، مع موعد نهائي للتقديم يوم الثلاثاء 01 ديسمبر 2026 الساعة 2 ظهرًا (قد يتم شغل الوظيفة قبل الموعد).  \n✅ مطلوب بكالوريوس (محاسبة/إدارة أعمال بالإنجليزية) وخبرة 3 سنوات على الأقل في إجراءات الشراء داخل المؤسسات الأهلية، وإتقان Excel والبرامج المحاسبية مثل الأصيل الذهبي.  \n📄 للتقديم عبر الرابط الرسمي وإرفاق المستندات المطلوبة داخل نموذج التسجيل (السيرة الذاتية، الهوية، الشهادات، وصور الخبرات).  \n🚀 هل أنت جاهز؟ قدّم الآن وكن جزءًا من دعم المشاريع في غزة!  \n#وظائف_غزة #مساعد_م\n\nhttps://www.ngmisr.com/?p=3872531",
+      "links": [
+        {
+          "label": "https://www.ngmisr.com/?p=3872531",
+          "url": "https://www.ngmisr.com/?p=3872531"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:26.693Z",
+      "expiresAt": "2026-12-02T03:09:26.693Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:26.693Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:26.693Z"
+      }
+    },
+    {
+      "id": 1849198786,
+      "postUrl": "https://t.me/nanafrica/42662?single",
+      "source": {
+        "title": "‎أخبار شمال إفريقيا / Northern Africa News",
+        "handle": "nanafrica",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/YyrfJ83CbVlaxf3XewBXlYqLjFMuYpJFe9SfQViwbk0lt560jzb7UMVF2niMxFTYGFeDRF4m7fCaPPjjhUqcfUm6kQmeH2QEZKXU0OT5nxrrZe0aq79bbtzOCsAUFt3EjsrkTXITZ06pusJ-aowwrtPp63t47ykO_Pklsg8kNTFmPUgCOYBFU7TEZFVnSXX2Iii8ZE23D3tWmOEtZhBTOa8GFrr3o8AB6Ke-I91SFXB1nUND_zMZmvK5cG6MsqD9A4aU_Lz-bjqKsp5VoIq9xuYTnpXPItBHm4yAzpzP6yf5c-iy1fbPMJirzAzgrCOpsXkOUvJXsbmXxnF3Gz6Snw.jpg"
+      },
+      "sourceId": "eg:nanafrica",
+      "sourceCountryCode": "eg",
+      "contentType": "image",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/Ht47tGWIaJSTXdZOdI4xoQzsNIT0DeSaNsSwzVOjaYavjDpWJeXY4QoeTtB5ORSxkzsyo8YU_S8spoK5scBOjXqT46zsvY3IO_jYnMBEe_03n076QDmwLV1o5R3hT4VSgHi4yzO2tu72DmvJ7QR4N2g6jzrNw4Eygik1UBpk4YxGhSpcLOZz187jECJs1YEwux9La5h60EDsfC_eoEiJl0TqyaMU0fOaCV2dvEsBwEG7ipidl0sSbeFOhb3W2TmbrGx9QpIy-Fl-_zxKqC02HKfXHBwhhMUz7b0NFmZ79PJROjiSwWKnmy6aa2XagB-5xcOnt7_dqHgiBC_jmdajIw.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "🗯 الجزائر والصين توقعان اتفاقاً للتعاون الإنمائي\n\nوقعت الجزائر والصين، الأحد، اتفاق تعاون في المجال الإنمائي، خلال مراسم بمقر وزارة الخارجية الجزائرية، بحضور كاتب الدولة سفيان شايب والسفير الصيني دونغ قوانغلي.\n\nوقالت وزارة الخارجية الجزائرية إن الاتفاق يهدف إلى تعزيز الشراكة الاستراتيجية بين البلدين عبر تنفيذ مشاريع في مجالي التنمية والتعاون التقني.\n\n#الجزائر #الصين",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:26.007Z",
+      "expiresAt": "2026-12-02T03:09:26.007Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:26.007Z",
+      "tag": "news_all",
+      "tags": [
+        "news_all",
+        "news"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:26.007Z"
+      }
+    },
+    {
+      "id": 410729521,
+      "postUrl": "https://t.me/n1nnnn3/53?single",
+      "source": {
+        "title": "عبارات واستوريات بنات",
+        "handle": "n1nnnn3",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/vRWrcGT8aMano44KLmx6IwjBQiHFYjo9FnV09Yu9hy0NT_oVZsJZV4m23Whlrbf3XXYKJePu1n6zZj--zVV9lIW8rlmDJTG1Qz7cLxIaKA-uj66J_GwqjRv1jSJj3xZLnvG5uH_R-_QK5Vrz7N2SNueq52uI-Ial_qlvgZkF6cWS_Tncev5TZ4Mal_tw804iV4AuSJSg-MQUTVykB-XBbUReDR21obZ9lXFU5QS3PAGlLey-3zvWUeZVmjtl94p2TobmhaF17UZVVZ-1IX0TfY8aWCaisKhiKPGi4WN0Kthnwp7gn9LzSxHuorWTmeBk7xNb4fZV6-dBKewaWAykIA.jpg"
+      },
+      "sourceId": "eg:n1nnnn3",
+      "sourceCountryCode": "eg",
+      "contentType": "gallery",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/ntU4b9qw16kldR-Ijt709vV1fvaTRfTMaUteY7VLWqLZYjzevBaDftmsXpRry5XopdWNh7Ocen3TbcpCGbqSTJMVEEBMNFCHc9gq50sq_xiEfahxaJJDd0dw0ZwSXRFU6RVG0N1EKGUAMs3OCcbecTrLqUCjSwTx7p-Fx8S7cmqwPRbMihPijiD1yhdBmQiPbFYmZMA3anoEspbc5v155Glrgk746R1c_kgotPnsEwZ5wGZwL1TlSHbn4YrmAFMP5hYcsxzs0oMLGEKX6hwMEbpZmdoqW4PS17zlSmwoTpBlIOwELyz5OxlkoBx2XcPX6zfScyXloQAssRNtr692ww.jpg"
+        },
+        {
+          "id": "image-2",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/XKdUvqiPtOAexRR7ndtDMZLeyZPhZ77RQcgz3aVl4zsuDlPSPNovZwE0yqkGDZJUECczzHOjhCimAKpj_mCjVZ1y3-OC_w7CKvkyHXy-PGtVGVVmtf3Th0td7gr8QK3EwTnRFE2-CmmQpd5OkjMl-lYkoxiZwNuDpZTuPiffJVmYNXhO50XRs0rw5RJIvexVsKb6pk-UI5Y9oJmZHMv5zahJ1LodohzK3kRLrv18sxuLiPLmu7bsmMWhZ29lWf2Ijma6LMMfsYzNnzZHZmVQ3KNjLvjwXP7ZvueO7a4q7cvp-kmheTKaH6dIfFYCM4yx8mwuqExS5nSg9DHC4LJIMA.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "︎🎀🎀🎀",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:25.325Z",
+      "expiresAt": "2026-12-02T03:09:25.325Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:25.325Z",
+      "tag": "telegram_all",
+      "tags": [
+        "telegram_all",
+        "telegram",
+        "telegram_bots"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:25.325Z"
+      }
+    },
+    {
+      "id": 3922932869,
+      "postUrl": "https://t.me/mr_trading000/8399?single",
+      "source": {
+        "title": "𝗠𝗥 𝗧𝗥𝗔𝗗𝗜𝗡𝗚",
+        "handle": "mr_trading000",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/oVhe2BS0cFe9aiGC1fNP3SbGe8i7AI0SGw041u7HTWGl5dxjPXZ39TSnBJooKH-ATyKysoPD5YYAajLn2RhF27wof_74x-KkGPSY-yNCZKItuYx4lQjIADEZJDKnK8U7LpavrLBFKOHAxWJPwvqXMOK5Sx34aUS9Zj-MIZ5I-BU_eot-v31IcKHW94JSZYYVf9F5aqG0cWPKf-kLrDMnitm7GKYmgdzhwkrGwQzOm9oRE7e9iSSf2LBBzL8CfxSn8ovpE9EA_5oso_wYyuYtTjOaoYeVqD-BkHsIMjXK6pxUfsiC4Mevj3go8lXHou3xZxLT5pWszInDlY8kHqFbIQ.jpg"
+      },
+      "sourceId": "eg:mr_trading000",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "ماشاء الله اخر صفقه على الدهب حققت 300 نقطه يحبيبي 🦅🦅🦅🔥🔥🔥🔥🔥🔥\n\nالف عافيه عليكوا يابطال ♥️💵",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:24.646Z",
+      "expiresAt": "2026-12-02T03:09:24.646Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:24.646Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:24.646Z"
+      }
+    },
+    {
+      "id": 997613885,
+      "postUrl": "https://t.me/mi_raculos/1810?single",
+      "source": {
+        "title": "حلقات ميراكولوس | اخبار 🐞",
+        "handle": "mi_raculos",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/hndxj-JcYit5y8GCo1acbgYYhhO-gWTkQOjkymTQTuChx7QDgBjhCNk9Ci_rMEYa6pzJHb6dkbAdZXEyHUI9w6w66IdXQAXjTn0pzGFfxPWocSAf2y6r6S_pH-4kaB-05rlnmv_lapsOqASoIEGZohO4-2-hJBwM5JcrzLAdBCo_QFN0A4t0gDCjmV7qko439p9_4gEIK_p30GiZurX0zU30o9U3eyFHqH0KT4SlBZIw4q-t58KhQ-z4tD0vrSga0ESBLBM7EYTCuYqF1d0G4IK8Wl88ItA3ByWCQeJztSm3xokcSRBsZnRHQ3MMjxgbc2CDZ-1BVautz3zeDJhWcg.jpg"
+      },
+      "sourceId": "eg:mi_raculos",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "👀 | يدعي مارتن \"احد المعجبين وناشري اخبار ميراكولوس في اوروبا\" ان بعض عناوين حلقات الموسم 7 تم تسريبها لكن ديزني تمنعه من مشاركتها... ❗\n\n- • شاهد جميع الحلقات من هنا. \n- • القناة الاحتياطية.",
+      "links": [
+        {
+          "label": "شاهد جميع الحلقات من هنا.",
+          "url": "https://t.me/Miraculoous_Bot"
+        },
+        {
+          "label": "القناة الاحتياطية.",
+          "url": "https://t.me/M_iraculousLR"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:23.988Z",
+      "expiresAt": "2026-12-02T03:09:23.988Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:23.988Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:23.988Z"
+      }
+    },
+    {
+      "id": 1955655203,
+      "postUrl": "https://t.me/medmannews/48052?single",
+      "source": {
+        "title": "Mediterranean Man",
+        "handle": "medmannews",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/frhZ6qcWIovQFYZ2ERrwBUZClwWgjWUU_YFpa59AOj30mgzq6b9tIgjy905AQpK7_SdM8SguSZ3EdCcVa6p8nJA-mOL3h6WCJM7d-7UuD4SV08im6tyiPpHH4g67sKd4ZexyRi0xRNkuD82qzjWKBhA-q-N_cx67z3ELWDoEere6EahNVdX8mFCkw7b2npIgN7X3yziHVOTMR2Md8DZMhnojaP8XJmaVDS3d_OIc71aVx55MkBTg1M6NfCU7iRuyPJkM3E7j1ewC6gAH2_6IFymwr9WeogVw7eZjoQRdRIEKQz-VaySv_loxmLjOgIEnXZTtzF4wmBCWHIO_wZj_CQ.jpg"
+      },
+      "sourceId": "eg:medmannews",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "⚡🇺🇸 Outgoing Texas Governor Greg Abbott has lifted the freeze on data center permits and reviews-affecting more than 1,800 projects and roughly 474 gigawatts of power requests-after the state's grid operator finished gathering community-impact data. This means…",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:23.248Z",
+      "expiresAt": "2026-12-02T03:09:23.248Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:23.248Z",
+      "tag": "electronics_reviews",
+      "tags": [
+        "electronics_reviews",
+        "electronics"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:23.248Z"
+      }
+    },
+    {
+      "id": 3527886169,
+      "postUrl": "https://t.me/mabowaged_eg/18830?single",
+      "source": {
+        "title": "تيم عبواجد للثغرات|العتاولة نت | free internet Egypt |free esim انترنت مجاني",
+        "handle": "mabowaged_eg",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/C1qNPKMDRNPPPLYvD8zjSd3kz4_EwEzwJQ8c0ptnW8SzgtE867RHOrUo-nT724LScVEwGYvhNV9KOQbnZE--tNSak3qWIasKU1qfTrZXS9KunTQI0ECG3Vs3Q3YdzwtzwOaGEXsNPPHWOx273ekL1q7dLDECV2jYpC1uMYKKlTI2cExdBOcOz_0Af6NRCFI6oE2y_dGMSDGx_s4ZiiiZEXQg8TLFYC6VtPCK4lzSQj4FF4ZDD8kqmgBKc2RS0UT4vhW5NFFepMvbFf5ctUKE7qI88sAjg65k6qYIUdKgp2m2jFoxGnawqbfBksRHEdxLZYvuHJ-Ct3M61M1QJ-RhVw.jpg"
+      },
+      "sourceId": "eg:mabowaged_eg",
+      "sourceCountryCode": "eg",
+      "contentType": "image",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/HTmb01KGgT2RqWF7HyoOrv1Q01vsUUy34pH8zd9hekJ3xqHrez4IOcz-6TfEckDCFhVE34CONDrWLl4lBX71j-QyaMQOy6l-xmXrQ4_OBV9nT9pRkh3koxQW7J8V9n9jVS2QxqayM5e5qapWREAQp387NE97TGmS0R-cny5_TPmamAjhxOJ0oZPyobaqKM1XDYqLvuJhsVUxxlJ0qG8ZOaxsWgcus_LZuiiougIov1GUsHq9qENH6sOCvbH7QLf-gfHrqCqB8krkHb8t7RCx-4Zi2YwsFX97hZ4LvvgWJFhU-hK6XnngGvj0Cq1zLtVoAJObZyz631nlsQSTvfca6Q.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:22.047Z",
+      "expiresAt": "2026-12-02T03:09:22.047Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:22.047Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:22.047Z"
+      }
+    },
+    {
+      "id": 75676183,
+      "postUrl": "https://t.me/life_in_sharm/7052?single",
+      "source": {
+        "title": "ЛАЙФ ин ШАРМ☀️ Египет Шарм-эль-Шейх",
+        "handle": "life_in_sharm",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/Em6ciHQlHQt3kV9wetx19lj98xwWG0ByIOwBRH7Yg9oo38Qot0iQ7QRwab5KSFVfFQzUEr961QK2H11Iqm82PIclQpuv3hc1IVB0Xq3nCernzgZcd7WTOz0eNZe0aJRh-EcozSpr5rAxkKUYRIKX3f2esJOFsfZdI5uW7GL5RS7jIB4LpBc-bknxUFiLIRatlNp7boVejqUTPXa9vm5Iviwo8-snvmkKPZMiG4g1QD8rmixcITUivNmcTVq8ziDLCTlEJBvmEehMe2p3IozOiXwnHOyEVbqOC2VUGJFtcz6mmx_r6c3b8MQhS88Kf7K9OaQWz4XW02ejjQ6hPyY4vA.jpg"
+      },
+      "sourceId": "eg:life_in_sharm",
+      "sourceCountryCode": "eg",
+      "contentType": "image",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/ZXWTEVq2qPsj3JdB7U4iyarVqkdyzRZZAqYUxGWs4_hqjYjgbmlgD8DePvJQ7c8b0eYU2GU_62P2JFjU_F6rZZ__F0FkEN4VTuaeMljbGNRNQDtuVTiyk7PCF_42ntIadUMxIR2f1tzFqYCg1_J434IKvSgGxlgm-G-aCB8-j2n8wIuurB5DgvNX6DyN84cvCmgAWnMmbxEwaauBG7_bX2Z-bUxkUG0baouoNpF9URU_0Ov-Gf6ShcsFC5MdE2DFG9pveNL3Le_qIj8GOKEBciP5h0ryh_zVc4Ez0VggZrkiGzPTCkv1vFmjP1ILlC4m2iSvyZDKb37zv3AjiL5FxQ.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "🧶 Во вторник, 1 декабря, в 19:30 музей Шарм-эль-Шейха приглашает девушек и девочек на мастер-класс по макраме.\n\nЭто первый воркшоп проекта \"Творим своими руками\", созданный для развития женских навыков и поддержки рукоделия и творчества. \n\nЗанятие на арабском языке - это хорошая возможность попрактиковать язык для тех, кто его учит.  \n\n📝 Вход свободный, но регистрация обязательна по ссылке: \nhttps://docs.google.com/forms/d/e/1FAIpQLSel6WjP4nzUykVrZH5_t2Nlu0t0hpFaq00-gVDjldnA77YWFw/viewform\n\n📍Геолокация музея \nhttps://maps.app.goo.gl/L4guyS1bk7h1cEf87",
+      "links": [
+        {
+          "label": "https://docs.google.com/forms/d/e/1FAIpQLSel6WjP4nzUykVrZH5_t2Nlu0t0hpFaq00-gVDjldnA77YWFw/viewform",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSel6WjP4nzUykVrZH5_t2Nlu0t0hpFaq00-gVDjldnA77YWFw/viewform"
+        },
+        {
+          "label": "https://maps.app.goo.gl/L4guyS1bk7h1cEf87",
+          "url": "https://maps.app.goo.gl/L4guyS1bk7h1cEf87"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:21.317Z",
+      "expiresAt": "2026-12-02T03:09:21.317Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:21.317Z",
+      "tag": "technology_software",
+      "tags": [
+        "technology_software",
+        "technology"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:21.317Z"
+      }
+    },
+    {
+      "id": 281837773,
+      "postUrl": "https://t.me/kero_875/84181?single",
+      "source": {
+        "title": "اسئله امتحانات مسابقات الجهاز المركزي للتنظيم والإدارة",
+        "handle": "kero_875",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/Sqw1RTWmSlwc5Ru34dXI2fb-_qA4i4EMOacJ_57DIjVt64-r_hZ_ODvWC5KgIN3Mwa0gZERwTJSAzlr8fPCYgYJtBVcWYNjRQyvNWjxcJp2N6kimYW07kctHozXZx1naXDBkcKXTDnOwSwgGv6lJPJifcXBB2MkYYn2aJTBEk0uDli5poFpne1LCjdc7CoQpFq_dfIHqGvSvuT-Si3l75KqCGkWce1FMphDa7LbzP8iPTgClu3GXYhBtZ923miSqi6PPgAhcFCYmLMd7N1147BPz6YR_MjKYGJ8Arj96dZFXmO8c9rQKRQel2hq9wfI_1J7YOgLYMo6heTxHrHtUzQ.jpg"
+      },
+      "sourceId": "eg:kero_875",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "🎬 شرح قدرات سلوكية لجميع التخصصات #اسئلة قدرات سلوكية وازاي تضمن درجة النجاح 100%\n👤 اي كيو اسلام سمسم\n\n\n🔽 المزيد من الملخصات والملفات 🔽\n✈️  \nhttps://t.me/kero_875/999999\n❗️❗️❗️❗️❗️\n\nابعت لصحابك وشجعوا بعض 🚀🚀",
+      "links": [
+        {
+          "label": "https://t.me/kero_875/999999",
+          "url": "https://t.me/kero_875/999999"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:20.041Z",
+      "expiresAt": "2026-12-02T03:09:20.041Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:20.041Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:20.041Z"
+      }
+    },
+    {
+      "id": 858935826,
+      "postUrl": "https://t.me/hadath_now/33651?single",
+      "source": {
+        "title": "الحدث الان",
+        "handle": "hadath_now",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/H3ZjEk5Jv08Jxs55RoUMjpLMjVtmp6IhEq5VgpIxSPkawo6wAtmGBtebWLm4675k6qvGoime9Mm0RCbH5xPmd1VD8u4nZ9bK7QxfKLwZmh0fJLrB2eAQUKwJE7yjTou1rI2KP64pdsfr3oL6zc2uFKCmvTJoRTCaql01PpIMU_4_tKGYa9DZP8fxQnYUrgBJcw-1Xo8ecHZ0d2JvS5Xin9KMgYtFxBtqZuw_ioWk7ftRvUL66TfF8llL3mhBilou9jTTTRlfL2db4Skc_Meam4hmH7yLlKcMJV8RRbZD_1aPt-uEWlzmFfYgbKhbmoH5ENbiZYcONTsEE5NdMjDWuw.jpg"
+      },
+      "sourceId": "eg:hadath_now",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": ".",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:19.180Z",
+      "expiresAt": "2026-12-02T03:09:19.180Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:19.180Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:19.180Z"
+      }
+    },
+    {
+      "id": 1032898403,
+      "postUrl": "https://t.me/eliitrade/10637?single",
+      "source": {
+        "title": "Eliitrade",
+        "handle": "eliitrade",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/hWWj1F5Zwdb7-hsOXIruatyw8wgF35-8tUdaMi9RqlE5qUJWD5oiM9iRy3Ih1sF3XlGITd6NZsjfzy8bsaSus6Vcy1EwCHZy4t4ZxtMMRALp0mQC9zXmx9tH3sXON6wZcA4jhRaZHeWnCYiQ9sVqp6DvHjrPr9YKFFZNUhmTO58HfwOBUbaHaIz0hkVMQ8Lkofk8YgLNkL0GmHdefprymV848dZwOQ7CujbrtIz9f6jiMG6gCuEo6TlVRPyyHv4SBCwGyMsVjrvPU7732Olpr9MFVBC3f4SfIGjr-eJ6pi37uAn6W8SsERGUAeRwE1V-prpu0AiTOsGk2JhwmfEGTw.jpg"
+      },
+      "sourceId": "eg:eliitrade",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "+1,750 pips",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:18.060Z",
+      "expiresAt": "2026-12-02T03:09:18.060Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:18.060Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:18.060Z"
+      }
+    },
+    {
+      "id": 4252098620,
+      "postUrl": "https://t.me/elhaj_1999/374?single",
+      "source": {
+        "title": "Pronostics",
+        "handle": "elhaj_1999",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/h86hY0W1bh9weKWusUYvTUryhz4ns4Wm4XclyzgPysn4T3aZyEKZUOyy2tbk9Sibgc4AsIJ43XDF6Qm52wjyt1GFOV8vRRLKNV2HD1C6ncIxQp3Mi4FJdrgyVCpgNRsdkpt2N_qgjbCiuEXuK6kMs6c-X-SypKri69-CcoNxdjC-CGtec_Bfk-pvGur2RSjEWcdKSR6PJL-lR8WIXj3XahpvwLskDHlLMkGShsTUFphLy5zLcIayxGBMGcpo3SCw3KEGXmR2vmSunuu9_RLkW2rSEs2wJT0f3Jx6O65wmigT-d8PnM9KGXDB0pwGaIYspd4EohsO1UK7CyAokwp8jw.jpg"
+      },
+      "sourceId": "eg:elhaj_1999",
+      "sourceCountryCode": "eg",
+      "contentType": "image",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/Lm4nOG0ocyUaPRXBScMcZFwFX7O6rkCz48oL5dPpgy6w3yH2JzGKlbA6JIj74iM2zvdOfc1j5q7n-g691kN3FL07cSQqOIcQ9Md4MLRC9w2djetKvemlVwi-mv1dtRtzaLlArZfl4ZYsBFzvxuwzFU2lB0bE1kCU8QsUmL-CYqaDsJ402jJWKECDok_9JC4w4Rxp45i29LXcRTPou0kTA-DGFLGZOW05DRF0Mq_4JSMvfXKxXHOij0iUUiTROfd0EmbDG7HQkYo4kpg0YB5iVif1hrQF7-igq13TVnpLGio21YR_Z2BkkTJuTnhS6UPYYGtMlyUafZQPCqBtE24jqA.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "Thursday 25/06/2026  Free single   15:00 Grobina 🆚 Auda  Total odds: 1.38  Bet Responsibly",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:17.415Z",
+      "expiresAt": "2026-12-02T03:09:17.415Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:17.415Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:17.415Z"
+      }
+    },
+    {
+      "id": 294655013,
+      "postUrl": "https://t.me/cartondisney1/1223?single",
+      "source": {
+        "title": "افلام مسلسلات كرتون ديزني بالمصري",
+        "handle": "cartondisney1",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/YtP8me3oK58_2sAia3M30sLPFBN6g9zPlzPeqZOVEgG-UPyCOlkCQPKrsBgMmAYchxUaL1boOdSDOS01csn8f8pBpOG9TQVdzmo63y6aSYcySQ4k2VWUIf0lbSmSgmx1HkPcL3ydj5qXL3xuASvZBdG7Qszy7qlX16FdxhU3g2Ul17mvJgfaJ_O4SKd51_lB5P0Bhg7LQg9Croh483S615drtzCfS15ejj7mGNdwaHa-t8E4q0p9XLeh6ORw09Fklw9yAhaTM5z-LXdSr7fevwmvvFGmjOHu88A2UvYxoUWohPw1BUI1ai2Be4r08VtFIOZ_5ZU2JKLf0yOmCk3E7w.jpg"
+      },
+      "sourceId": "eg:cartondisney1",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "بم ان المشاهدات بتوصل للعدد ده ومفيش تفاعل فـ مش هنشر حاجة غير لما الاقي 100 قلب على الرسالة دي \n\n100 قلب و الفيلم القادم هو فيلم كونان الجديد",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:16.113Z",
+      "expiresAt": "2026-12-02T03:09:16.113Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:16.113Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:16.113Z"
+      }
+    },
+    {
+      "id": 2915461188,
+      "postUrl": "https://t.me/agnabeyainfo_media/6428?single",
+      "source": {
+        "title": "Агнабея.info",
+        "handle": "agnabeyainfo_media",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/Q0SrdFbSmyqfKXck-Qw3PmGw-o893MmxXuTWWBIs0wEXj3NIfzl0uZFj4e7WO2CX1zVMBQbyfVa977iwCfYYX3U9JkDUToTPpl14axTgcH76oSE_zYHlH-AYuThZ6M9v-REfAeMy6kmrAahEMBFXOoU9f7bCWr372cySP-z8HMgHrzgSTi5Q4ltCxkSW3pOBD9Cs040tAsd75JPo0Uhe1FXSDWIlCsObNWml045VVO7Pg8tBh2wcrM2JX86MtxGPytPGxsL6H11vjfoVpLuey3cJP-U3dw-OrjmnFX6JqVDLK3E1nzti9xRk9FtucCEDC62mJ6xGvJf33WF4i2O7gw.jpg"
+      },
+      "sourceId": "eg:agnabeyainfo_media",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:15.466Z",
+      "expiresAt": "2026-12-02T03:09:15.466Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:15.466Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:15.466Z"
+      }
+    },
+    {
+      "id": 2590363598,
+      "postUrl": "https://t.me/naf3_ch/3259?single",
+      "source": {
+        "title": "🌴 نفع & استنفع Ch",
+        "handle": "naf3_ch",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/fPAiBA4AEjOI_xvmkphsiS14HcaRrBBw0Did1o02rtUKURN6h-IGUZseM_aW2HPEsbknv5ZQcBxJn-sEHkZ6mm1rMXgdeeAzfu1O0u38VyncP4ABnyvCt7U9MrV7kAW0CijHF-ByLsuxrL9OreeyfUIldEimqPQEfwv-sNgg4_Uk7amSWiK7zjWLGgTDqTDctncrEGM7NoI4rlGc1fyqEiNF1P35tlY9hqOS87RSr88jvuwzNdVLVwEgKVV3LytGEqCnK3-C7UVfVT-2ZkL5mfVfMiuCU0W6QX7ultdwQfGnWDWcQuTCWNz0pL2mmULta2tJf2miEcJQ1e-SrtmUYA.jpg"
+      },
+      "sourceId": "eg:naf3_ch",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "&rlm;﴿ يَوْمَ تَجِدُ كُلُّ نَفْسٍ مَّا عَمِلَتْ مِنْ خَيْرٍ مُّحْضَرًا ﴾",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:14.493Z",
+      "expiresAt": "2026-12-02T03:09:14.493Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:14.493Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:14.493Z"
+      }
+    },
+    {
+      "id": 298383263,
+      "postUrl": "https://t.me/deals_trackers/23107?single",
+      "source": {
+        "title": "ملك الخصومات - Deals King",
+        "handle": "deals_trackers",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/ZOq79l_TRX331FXZ7DZKlsbMvsroVG3bNg0L9YG5xBU51ECFSeXiYLK_XTlD0jUCIP1SOQOg5fp3t-bZymBP45JlqLWo79ezjJKYCJ60i9CXxFE3JXHs5XSokHB1_Ire6kn43vHd4jMtPqzWiRtfD2Jpu937_0nRqQdaduIkmmKiq-Y6x1nMZLBgbAyVetF4kDMqr7zRjDDSKOCx4E3xwSL5tSfs7AVvegz-18jxSFksQg2ybClRzdcnT7826cJknr6634NvwL1tcbm2jseafhXQW1xcLdgiGwIn5wLYZQjJOcjGOLvAMqv1QZd1MpD_HfBI_3d9cTnWbTx_eMLr9Q.jpg"
+      },
+      "sourceId": "eg:deals_trackers",
+      "sourceCountryCode": "eg",
+      "contentType": "image",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/rJjvMm4MmUPz2Sa_KOgscpn6gU9rSt-IgmMa75qAjVeADbdM69H_6FyMsCFX-AGqnosfu7Dk1AWX3FvlQ5hk8Li-_hnSu8EG0UF9b9LAK1QRfALpVvHWAzhXtTTal_KO9_5T--NNdpfGqCmyeLC86KQ8rgc5ScQOJqCxwQJBCQ6lcJQKJLBDVxwblKBUHFoDuCftEIuJ4FYrtTv-ZjrsGLy8ROb_M55fsSV13Y-F3GzxPvD0WgsWzwBiFH0YZX7ArCD-d07rz9UXRIBBSpn2HOrTivslgimI4G7Mf9st_TYI44c2hSeT2RfLB1u-eu1V__HnG0qsfVrcug6MWdIChQ.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "⚡️ موبايل سامسونج Galaxy S26+ أرجواني 256GB\nبـ 51999 جنيه   🔥\nhttps://link.amazon/B04NaxX9F",
+      "links": [
+        {
+          "label": "https://link.amazon/B04NaxX9F",
+          "url": "https://link.amazon/B04NaxX9F"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:13.667Z",
+      "expiresAt": "2026-12-02T03:09:13.667Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:13.667Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:13.667Z"
+      }
+    },
+    {
+      "id": 813670588,
+      "postUrl": "https://t.me/rassd/209780?single",
+      "source": {
+        "title": "رصد نابلس",
+        "handle": "rassd",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/TjDjuxxhmCCEjzqEEFR20s8C2nUrkIyVQRSxYw3RpNlg8vaUo42i-Ej13vJj7F7il4kd42F2MQqIaWMw0qQN5o3P0lv9CC0m_knXbCaor6PDkrICW1N_B-luJYi94buGqpuQT4RncdYDmsdejz11c8USP2rB7sLJDcrGfUMW3naCgO3Xf_uyIICxfPK0oN0MdRGTgUK9hkRToiRaCZOBjdQl-gvDpbEaICGZlc_w6luyoYod0vsGai0yBhryleRRp_MUuHSg2bYUxrdB1zzEDMda1pL-GS18jZog_tSWXPtjl0eZTKb6LlslQ45MfnPuRebJVoBT5SHetNtNILnxBA.jpg"
+      },
+      "sourceId": "eg:rassd",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "😊🔴اقتحام مستمر بين مخيمات عسكر الجديد والقديم وقرية كفر قليل",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:28.467Z",
+      "expiresAt": "2026-12-02T03:09:28.467Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:28.467Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:28.467Z"
+      }
+    },
+    {
+      "id": 3350175299,
+      "postUrl": "https://t.me/mabowaged_eg/18829?single",
+      "source": {
+        "title": "تيم عبواجد للثغرات|العتاولة نت | free internet Egypt |free esim انترنت مجاني",
+        "handle": "mabowaged_eg",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/C1qNPKMDRNPPPLYvD8zjSd3kz4_EwEzwJQ8c0ptnW8SzgtE867RHOrUo-nT724LScVEwGYvhNV9KOQbnZE--tNSak3qWIasKU1qfTrZXS9KunTQI0ECG3Vs3Q3YdzwtzwOaGEXsNPPHWOx273ekL1q7dLDECV2jYpC1uMYKKlTI2cExdBOcOz_0Af6NRCFI6oE2y_dGMSDGx_s4ZiiiZEXQg8TLFYC6VtPCK4lzSQj4FF4ZDD8kqmgBKc2RS0UT4vhW5NFFepMvbFf5ctUKE7qI88sAjg65k6qYIUdKgp2m2jFoxGnawqbfBksRHEdxLZYvuHJ-Ct3M61M1QJ-RhVw.jpg"
+      },
+      "sourceId": "eg:mabowaged_eg",
+      "sourceCountryCode": "eg",
+      "contentType": "image",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/r5I3cL_TCzB3Ce1LOiElbCYfXm2XZyBcKY3eHCzAppzB9jh4kLUrsZrHWRnnoitfLwzgGRgn-ygtLYbb6vVHyLytZb2-F9V75nsW8n9JUYqADU4DGl05UuUgyNrSeN7H7r6xnAe6BfMZKLGaB1O9SFcpz3XVXeG3s4gA8ARxImbwvelySGAp9y1lrxM-AuXGUPnnEC43FxwgYZcqzZpSNiszzjWz7KbxLZ14NFtvonPIyzJYL3EGHJK24U1vNuHdQuIBoomfGvgt13zg2IoaHVzVtd0KxDdrK8G6xMZMyy_4GSU0H0khVsl8TM0L5yRIJa3jahWX_TvPL1uuiKIy-Q.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "احسن قناة في التليجرام",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:22.047Z",
+      "expiresAt": "2026-12-02T03:09:22.047Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:22.047Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:22.047Z"
+      }
+    },
+    {
+      "id": 1625978438,
+      "postUrl": "https://t.me/deals_trackers/23106?single",
+      "source": {
+        "title": "ملك الخصومات - Deals King",
+        "handle": "deals_trackers",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/ZOq79l_TRX331FXZ7DZKlsbMvsroVG3bNg0L9YG5xBU51ECFSeXiYLK_XTlD0jUCIP1SOQOg5fp3t-bZymBP45JlqLWo79ezjJKYCJ60i9CXxFE3JXHs5XSokHB1_Ire6kn43vHd4jMtPqzWiRtfD2Jpu937_0nRqQdaduIkmmKiq-Y6x1nMZLBgbAyVetF4kDMqr7zRjDDSKOCx4E3xwSL5tSfs7AVvegz-18jxSFksQg2ybClRzdcnT7826cJknr6634NvwL1tcbm2jseafhXQW1xcLdgiGwIn5wLYZQjJOcjGOLvAMqv1QZd1MpD_HfBI_3d9cTnWbTx_eMLr9Q.jpg"
+      },
+      "sourceId": "eg:deals_trackers",
+      "sourceCountryCode": "eg",
+      "contentType": "image",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/J8dQc2hWFM9yXX85HNSUNSnrAl25-rG6FKsQ8SXl2wxuQyxXNN90p4TbjXFKcnGR5zmMtLl8oBaZNEVZc9SmiQXCcHU_kbi2LzBY5NTfLzj3QJ1HeHDV8uhtw6IunOOqfseYTa9BAi_r4zb2UjoEWD65jZR27Sob7d9KH1wRgNUm3a2T6BpPgVyi67S93KrY79b5xAZ7Sz0ynXIM4ZkFeGm0uWdZScZowakJ8mdZwrVmm4rQQgn2OQNBYiPkKjqhueDJxFGcAi7c1j7O2cwVdHzfqQPhnLdeC791PC8m49itozIAUnxVjpRGmXTroHA8N2rnOLdxFRMAVQL3gOqTYg.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "⚡️ هارد SSD محمول من سانديسك 1 تيرابايت\nبـ 5499 جنيه   🔥\n↪️ https://amazn.im/kEWXwe",
+      "links": [
+        {
+          "label": "https://amazn.im/kEWXwe",
+          "url": "https://amazn.im/kEWXwe"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:13.667Z",
+      "expiresAt": "2026-12-02T03:09:13.667Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:13.667Z",
+      "tag": "electronics_pc",
+      "tags": [
+        "electronics_pc",
+        "electronics"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:13.667Z"
+      }
+    },
+    {
+      "id": 2578454624,
+      "postUrl": "https://t.me/rassd/209779?single",
+      "source": {
+        "title": "رصد نابلس",
+        "handle": "rassd",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/TjDjuxxhmCCEjzqEEFR20s8C2nUrkIyVQRSxYw3RpNlg8vaUo42i-Ej13vJj7F7il4kd42F2MQqIaWMw0qQN5o3P0lv9CC0m_knXbCaor6PDkrICW1N_B-luJYi94buGqpuQT4RncdYDmsdejz11c8USP2rB7sLJDcrGfUMW3naCgO3Xf_uyIICxfPK0oN0MdRGTgUK9hkRToiRaCZOBjdQl-gvDpbEaICGZlc_w6luyoYod0vsGai0yBhryleRRp_MUuHSg2bYUxrdB1zzEDMda1pL-GS18jZog_tSWXPtjl0eZTKb6LlslQ45MfnPuRebJVoBT5SHetNtNILnxBA.jpg"
+      },
+      "sourceId": "eg:rassd",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "😊🚫شاركنا بالأحداث في منطقتك، وتواصل معنا عبر رسائل القناة 👇\n\nt.me/rassd?direct\n\n🔴للمناشدات ولمساعدة العائلات المحتاجة\nللاستفسار: المشرفة نور \n@Noorqadre\n. \n\n📱 تابعوا رصد نابلس على واتساب:\nhttps://whatsapp.com/channel/0029VaEsMe365yDHPIUkg82a\n\nالشات 💬💬\n\n🚨  https://t.me/rassd5  🚨",
+      "links": [
+        {
+          "label": "t.me/rassd?direct",
+          "url": "https://t.me/rassd?direct"
+        },
+        {
+          "label": "@Noorqadre",
+          "url": "https://t.me/Noorqadre"
+        },
+        {
+          "label": "https://whatsapp.com/channel/0029VaEsMe365yDHPIUkg82a",
+          "url": "https://whatsapp.com/channel/0029VaEsMe365yDHPIUkg82a"
+        },
+        {
+          "label": "https://t.me/rassd5",
+          "url": "https://t.me/rassd5"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:28.467Z",
+      "expiresAt": "2026-12-02T03:09:28.467Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:28.467Z",
+      "tag": "electronics_pc",
+      "tags": [
+        "electronics_pc",
+        "electronics"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:28.467Z"
+      }
+    },
+    {
+      "id": 929222890,
+      "postUrl": "https://t.me/mabowaged_eg/18828?single",
+      "source": {
+        "title": "تيم عبواجد للثغرات|العتاولة نت | free internet Egypt |free esim انترنت مجاني",
+        "handle": "mabowaged_eg",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/C1qNPKMDRNPPPLYvD8zjSd3kz4_EwEzwJQ8c0ptnW8SzgtE867RHOrUo-nT724LScVEwGYvhNV9KOQbnZE--tNSak3qWIasKU1qfTrZXS9KunTQI0ECG3Vs3Q3YdzwtzwOaGEXsNPPHWOx273ekL1q7dLDECV2jYpC1uMYKKlTI2cExdBOcOz_0Af6NRCFI6oE2y_dGMSDGx_s4ZiiiZEXQg8TLFYC6VtPCK4lzSQj4FF4ZDD8kqmgBKc2RS0UT4vhW5NFFepMvbFf5ctUKE7qI88sAjg65k6qYIUdKgp2m2jFoxGnawqbfBksRHEdxLZYvuHJ-Ct3M61M1QJ-RhVw.jpg"
+      },
+      "sourceId": "eg:mabowaged_eg",
+      "sourceCountryCode": "eg",
+      "contentType": "image",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/UzCHjZ-BrJu0SBb3b57k6fisAnYqGHvgUW3MSHqUE7wxQx3Dg_zFsOak2X8AcaoxJxybUFXy2u4nmcyEKKkblNC9_yf9yzucLTROsBTBpIB-v98DdC0ci7Obr9RPkTmRb_vzN1IFwna9yguSo7u0iOHXvb0ixgOkNHcS5mIYQwSSLB5HJ18d60QLqNhW5vRLEa18Nkzcwwq_BCKi9EO2aS24VLbARf5LJiRdhkLosMLx5HDu8_2rW7SMq1ZV3C-ORJOgPPmo_AZVhRBVVXKjfBA0Wh7rI0Wf0f5co65iS74Cy5VSLADJMewFIy_lFncpo6w-A551MRp2USl5ApGT0w.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:22.047Z",
+      "expiresAt": "2026-12-02T03:09:22.047Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:22.047Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:22.047Z"
+      }
+    },
+    {
+      "id": 325769697,
+      "postUrl": "https://t.me/rassd/209778?single",
+      "source": {
+        "title": "رصد نابلس",
+        "handle": "rassd",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/TjDjuxxhmCCEjzqEEFR20s8C2nUrkIyVQRSxYw3RpNlg8vaUo42i-Ej13vJj7F7il4kd42F2MQqIaWMw0qQN5o3P0lv9CC0m_knXbCaor6PDkrICW1N_B-luJYi94buGqpuQT4RncdYDmsdejz11c8USP2rB7sLJDcrGfUMW3naCgO3Xf_uyIICxfPK0oN0MdRGTgUK9hkRToiRaCZOBjdQl-gvDpbEaICGZlc_w6luyoYod0vsGai0yBhryleRRp_MUuHSg2bYUxrdB1zzEDMda1pL-GS18jZog_tSWXPtjl0eZTKb6LlslQ45MfnPuRebJVoBT5SHetNtNILnxBA.jpg"
+      },
+      "sourceId": "eg:rassd",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "😊🔴اقتحام منزل بين مخيمات عسكر الجديد والقديم",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:28.467Z",
+      "expiresAt": "2026-12-02T03:09:28.467Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:28.467Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:28.467Z"
+      }
+    },
+    {
+      "id": 3536832805,
+      "postUrl": "https://t.me/mabowaged_eg/18827?single",
+      "source": {
+        "title": "تيم عبواجد للثغرات|العتاولة نت | free internet Egypt |free esim انترنت مجاني",
+        "handle": "mabowaged_eg",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/C1qNPKMDRNPPPLYvD8zjSd3kz4_EwEzwJQ8c0ptnW8SzgtE867RHOrUo-nT724LScVEwGYvhNV9KOQbnZE--tNSak3qWIasKU1qfTrZXS9KunTQI0ECG3Vs3Q3YdzwtzwOaGEXsNPPHWOx273ekL1q7dLDECV2jYpC1uMYKKlTI2cExdBOcOz_0Af6NRCFI6oE2y_dGMSDGx_s4ZiiiZEXQg8TLFYC6VtPCK4lzSQj4FF4ZDD8kqmgBKc2RS0UT4vhW5NFFepMvbFf5ctUKE7qI88sAjg65k6qYIUdKgp2m2jFoxGnawqbfBksRHEdxLZYvuHJ-Ct3M61M1QJ-RhVw.jpg"
+      },
+      "sourceId": "eg:mabowaged_eg",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "بوت بيجبلك 50ج كاش باك فودافون  لازم تكون مشترك ف انظمه فلكس دي  115او 175 او 345.     البووت👇  @ch_bro_bot",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:22.047Z",
+      "expiresAt": "2026-12-02T03:09:22.047Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:22.047Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:22.047Z"
+      }
+    },
+    {
+      "id": 397293166,
+      "postUrl": "https://t.me/rassd/209777?single",
+      "source": {
+        "title": "رصد نابلس",
+        "handle": "rassd",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/TjDjuxxhmCCEjzqEEFR20s8C2nUrkIyVQRSxYw3RpNlg8vaUo42i-Ej13vJj7F7il4kd42F2MQqIaWMw0qQN5o3P0lv9CC0m_knXbCaor6PDkrICW1N_B-luJYi94buGqpuQT4RncdYDmsdejz11c8USP2rB7sLJDcrGfUMW3naCgO3Xf_uyIICxfPK0oN0MdRGTgUK9hkRToiRaCZOBjdQl-gvDpbEaICGZlc_w6luyoYod0vsGai0yBhryleRRp_MUuHSg2bYUxrdB1zzEDMda1pL-GS18jZog_tSWXPtjl0eZTKb6LlslQ45MfnPuRebJVoBT5SHetNtNILnxBA.jpg"
+      },
+      "sourceId": "eg:rassd",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "اقتحام قرية كفر قليل الأن",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:28.467Z",
+      "expiresAt": "2026-12-02T03:09:28.467Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:28.467Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:28.467Z"
+      }
+    },
+    {
+      "id": 3920352084,
+      "postUrl": "https://t.me/mabowaged_eg/18826?single",
+      "source": {
+        "title": "تيم عبواجد للثغرات|العتاولة نت | free internet Egypt |free esim انترنت مجاني",
+        "handle": "mabowaged_eg",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/C1qNPKMDRNPPPLYvD8zjSd3kz4_EwEzwJQ8c0ptnW8SzgtE867RHOrUo-nT724LScVEwGYvhNV9KOQbnZE--tNSak3qWIasKU1qfTrZXS9KunTQI0ECG3Vs3Q3YdzwtzwOaGEXsNPPHWOx273ekL1q7dLDECV2jYpC1uMYKKlTI2cExdBOcOz_0Af6NRCFI6oE2y_dGMSDGx_s4ZiiiZEXQg8TLFYC6VtPCK4lzSQj4FF4ZDD8kqmgBKc2RS0UT4vhW5NFFepMvbFf5ctUKE7qI88sAjg65k6qYIUdKgp2m2jFoxGnawqbfBksRHEdxLZYvuHJ-Ct3M61M1QJ-RhVw.jpg"
+      },
+      "sourceId": "eg:mabowaged_eg",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "بوت بيجبلك 50ج كاش باك فودافون \nلازم تكون مشترك ف انظمه فلكس دي \n115او 175 او 345.     البووت👇\n\n@ch_bro_bot",
+      "links": [
+        {
+          "label": "@ch_bro_bot",
+          "url": "https://t.me/ch_bro_bot"
+        }
+      ],
+      "createdAt": "2026-11-30T03:09:22.047Z",
+      "expiresAt": "2026-12-02T03:09:22.047Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:22.047Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:22.047Z"
+      }
+    },
+    {
+      "id": 544699175,
+      "postUrl": "https://t.me/rassd/209776?single",
+      "source": {
+        "title": "رصد نابلس",
+        "handle": "rassd",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/TjDjuxxhmCCEjzqEEFR20s8C2nUrkIyVQRSxYw3RpNlg8vaUo42i-Ej13vJj7F7il4kd42F2MQqIaWMw0qQN5o3P0lv9CC0m_knXbCaor6PDkrICW1N_B-luJYi94buGqpuQT4RncdYDmsdejz11c8USP2rB7sLJDcrGfUMW3naCgO3Xf_uyIICxfPK0oN0MdRGTgUK9hkRToiRaCZOBjdQl-gvDpbEaICGZlc_w6luyoYod0vsGai0yBhryleRRp_MUuHSg2bYUxrdB1zzEDMda1pL-GS18jZog_tSWXPtjl0eZTKb6LlslQ45MfnPuRebJVoBT5SHetNtNILnxBA.jpg"
+      },
+      "sourceId": "eg:rassd",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "اقتحام جديد من حاجز حوارة",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:28.467Z",
+      "expiresAt": "2026-12-02T03:09:28.467Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:28.467Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:28.467Z"
+      }
+    },
+    {
+      "id": 1592596948,
+      "postUrl": "https://t.me/rassd/209775?single",
+      "source": {
+        "title": "رصد نابلس",
+        "handle": "rassd",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/TjDjuxxhmCCEjzqEEFR20s8C2nUrkIyVQRSxYw3RpNlg8vaUo42i-Ej13vJj7F7il4kd42F2MQqIaWMw0qQN5o3P0lv9CC0m_knXbCaor6PDkrICW1N_B-luJYi94buGqpuQT4RncdYDmsdejz11c8USP2rB7sLJDcrGfUMW3naCgO3Xf_uyIICxfPK0oN0MdRGTgUK9hkRToiRaCZOBjdQl-gvDpbEaICGZlc_w6luyoYod0vsGai0yBhryleRRp_MUuHSg2bYUxrdB1zzEDMda1pL-GS18jZog_tSWXPtjl0eZTKb6LlslQ45MfnPuRebJVoBT5SHetNtNILnxBA.jpg"
+      },
+      "sourceId": "eg:rassd",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "إنتحار جندي إحتياط في الجيش الإسرائيلي بمدينة الخضيرة.",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:28.467Z",
+      "expiresAt": "2026-12-02T03:09:28.467Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:28.467Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:28.467Z"
+      }
+    },
+    {
+      "id": 1209077669,
+      "postUrl": "https://t.me/rassd/209774?single",
+      "source": {
+        "title": "رصد نابلس",
+        "handle": "rassd",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/TjDjuxxhmCCEjzqEEFR20s8C2nUrkIyVQRSxYw3RpNlg8vaUo42i-Ej13vJj7F7il4kd42F2MQqIaWMw0qQN5o3P0lv9CC0m_knXbCaor6PDkrICW1N_B-luJYi94buGqpuQT4RncdYDmsdejz11c8USP2rB7sLJDcrGfUMW3naCgO3Xf_uyIICxfPK0oN0MdRGTgUK9hkRToiRaCZOBjdQl-gvDpbEaICGZlc_w6luyoYod0vsGai0yBhryleRRp_MUuHSg2bYUxrdB1zzEDMda1pL-GS18jZog_tSWXPtjl0eZTKb6LlslQ45MfnPuRebJVoBT5SHetNtNILnxBA.jpg"
+      },
+      "sourceId": "eg:rassd",
+      "sourceCountryCode": "eg",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "جندي مكنبر على سطح منزل في مخيم عسكر القديم",
+      "links": [],
+      "createdAt": "2026-11-30T03:09:28.467Z",
+      "expiresAt": "2026-12-02T03:09:28.467Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-11-30T03:09:28.467Z",
+      "tag": "other",
+      "tags": [
+        "other"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-11-30T03:09:28.467Z"
+      }
     }
   ]
 }
