@@ -1,39 +1,33 @@
 {
-  "updatedAt": "2026-11-30T14:17:23.080Z",
+  "updatedAt": "2026-12-02T02:26:40.116Z",
   "posts": [
     {
-      "id": 648048450,
-      "postUrl": "https://t.me/actuintel/112927?single",
+      "id": 154977241,
+      "postUrl": "https://t.me/actuintel/113181?single",
       "source": {
         "title": "Actu Intel - Info US et Internationale en Français",
         "handle": "actuintel",
         "verified": false,
-        "avatar": "https://cdn1.telesco.pe/file/pQUE4phwOVzE9bMDvIRh-kalKRyp1aGq9CYJOmF43_ucBzYgKXi49egSwT-R8chSBotpjWmK1GE7BbSpjEeeclR_pEKO4TJWfp4uApSr5MOXteYRxN9cXJDxvEqa_5fZJwsjjMxncSSyl8HXz_c4vMk-3A9X8U0sEnnPegB21H7_o9RG899oAyCdjeM_63S96kBJ_YK8xHc4PZr9KB_iN70t1PbdnEVK1VjJ7iQ6x_8Vq8VD6HTjtur_ZwFR0ZigZ-HDKtewgZ8TNoIg90NUlfdVywkqBHqih4h_H9vRsgilEzIWiZeygnooScr9vav6o_b8T33izmmY66KGweyACQ.jpg"
+        "avatar": "https://cdn1.telesco.pe/file/IvOXuceIqpdZF-QuK7iiuiFn1IWhA1yS-KoDPsFPh5i7nIAgegUNviqSjJAp2ms210Kg-UGXTHNFYtR_76grdXCJ3J_ueJpJyPPhcsZYnvd39jiDprprWyBXjdAdhRTFAdWOKLhjcUxo9MtcdYsVhPZk_veyPUd1R7EwkpgRtKV7-HFHbxnQv3Uh4exKlSwJ7LqKyVrC4Sd6kkJfM0O2F8B36c435WYp8Sa7JwBdMAc4uWndqPNBm8bK23GSNX8JvRRGfU1JU-eTN2Zaj5OjorRzJ8VvdziY5XXYJd-a-Qs6id28gcDiSHpK9sRr7q22SXEuU6iVbUuoW2ECXhyqlQ.jpg"
       },
       "sourceId": "fr:actuintel",
       "sourceCountryCode": "fr",
-      "contentType": "video",
-      "media": [
-        {
-          "id": "video-1",
-          "kind": "video",
-          "url": "https://cdn4.telesco.pe/file/d0be536578.mp4?token=N6efRqDFT6KUh7N23obAectTf4zSVLywaFOBA6-F8brmKWktUT0Z0e3IGV1EjPOeeSP24Ci_81BkIRxu16OLSy8v2avQigrPZ7my9vTMULDbfSUu9Pb927B_rH7MV4lOIDFqwiwkm7MuE1-My6A7lANPjWCSBFOixfqFubgIrssgE_lrb_Kz1ggOeuA27m0JBrJEd2QgMPGXVY3Cat9RpzNFegGPp2oSaVz9_Bx0jCvvMsQYxyDSfdYbFMQ_arguGqvkaA9gnUC-jtr5y_zgOoEJdIqpFGbP_7wwOYOU1wAMLDttfcXHd3YbGM_uBkDuKd7xBV748prPKr3k6pybsA",
-          "poster": null,
-          "mimeType": "video/mp4"
-        }
-      ],
-      "hasMediaInOriginal": true,
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
       "fallbackReason": null,
-      "text": "Pedro Sánchez \n\nJ'ai informé la Commission exécutive fédérale de ma démission de mes fonctions de secrétaire général de mon parti et de président de l'Internationale socialiste.\n\nJe ne prendrai pas mes fonctions de député élu de Madrid.\n\nJ’agis ainsi par souci de cohérence et par sens des responsabilités envers le pays et, bien sûr, envers mon parti.",
+      "text": "Nvidia $NVDA et SpaceX $SPCX ont entièrement repensé le système Vera Rubin NVL72 pour les centres de données orbitaux.\n\nBaptisé Kyber Galaxy, ce système intègre 72 GPU Rubin et 36 CPU Vera dans un encombrement représentant environ un tiers de celui de son équivalent terrestre, sans pour autant sacrifier les performances de calcul.\n\nUn rack Vera Rubin standard pèse 1,8 tonne et mesure 2,4 mètres de haut, ce qui le rend inadapté aux chocs et aux vibrations générés par le lancement d'une fusée.\n👉 Vidéo à partir de 0:36\n\nNvidia a repensé l’ensemble des 18 plateaux de calcul, remplacé quatre lourdes cartouches de câbles contenant 5 200 fils par un seul midplane à circuit imprimé suffisamment petit pour être transporté sous le bras, et intégré des matériaux résistants aux rayonnements ainsi qu’un système de récupération automatique en cas d’erreurs induites par les rayonnements.\n👉 Vidéo à partir de 1:15\n\nCes systèmes seront intégrés aux satellites à énergie solaire de SpaceX en orbite terrestre basse.\n\nL’alimentation d’un seul système nécessite environ l’équivalent de trois courts de tennis de panneaux solaires, tandis que la dissipation de ses 200 kW de chaleur nécessite un peu moins de l’équivalent d’un court de tennis de radiateurs, qui rejettent la chaleur dans l’espace sous forme de lumière infrarouge.\n\n« Un ordinateur orbital capte en effet des photons via les panneaux solaires et en rejette via le radiateur », a expliqué Ian Buck, de Nvidia.\n\nAu-delà de l’ajout de capacités d’inférence IA pour les charges de travail sur Terre, la plateforme permettra aux satellites de traiter les données qu’ils collectent directement en orbite.\n\nPlanet Labs ($PL) prévoit de déployer cette technologie pour la détection des feux de forêt. Selon M. Buck, détecter un feu de forêt dans les 30 minutes offre 98 % de chances de le maîtriser immédiatement, contre seulement 10 % au bout d’une heure. Attendre que les données satellitaires parviennent sur Terre pour être traitées peut déjà s’avérer trop tard.\n\nKyber Galaxy devrait être lancé en 2027 et servira d’architecture de référence pour l’ensemble du secteur spatial.\n\n👉 La vidéo montre les ordres de grandeur",
       "links": [],
-      "createdAt": "2026-11-30T13:38:20.989Z",
-      "expiresAt": "2026-12-02T13:38:20.989Z",
+      "createdAt": "2026-12-02T01:46:03.824Z",
+      "expiresAt": "2026-12-04T01:46:03.824Z",
       "ttlHours": 48,
-      "mediaRefreshedAt": "2026-11-30T13:38:20.989Z",
-      "tag": "ai",
+      "mediaRefreshedAt": "2026-12-02T01:46:03.824Z",
+      "tag": "space",
       "tags": [
-        "ai",
-        "technology"
+        "space",
+        "science",
+        "electronics_pc",
+        "electronics"
       ],
       "addedBy": {
         "telegramId": "system",
@@ -48,17 +42,17 @@
       "moderation": {
         "status": "published",
         "reason": null,
-        "reviewedAt": "2026-11-30T13:38:20.989Z"
+        "reviewedAt": "2026-12-02T01:46:03.824Z"
       }
     },
     {
-      "id": 1566643483,
-      "postUrl": "https://t.me/etresouverain/73097?single",
+      "id": 710315686,
+      "postUrl": "https://t.me/etresouverain/73126?single",
       "source": {
         "title": "etresouverain",
         "handle": "etresouverain",
         "verified": false,
-        "avatar": "https://cdn4.telesco.pe/file/a4hTY1G8oeywaYbrmFVoDFa1il8y9_uJsx40f8zYziIC8gG-0v1YmnI3H6tbf3jLIMzP2z-Cll1PMGE8qymkb2in7y3Oj9poxSWlDrl4boY5U8WqSxT9AWwon8xHTzBanwaCHi94bCTuzKTZnBZ5dy2yt3PzvtYDKRQQXfeEdaPIrrWTPRdVZUhUWh2_wflxCechE4KEBK7TgAn2xqfWzDeyBM_7l_mdKb9GEQp400iv6YuKJt6d-RpG4-mwy33Ow_X5S5M-fHJm6k3LjR9MkNpOONwqyuH8dr8VyRdhH-a6Kn43F3c3lg9GYwS3B0H2MzNIYxsugssM9UpmOQMoaw.jpg"
+        "avatar": "https://cdn4.telesco.pe/file/L68a1gT61NRWA41TQI2Md0b7WY3Q6tafqY78ZdQyuO0ZVwVkJfQjWgT0LPMUARyCSve2KRTTx1rDXLR_UvHfeWiY9QXTyM0TZPKlNXfaogtmxDqoiCqk_qH8JC4zYJX7qRxwCwLrjuPNVFJsuSPzdML_UjeOgmmgHw51UJNONJJhTQ51WcR3UJGl9XDpYzulaV13XmVF9jHyMLY27K84X3uLEom0dxNBUSkRU5lmgUqSeYoX_1p3rs8hey_rguWmItyO5nr6G01Uyd8XSE_GspdkTCgloEUONB8iDJEgt-7l5WyWUBMKU6SwfCk1Yau6mBrcSo2y-rjMEtnlsP1O0w.jpg"
       },
       "sourceId": "fr:etresouverain",
       "sourceCountryCode": "fr",
@@ -67,173 +61,22 @@
         {
           "id": "image-1",
           "kind": "image",
-          "url": "https://cdn4.telesco.pe/file/T6RcVDpBr_kTVgKr46DexFoIJxA0o8MU0pnwmw6okM6oEFqqj2UlZYHw_i2gWdygCL_v3cg1cI75LFgFrNgg2GwhSFA8Y1slw8h6H_kDoVrk3zUMAAD3RCVozI6obLmURa0TcwmFBmR_6BDDiBuy5Y71iTSc-1aoJb57Jo7jYhTqj42l8CtbgNojz_ssP4I_ec-Gc61RhnuUZLKaY_GBJfn5OyhBNigWX8CStci08aoJhRWwqZs6l3RJsKYbuq38Y4nmkZfUHyozExByPNc4qH2TzEeOPMKhERVxG08MrnXeb3Arj_ok901-tJ0lFvOqsyYzX5JDhxixszX402-Oeg.jpg"
+          "url": "https://cdn4.telesco.pe/file/Zz1a40Mb4FjPs6cYuz5Oyb_Ekz7XOmJo6UN9y5ExIaRwc_TW2Y0nmCAsk5IPIuSHLhnOzAW-0KTZMGTlHLxfCpd7spIm2NtxYxxHShL6O2fuH9x_tVMK7t-eSQx_NSh9pTVsEBAE-cOoLdEpHRZunGJ2q70pC8gOnmC4boBzcjzxX1dZ33Pf88plFxU2yT3FhOrPM8c0-22CMSW_Fc7Si99xI5B6sJ25hVJ-W_GJyBoyT6tK_6MmTKHB3s4YjCk5YwIvuRIg2cCqBrCDg4MOgycHyz9X94ipRj2P6szmiMD_8SNLO8kFMNy7Cb9nyJRdNYIX0jm_YNyDR9CUtTesog.jpg"
         }
       ],
       "hasMediaInOriginal": true,
       "fallbackReason": null,
-      "text": "Images ou vidéos insolites du 30 novembre 2026\n\nIci, vous découvrirez des images et des vidéos rares et fascinantes…\n\nhttps://www.etresouverain.com/30/11/2026/images-ou-videos-insolites-du-30-novembre-2026/",
+      "text": "Prévisions astrologiques pour décembre 2026\n\nNous sommes arrivés au dernier mois de l’année ! 2026 était vouée à être une année de nouveaux départs.\n\nhttps://www.etresouverain.com/01/12/2026/previsions-astrologiques-pour-decembre-2026/",
       "links": [
         {
-          "label": "https://www.etresouverain.com/30/11/2026/images-ou-videos-insolites-du-30-novembre-2026/",
-          "url": "https://www.etresouverain.com/30/11/2026/images-ou-videos-insolites-du-30-novembre-2026/"
+          "label": "https://www.etresouverain.com/01/12/2026/previsions-astrologiques-pour-decembre-2026/",
+          "url": "https://www.etresouverain.com/01/12/2026/previsions-astrologiques-pour-decembre-2026/"
         }
       ],
-      "createdAt": "2026-11-30T13:38:11.278Z",
-      "expiresAt": "2026-12-02T13:38:11.278Z",
+      "createdAt": "2026-12-02T01:45:55.258Z",
+      "expiresAt": "2026-12-04T01:45:55.258Z",
       "ttlHours": 48,
-      "mediaRefreshedAt": "2026-11-30T13:38:11.278Z",
-      "tag": "transport_auto",
-      "tags": [
-        "transport_auto",
-        "auto"
-      ],
-      "addedBy": {
-        "telegramId": "system",
-        "username": "system"
-      },
-      "billing": {
-        "plan": "free",
-        "autopublishEnabled": true
-      },
-      "status": "published",
-      "role": "channel_owner",
-      "moderation": {
-        "status": "published",
-        "reason": null,
-        "reviewedAt": "2026-11-30T13:38:11.278Z"
-      }
-    },
-    {
-      "id": 2083575310,
-      "postUrl": "https://t.me/fabroots/121722?single",
-      "source": {
-        "title": "Fab Roots infos 🔥🔥🔥",
-        "handle": "fabroots",
-        "verified": false,
-        "avatar": "https://cdn4.telesco.pe/file/QWUHeJ5mQzec_bMO2rPVf7a29xXz2F2biOg0IR71G-M1wChlGUehPU6jeDHApqN-y1l91tqKzkNKtozMGXmqOwTrvm8Btu7e62naIZ9tNftc13PfaaoR3_OL-xSg8bnCCNqKSOvy1zbzoxJPRW5wvxPwTAF--OCk6d_OkoRLeJnQIH7BFL9YSgHiNGVL7q8bgylJ3svT2XuiZP2Q6lM1Ru4BeuneIkvZRhUesrOOfeFQ6y7reZ-xqA0OWMWiR59XIi_KBB3YTK4ITTFysqkmsiFpehZlNco_52qdxL0Pgw3gWScb6__H4PXQoTsLkLSQSYdb3YCQ_A71h0uLfYgeTQ.jpg"
-      },
-      "sourceId": "fr:fabroots",
-      "sourceCountryCode": "fr",
-      "contentType": "image",
-      "media": [
-        {
-          "id": "image-1",
-          "kind": "image",
-          "url": "https://cdn4.telesco.pe/file/gslqo6uQBQfokgZA31rdBp2nm2d5pWx2Y2MmEdKIxMopHRqvo0DqiGN_g7haXzB3fAjbGPo3PTo7vZARRQa-QUn4U05faJeVmoeJtMxK4w6D2sEDaYH7Y4NS_C-vpOVD9Tr5Pw-863I308DE1JcGhqgjw0M7imGGjm0ooCk_Z7mn281yKGlBx80qtd0KpUPtg2mdHhJkaPmxkG9BeZMLoS8plm9Fbsb3jtt0HOWfkI5lHirZULhB0at5TSizeFw2aV00wuajuYYH2-kM-G6XjVuVKXju1Z_VkLS3KXh2mu5dnCgFiW_beverWccDqGGHMH6DBM10m8SQBWYMbLYpGA.jpg"
-        }
-      ],
-      "hasMediaInOriginal": true,
-      "fallbackReason": null,
-      "text": "🟨 🇫🇷 FRANCE · ÉNERGIE & CLIMAT\n🎬 👉 Entretien avec Aleksandar Nikolic:\n\nPourquoi ça compte\n❝ 👉🏻 Notre nouveau magazine \"MATTHIEU PIGASSE: l'argent, le pouvoir et les affaires\" disponible en kiosque et ⚠️ Abonnez-vous dès maintenant pour profiter de la livraison gratuite et recevoir en exclusivité tous nos prochains magazines en avant-première!: Abonnez-vous à notre nouveau journal d'investigation hebdomadaire \"L'Infiltré\": 👉 Pour nous soutenir dans la tentative de l' ❞\n\n──────────\n📡 Frontières · ▶️ Voir la vidéo\n\n#JujuNews #France",
-      "links": [
-        {
-          "label": "Voir la vidéo",
-          "url": "https://www.youtube.com/shorts/mJZTstRZRAQ"
-        }
-      ],
-      "createdAt": "2026-11-30T13:38:45.846Z",
-      "expiresAt": "2026-12-02T13:38:45.846Z",
-      "ttlHours": 48,
-      "mediaRefreshedAt": "2026-11-30T13:38:45.846Z",
-      "tag": "finance_investing",
-      "tags": [
-        "finance_investing",
-        "finance"
-      ],
-      "addedBy": {
-        "telegramId": "system",
-        "username": "system"
-      },
-      "billing": {
-        "plan": "free",
-        "autopublishEnabled": true
-      },
-      "status": "published",
-      "role": "channel_owner",
-      "moderation": {
-        "status": "published",
-        "reason": null,
-        "reviewedAt": "2026-11-30T13:38:45.846Z"
-      }
-    },
-    {
-      "id": 3306674579,
-      "postUrl": "https://t.me/ceuxquinousgouvernement/105536?single",
-      "source": {
-        "title": "Ceux Qui Nous Gouverne---ment",
-        "handle": "ceuxquinousgouvernement",
-        "verified": false,
-        "avatar": "https://cdn4.telesco.pe/file/LN-yd0MYnS8FX8wiWZYG8uZNuhaKLqsgi4Inmb3UwkXwP_c0EbvYkMxQLY8zyDZLsWCEvKUo-CHX2mWTwyBFrAelVuoulA1t-jjbCjw791tGUMJPDkWH5zAz9X3oK7XYGZyj0hEcNtePmIl4ccocKNc4rc0VZwsSV0CD2U9x-hp2Ggfe2Y0vs4oDp30Or6vd-hb09riKv_K5scKhb6BBXu385TKlfTI50LM_XIXc1yCINvYBsOVEqn56mzQEMfKSVNcYReto-3Nr1RGQyWOiQQhNC6UJqW3PURzowQ1AfxtCpE3XF2KaQETik1m1CduDaxkLUriJEcnXegkq4fHAjQ.jpg"
-      },
-      "sourceId": "fr:ceuxquinousgouvernement",
-      "sourceCountryCode": "fr",
-      "contentType": "image",
-      "media": [
-        {
-          "id": "image-1",
-          "kind": "image",
-          "url": "https://cdn4.telesco.pe/file/HbAj7vVLFuLEsCat4DdIt8I5PYB0MII9Q-OvQmSQ_PwsK7sxno7rUmkBnWli7J9InlIR81wvw-MoTkFByLHHSoczXUUOiFIs1ECv_pLvifPKYFLz5kzt8i9NH5dQgD_IMr0NQ14_VJ0AnXC3_tWCMIlP3PPvSlrKKmvQ2W4udzXooPWnh5gbcdVuRGNn4tfH960zQMJDqJalcL7VH0OPsdvmFd00JpRvVkXzdjc5Gd6iosFZZTpYy0rjI_XyPnfXfObQyUiwEOR1xq0Um4Eow25TVHb2nOJL0avbSW6_7KPorPTb1TOvMZFIt_7ps_zZ8oLiIMaZky95Lhj1N0gjgQ.jpg"
-        }
-      ],
-      "hasMediaInOriginal": true,
-      "fallbackReason": null,
-      "text": "",
-      "links": [],
-      "createdAt": "2026-11-30T13:38:29.396Z",
-      "expiresAt": "2026-12-02T13:38:29.396Z",
-      "ttlHours": 48,
-      "mediaRefreshedAt": "2026-11-30T13:38:29.396Z",
-      "tag": "transport_auto",
-      "tags": [
-        "transport_auto",
-        "auto"
-      ],
-      "addedBy": {
-        "telegramId": "system",
-        "username": "system"
-      },
-      "billing": {
-        "plan": "free",
-        "autopublishEnabled": true
-      },
-      "status": "published",
-      "role": "channel_owner",
-      "moderation": {
-        "status": "published",
-        "reason": null,
-        "reviewedAt": "2026-11-30T13:38:29.396Z"
-      }
-    },
-    {
-      "id": 3086304827,
-      "postUrl": "https://t.me/actuintel/112926?single",
-      "source": {
-        "title": "Actu Intel - Info US et Internationale en Français",
-        "handle": "actuintel",
-        "verified": false,
-        "avatar": "https://cdn1.telesco.pe/file/pQUE4phwOVzE9bMDvIRh-kalKRyp1aGq9CYJOmF43_ucBzYgKXi49egSwT-R8chSBotpjWmK1GE7BbSpjEeeclR_pEKO4TJWfp4uApSr5MOXteYRxN9cXJDxvEqa_5fZJwsjjMxncSSyl8HXz_c4vMk-3A9X8U0sEnnPegB21H7_o9RG899oAyCdjeM_63S96kBJ_YK8xHc4PZr9KB_iN70t1PbdnEVK1VjJ7iQ6x_8Vq8VD6HTjtur_ZwFR0ZigZ-HDKtewgZ8TNoIg90NUlfdVywkqBHqih4h_H9vRsgilEzIWiZeygnooScr9vav6o_b8T33izmmY66KGweyACQ.jpg"
-      },
-      "sourceId": "fr:actuintel",
-      "sourceCountryCode": "fr",
-      "contentType": "video",
-      "media": [
-        {
-          "id": "video-1",
-          "kind": "video",
-          "url": "https://cdn4.telesco.pe/file/de4fabddc2.mp4?token=pwyzkHdyo5kD-tbjCzMs7_k6wckNM3AmBwc-zemxzkOp807FqN5U_Mi2RDQ3Zxa2eSgoZLdxppmrcLxOmMkyaLVyl260fvEw0CXEOsKDJZmlmKzy99T_3h6zK3RmwYPTCb7SZSigEB8YokHXoE3jhMDlHgtwGVohdfAYtS3kTjjvAizPqMYkGDOBNae79Zk3Agsgn_7QeTebzIIAvNnwC2QvGrt3QQ5muvr0hbBAhXhks71lmvNFHj__Kl3CpyU3CdsO8b-LQVtYQDctXlr8WlsD09U06tB5RyIMsUkGAo7AQ7gfr69JCyQMo_PmFtcZ2Rfk_o07HlUMbZhLtDACXg",
-          "poster": null,
-          "mimeType": "video/mp4"
-        }
-      ],
-      "hasMediaInOriginal": true,
-      "fallbackReason": null,
-      "text": "Pedro Sánchez \n\nMalgré toutes les difficultés et les complexités, malgré tous les défis, je crois sincèrement que nous léguons une Espagne meilleure que celle dont nous avons hérité en 2018 — une Espagne qui a obtenu les meilleurs résultats économiques, sociaux et environnementaux de son histoire récente, comme le montrent les chiffres.",
-      "links": [],
-      "createdAt": "2026-11-30T13:38:20.989Z",
-      "expiresAt": "2026-12-02T13:38:20.989Z",
-      "ttlHours": 48,
-      "mediaRefreshedAt": "2026-11-30T13:38:20.989Z",
+      "mediaRefreshedAt": "2026-12-02T01:45:55.258Z",
       "tag": "design",
       "tags": [
         "design",
@@ -252,41 +95,35 @@
       "moderation": {
         "status": "published",
         "reason": null,
-        "reviewedAt": "2026-11-30T13:38:20.989Z"
+        "reviewedAt": "2026-12-02T01:45:55.258Z"
       }
     },
     {
-      "id": 1011150498,
-      "postUrl": "https://t.me/etresouverain/73096?single",
+      "id": 2540303157,
+      "postUrl": "https://t.me/nouvelordre/52204?single",
       "source": {
-        "title": "etresouverain",
-        "handle": "etresouverain",
+        "title": "Nouvel Ordre Mondial",
+        "handle": "nouvelordre",
         "verified": false,
-        "avatar": "https://cdn4.telesco.pe/file/a4hTY1G8oeywaYbrmFVoDFa1il8y9_uJsx40f8zYziIC8gG-0v1YmnI3H6tbf3jLIMzP2z-Cll1PMGE8qymkb2in7y3Oj9poxSWlDrl4boY5U8WqSxT9AWwon8xHTzBanwaCHi94bCTuzKTZnBZ5dy2yt3PzvtYDKRQQXfeEdaPIrrWTPRdVZUhUWh2_wflxCechE4KEBK7TgAn2xqfWzDeyBM_7l_mdKb9GEQp400iv6YuKJt6d-RpG4-mwy33Ow_X5S5M-fHJm6k3LjR9MkNpOONwqyuH8dr8VyRdhH-a6Kn43F3c3lg9GYwS3B0H2MzNIYxsugssM9UpmOQMoaw.jpg"
+        "avatar": "https://cdn4.telesco.pe/file/OeBJjYeekCSJB44oPix_PuBEBzaKcIwzNQ6XVgxL-ECSg4sCqO7DGcVIUW1cTG2Tj2sktO4mEUvos_Y5aYIXdHhjnpmfnLQ79-eFnavPgtJrqBS3cUeODAZvDtlGw4ff88M_tPjY0DERePJi9D85eNfrhwntASZLEgABzNhZuN6tIAhjFuMrjMMeCyBRrVnkJaNkztBy7PLr43MPYkXPNPYGnVdzE41ilTc7uN_5s95CJYAW5CUcCgrexIvuLkiYxLFwgqwqKV5XBoZHWxxYodjhC1oHHc5qmas-sHbdvEQF-gFFqTiHH6HtK9ExAHwfcLBvv16HyNAj-Tr5soX9KQ.jpg"
       },
-      "sourceId": "fr:etresouverain",
+      "sourceId": "fr:nouvelordre",
       "sourceCountryCode": "fr",
-      "contentType": "image",
-      "media": [
-        {
-          "id": "image-1",
-          "kind": "image",
-          "url": "https://cdn4.telesco.pe/file/Wmeq9-WtKC2mz9VyVDcSRMKVy1JGlOEMtIfb8PyC-yAKXBVWipL6Kf0Z1uYg_U15rSL1kkpAhLF2rSuVjriaRgqlF6PeVSywvBII9EH2vnPupWMzFl5p5Rl3yoWY6IFzHkbdeB1fYcuLolc3MjLksg55HrSAeZwDamN9RdjF-sWVwngHdMCnNwRcQgmMLxXmx0ftV-cSB8TQG9qMJSRxEajzjeMUtBYVwOKJFRuEAen0ZPzrI0OygDIG-RL4d33tke9WOT0HFeXulr_aY8Cd2XmspHSEMmsvyghiuvhsgYKbNZtSS80JQBn8rNsmRjlwuvtKFRJHeBOQnklbCWWrTg.jpg"
-        }
-      ],
-      "hasMediaInOriginal": true,
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
       "fallbackReason": null,
-      "text": "DNews – Nouvelles du 30 novembre 2026\n\nVous trouverez ci-dessous les nouvelles du jour, y compris en audio.\n\nhttps://www.etresouverain.com/30/11/2026/dnews-nouvelles-du-30-novembre-2026/",
+      "text": "https://www.nouvelordremondial.cc/2026/11/30/hera-revele-un-cratere-dasteroide-de-la-taille-dun-stade-cause-par-limpact-dun-vaisseau-spatial/",
       "links": [
         {
-          "label": "https://www.etresouverain.com/30/11/2026/dnews-nouvelles-du-30-novembre-2026/",
-          "url": "https://www.etresouverain.com/30/11/2026/dnews-nouvelles-du-30-novembre-2026/"
+          "label": "https://www.nouvelordremondial.cc/2026/11/30/hera-revele-un-cratere-dasteroide-de-la-taille-dun-stade-cause-par-limpact-dun-vaisseau-spatial/",
+          "url": "https://www.nouvelordremondial.cc/2026/11/30/hera-revele-un-cratere-dasteroide-de-la-taille-dun-stade-cause-par-limpact-dun-vaisseau-spatial/"
         }
       ],
-      "createdAt": "2026-11-30T13:38:11.278Z",
-      "expiresAt": "2026-12-02T13:38:11.278Z",
+      "createdAt": "2026-12-02T01:46:50.738Z",
+      "expiresAt": "2026-12-04T01:46:50.738Z",
       "ttlHours": 48,
-      "mediaRefreshedAt": "2026-11-30T13:38:11.278Z",
+      "mediaRefreshedAt": "2026-12-02T01:46:50.738Z",
       "tag": "transport_auto",
       "tags": [
         "transport_auto",
@@ -305,7 +142,964 @@
       "moderation": {
         "status": "published",
         "reason": null,
-        "reviewedAt": "2026-11-30T13:38:11.278Z"
+        "reviewedAt": "2026-12-02T01:46:50.738Z"
+      }
+    },
+    {
+      "id": 1554351008,
+      "postUrl": "https://t.me/infolibre_fil_d_actus/97328?single",
+      "source": {
+        "title": "InfoLibre_Actualités",
+        "handle": "infolibre_fil_d_actus",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/VBEohlFXfxerH66KYEkaprqQFMYGmvjqcurlXNrvHcZS-EfjG2BcqMxAqmKdvhAuARf4f5ZHTZbAswH6YmywQg_ktJhpfevBjg8bqV-tuGgYvuLU9WtwQ7beminJiFJ2YYRPamBIIt6wM7VLd6oqi5iuRFIAAT3fYASYlvf0fyJB3CkgKustCgpDYGRhA4f15VqpIJyUfdm8X5iC33oTSAUG5BVOsPbwI9iS2yFDPnGMsNN70Sv7w1EMWgId0j3NEwVm-D6L1BEZ8FoXZf4NrSHj1CFq3pchYf45BJcZWA73ILwHIsUvO1tfb_R5iUgznQDgJR1oilcd583JiJbKsQ.jpg"
+      },
+      "sourceId": "fr:infolibre_fil_d_actus",
+      "sourceCountryCode": "fr",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "https://www.youtube.com/live/0g85CW8Bjq0?si=NOeckeDWZ0Cend_X",
+      "links": [
+        {
+          "label": "https://www.youtube.com/live/0g85CW8Bjq0?si=NOeckeDWZ0Cend_X",
+          "url": "https://www.youtube.com/live/0g85CW8Bjq0?si=NOeckeDWZ0Cend_X"
+        }
+      ],
+      "createdAt": "2026-12-02T01:46:31.018Z",
+      "expiresAt": "2026-12-04T01:46:31.018Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-12-02T01:46:31.018Z",
+      "tag": "transport_auto",
+      "tags": [
+        "transport_auto",
+        "auto"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-12-02T01:46:31.018Z"
+      }
+    },
+    {
+      "id": 2036763927,
+      "postUrl": "https://t.me/fabroots/122072?single",
+      "source": {
+        "title": "Fab Roots infos 🔥🔥🔥",
+        "handle": "fabroots",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/nKog-U5WMU3ZjuOL_MLNPXkMC5jDlkRV8oXCaSI9Ft5FTVO3oAquj-xva8HPQYi-_chCfA2FKizzqk7KXCQl4Zou5KG5eaB3g_xUX2Y_layqNa3Af6OdrnU2MsBVpVh18NwtAlh4W3Uh5c2hnJCwpEHZc4_yKhZU9SXi_0aMGCpIeWGNNTg8vltRO06NgHPK8otwqinHLKRrENYme5p0PhCPJZW7OYQa9FUw7PLir_17SD020at0NCbOBawSOatHyQWVFE30Kh4UlwVetEaGcELo6eT4rf7EFItWSf4f1-BBOC0j6NAYo7d4NLl3lbn8eGzdRNNHTdLmZ-YIIzZf9w.jpg"
+      },
+      "sourceId": "fr:fabroots",
+      "sourceCountryCode": "fr",
+      "contentType": "video",
+      "media": [
+        {
+          "id": "video-1",
+          "kind": "video",
+          "url": "https://cdn1.telesco.pe/file/84e6efef42.mp4?token=HWQ1YAD_0l3tsB-j_HdZhuFiaZsVV7tUsIvaP3PEjaY3_XA8OQV6KZ1MK5vN6-U0lhQQs-p0MdJrxrhBxOyXjmuXGHjOH-8xfxt9YeGPcksjQeiTNavVmf5AtUEzv2pRy9TnHiZBDlwqT6AhcoLSSrsmOhc3FMIn8FIVbyovbyn59NkJyo0Ghgfbmxf87d4g27ma-PoFXJvRb_y5pIGWsUpWfzxOTCCWC4KwdnI6ZTJFGBD5iyiMC6tHw2e_Usw6ZwbVc8BSVj-4no8jp6ZBtoSC1D_v7hGs5Oay7tUd_8racM1IaUTsZNWfyCJVDsod_jxN_EpkkBRfCIHYST4D1g",
+          "poster": null,
+          "mimeType": "video/mp4"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "🟧 🌍 INTERNATIONAL · LE QUOTIDIEN\n📰 🚨🇺🇸 Ted Gunderson le samedi sur les Cultes Satanes\n\nPourquoi ça compte\n❝ L'ancien agent spécial principal de l'FBI à Los Angeles, Ted Gunderson, était un dénonciateur. Q: \"Qu'est-ce qui se passe avec les Cultes Satanes?\" R: \"Ils adorent Satan, ils ont des sacrifices humains. Ils en sacrifient parfois. Ils représentent environ 1,5% de la population totale des États-Unis.\" @FollowsTheWhiteRabbit 🐇 ❞\n\n──────────\n📡 Follow The White Rabbit ™ 🐇\n\n#JujuNews #Géopolitique",
+      "links": [
+        {
+          "label": "@FollowsTheWhiteRabbit",
+          "url": "https://t.me/FollowsTheWhiteRabbit"
+        }
+      ],
+      "createdAt": "2026-12-02T01:46:27.132Z",
+      "expiresAt": "2026-12-04T01:46:27.132Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-12-02T01:46:27.132Z",
+      "tag": "design",
+      "tags": [
+        "design",
+        "culture"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-12-02T01:46:27.132Z"
+      }
+    },
+    {
+      "id": 3762781457,
+      "postUrl": "https://t.me/chemtrails0/64398?single",
+      "source": {
+        "title": "Chemtrails",
+        "handle": "chemtrails0",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/pVC-VSScFdzX1iEgKL5qZEmcq9mAm1wxOTmD7lu4CdYnNaEjqKtJ4n74DgAjoahHl3RkshW4V5dhX53sl_uDr8B8P-NXJjrnXhqPL1WWurM0sTFPivGqooh6K0G3cMcRkxfUZPE8-zFzSllgK4qGWRHn23waUA3o8UCSo9QA3Mbj84NAMcqOJNg_QnpXb0ANysudetEe65cXv8PPjK8Pn5Zg0IRcX_NVdaWTDJfNdHlp5agSf0MJlxMtgayxAjkCSFl1mpkK2PLnLygV_UEeWoLKylT2n-mN3WVYZtajbD0HLohFG7b-_SeNC3akGwFJbF7Te-asLtNmo3Ix_HZAHg.jpg"
+      },
+      "sourceId": "fr:chemtrails0",
+      "sourceCountryCode": "fr",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "Kronos : Le soulèvement des robots - 2017  En 2020, la plus grande société de robotique mondiale, présente sa plus puissante invention Kronos. Un super ordinateur conçu pour mettre fin aux guerres dans le monde.  Quand Kronos est mis en ligne, il analyse rapidement…",
+      "links": [],
+      "createdAt": "2026-12-02T01:46:14.399Z",
+      "expiresAt": "2026-12-04T01:46:14.399Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-12-02T01:46:14.399Z",
+      "tag": "design",
+      "tags": [
+        "design",
+        "culture"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-12-02T01:46:14.399Z"
+      }
+    },
+    {
+      "id": 63667469,
+      "postUrl": "https://t.me/ceuxquinousgouvernement/105581?single",
+      "source": {
+        "title": "Ceux Qui Nous Gouverne---ment",
+        "handle": "ceuxquinousgouvernement",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/SNK2svnolOvmIhtAk4w_a7sj89RGddFYf76BQz7e7aobuLQgchZ_tb-o7kW1N7Wp4aNpYqqHv273Ek08tphBPRsSgSYh3SpJKK6quIPuFBLLCb-ePnFT3nRD-unSTFPpm_X0C_RKDGwIyVkpP4tjlpQOEHhfTW3e1pz2vXBulbK2pNKVpWhhn_DuZ_LqWV_Kx_r4hM-IxxEBtsU9axM1QI2Xe59S7sT4doGp0eTG-rog6ffFbblCtsncpPL_9PRuWsAsLMEO6vupGdBujIwJ-MeQDXyjJcm2mKmb06BTtw5JXpdcfggJpqM2tq0qllznkt4kAWY3UUUWZE_hPXbuvA.jpg"
+      },
+      "sourceId": "fr:ceuxquinousgouvernement",
+      "sourceCountryCode": "fr",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "🚨 Radars de défense aérienne de toute l'Amérique du Nord, suivi des bombes et missiles sur plus de 200 sites. Voilà ce qu'héberge Cloud One, la plateforme de l'US Air Force que des pirates ont réussi à pénétrer. 💣\n\n#Cyberattaque #USA #Défense \n\n\nhttps://francesoir.fr/politique-monde/cyberattaque-intrusion-sur-cloud-one-une-des-plus-importantes-plateformes-de-l-us",
+      "links": [
+        {
+          "label": "https://francesoir.fr/politique-monde/cyberattaque-intrusion-sur-cloud-one-une-des-plus-importantes-plateformes-de-l-us",
+          "url": "https://francesoir.fr/politique-monde/cyberattaque-intrusion-sur-cloud-one-une-des-plus-importantes-plateformes-de-l-us"
+        }
+      ],
+      "createdAt": "2026-12-02T01:46:11.454Z",
+      "expiresAt": "2026-12-04T01:46:11.454Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-12-02T01:46:11.454Z",
+      "tag": "war",
+      "tags": [
+        "war",
+        "politics"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-12-02T01:46:11.454Z"
+      }
+    },
+    {
+      "id": 133252824,
+      "postUrl": "https://t.me/actuintel/113180?single",
+      "source": {
+        "title": "Actu Intel - Info US et Internationale en Français",
+        "handle": "actuintel",
+        "verified": false,
+        "avatar": "https://cdn1.telesco.pe/file/IvOXuceIqpdZF-QuK7iiuiFn1IWhA1yS-KoDPsFPh5i7nIAgegUNviqSjJAp2ms210Kg-UGXTHNFYtR_76grdXCJ3J_ueJpJyPPhcsZYnvd39jiDprprWyBXjdAdhRTFAdWOKLhjcUxo9MtcdYsVhPZk_veyPUd1R7EwkpgRtKV7-HFHbxnQv3Uh4exKlSwJ7LqKyVrC4Sd6kkJfM0O2F8B36c435WYp8Sa7JwBdMAc4uWndqPNBm8bK23GSNX8JvRRGfU1JU-eTN2Zaj5OjorRzJ8VvdziY5XXYJd-a-Qs6id28gcDiSHpK9sRr7q22SXEuU6iVbUuoW2ECXhyqlQ.jpg"
+      },
+      "sourceId": "fr:actuintel",
+      "sourceCountryCode": "fr",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "⬆️⬆️⬆️\n\nPour ceux qui sont curieux au sujet de Kyber Galaxy\n\n⬇️⬇️⬇️",
+      "links": [],
+      "createdAt": "2026-12-02T01:46:03.824Z",
+      "expiresAt": "2026-12-04T01:46:03.824Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-12-02T01:46:03.824Z",
+      "tag": "design",
+      "tags": [
+        "design",
+        "culture"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-12-02T01:46:03.824Z"
+      }
+    },
+    {
+      "id": 1814822493,
+      "postUrl": "https://t.me/etresouverain/73125?single",
+      "source": {
+        "title": "etresouverain",
+        "handle": "etresouverain",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/L68a1gT61NRWA41TQI2Md0b7WY3Q6tafqY78ZdQyuO0ZVwVkJfQjWgT0LPMUARyCSve2KRTTx1rDXLR_UvHfeWiY9QXTyM0TZPKlNXfaogtmxDqoiCqk_qH8JC4zYJX7qRxwCwLrjuPNVFJsuSPzdML_UjeOgmmgHw51UJNONJJhTQ51WcR3UJGl9XDpYzulaV13XmVF9jHyMLY27K84X3uLEom0dxNBUSkRU5lmgUqSeYoX_1p3rs8hey_rguWmItyO5nr6G01Uyd8XSE_GspdkTCgloEUONB8iDJEgt-7l5WyWUBMKU6SwfCk1Yau6mBrcSo2y-rjMEtnlsP1O0w.jpg"
+      },
+      "sourceId": "fr:etresouverain",
+      "sourceCountryCode": "fr",
+      "contentType": "image",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/dbSyC7vTnUHt00XHS0QNkhfnFF268yAC8tRtRv1il46x00SaVlWSXSX4t4m7HuhO5oFmnrOg7Y1FzBsnSO28af1Ci0o9aIGiT-1-rSKvYxGem3oMRPun5vDnEDdR3EgTrFHNE-ANSciBW51rXJVDFPjz1ZkcmZthMyjhfiDupS_kt2LiG0DFXw4tjxsNDiYKGJJQU4NRaBhpvLWc9a6FK5K05SMJFQCrNZqbZuCKMRSMmES5CUVgsotvp2NCS4BJLMvE9ioJ_Ra4K7zjx_WXdute6MR4Paq0mTuaQyhqCwfla4sNjGxSMuiHY98G5ryA_8Df0bdL5OarZw0_PfV1Yw.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "Créateur : Les rappels, c’est sympa\n\nCertains te diront que tu n’es pas censé éprouver de sentiments négatifs et que tu n’en as pas.\n\nhttps://www.etresouverain.com/01/12/2026/createur-les-rappels-cest-sympa/",
+      "links": [
+        {
+          "label": "https://www.etresouverain.com/01/12/2026/createur-les-rappels-cest-sympa/",
+          "url": "https://www.etresouverain.com/01/12/2026/createur-les-rappels-cest-sympa/"
+        }
+      ],
+      "createdAt": "2026-12-02T01:45:55.258Z",
+      "expiresAt": "2026-12-04T01:45:55.258Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-12-02T01:45:55.258Z",
+      "tag": "transport_auto",
+      "tags": [
+        "transport_auto",
+        "auto"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-12-02T01:45:55.258Z"
+      }
+    },
+    {
+      "id": 2723389730,
+      "postUrl": "https://t.me/nouvelordre/52203?single",
+      "source": {
+        "title": "Nouvel Ordre Mondial",
+        "handle": "nouvelordre",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/OeBJjYeekCSJB44oPix_PuBEBzaKcIwzNQ6XVgxL-ECSg4sCqO7DGcVIUW1cTG2Tj2sktO4mEUvos_Y5aYIXdHhjnpmfnLQ79-eFnavPgtJrqBS3cUeODAZvDtlGw4ff88M_tPjY0DERePJi9D85eNfrhwntASZLEgABzNhZuN6tIAhjFuMrjMMeCyBRrVnkJaNkztBy7PLr43MPYkXPNPYGnVdzE41ilTc7uN_5s95CJYAW5CUcCgrexIvuLkiYxLFwgqwqKV5XBoZHWxxYodjhC1oHHc5qmas-sHbdvEQF-gFFqTiHH6HtK9ExAHwfcLBvv16HyNAj-Tr5soX9KQ.jpg"
+      },
+      "sourceId": "fr:nouvelordre",
+      "sourceCountryCode": "fr",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "https://www.nouvelordremondial.cc/2026/11/30/un-professeur-du-mit-les-collaborateurs-danthropic-parlent-ouvertement-de-renverser-le-gouvernement-americain-et-de-dominer-le-monde/",
+      "links": [
+        {
+          "label": "https://www.nouvelordremondial.cc/2026/11/30/un-professeur-du-mit-les-collaborateurs-danthropic-parlent-ouvertement-de-renverser-le-gouvernement-americain-et-de-dominer-le-monde/",
+          "url": "https://www.nouvelordremondial.cc/2026/11/30/un-professeur-du-mit-les-collaborateurs-danthropic-parlent-ouvertement-de-renverser-le-gouvernement-americain-et-de-dominer-le-monde/"
+        }
+      ],
+      "createdAt": "2026-12-02T01:46:50.738Z",
+      "expiresAt": "2026-12-04T01:46:50.738Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-12-02T01:46:50.738Z",
+      "tag": "transport_auto",
+      "tags": [
+        "transport_auto",
+        "auto"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-12-02T01:46:50.738Z"
+      }
+    },
+    {
+      "id": 3114808935,
+      "postUrl": "https://t.me/infolibre_fil_d_actus/97327?single",
+      "source": {
+        "title": "InfoLibre_Actualités",
+        "handle": "infolibre_fil_d_actus",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/VBEohlFXfxerH66KYEkaprqQFMYGmvjqcurlXNrvHcZS-EfjG2BcqMxAqmKdvhAuARf4f5ZHTZbAswH6YmywQg_ktJhpfevBjg8bqV-tuGgYvuLU9WtwQ7beminJiFJ2YYRPamBIIt6wM7VLd6oqi5iuRFIAAT3fYASYlvf0fyJB3CkgKustCgpDYGRhA4f15VqpIJyUfdm8X5iC33oTSAUG5BVOsPbwI9iS2yFDPnGMsNN70Sv7w1EMWgId0j3NEwVm-D6L1BEZ8FoXZf4NrSHj1CFq3pchYf45BJcZWA73ILwHIsUvO1tfb_R5iUgznQDgJR1oilcd583JiJbKsQ.jpg"
+      },
+      "sourceId": "fr:infolibre_fil_d_actus",
+      "sourceCountryCode": "fr",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "Israël : Eisenkot dit qu'il présentera un gouvernement \"rapidement\", après des accords avec ses alliés",
+      "links": [],
+      "createdAt": "2026-12-02T01:46:31.018Z",
+      "expiresAt": "2026-12-04T01:46:31.018Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-12-02T01:46:31.018Z",
+      "tag": "transport_auto",
+      "tags": [
+        "transport_auto",
+        "auto"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-12-02T01:46:31.018Z"
+      }
+    },
+    {
+      "id": 2853849476,
+      "postUrl": "https://t.me/fabroots/122071?single",
+      "source": {
+        "title": "Fab Roots infos 🔥🔥🔥",
+        "handle": "fabroots",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/nKog-U5WMU3ZjuOL_MLNPXkMC5jDlkRV8oXCaSI9Ft5FTVO3oAquj-xva8HPQYi-_chCfA2FKizzqk7KXCQl4Zou5KG5eaB3g_xUX2Y_layqNa3Af6OdrnU2MsBVpVh18NwtAlh4W3Uh5c2hnJCwpEHZc4_yKhZU9SXi_0aMGCpIeWGNNTg8vltRO06NgHPK8otwqinHLKRrENYme5p0PhCPJZW7OYQa9FUw7PLir_17SD020at0NCbOBawSOatHyQWVFE30Kh4UlwVetEaGcELo6eT4rf7EFItWSf4f1-BBOC0j6NAYo7d4NLl3lbn8eGzdRNNHTdLmZ-YIIzZf9w.jpg"
+      },
+      "sourceId": "fr:fabroots",
+      "sourceCountryCode": "fr",
+      "contentType": "video",
+      "media": [
+        {
+          "id": "video-1",
+          "kind": "video",
+          "url": "https://cdn4.telesco.pe/file/39686b751b.mp4?token=Hjstz5UdQmnmHvBwLc292PMYsHddJnIVX8Mr1O6i0UeXFmKxeIP6NtTtvobM_V12W75RksyyblzFxmG8ixKyB0YqPJVIaejxEUBe4CmsXTbNQ_mvaxbwicjikLwbnx2ZEC_TrqfIGqdLW8eyU4A5IBFaINrBHMha4NPCq9u26C8W-8ciff6QVM6BomM5Hxdb6mGkRIBL0pQMj_KkZaabxnwxopQ8zuJmFQsR19ugBJeie5ahA7Hu2emBv9O-SL8A8ZBpDqbYm60IM7b3aDrnpHEGJ1krQ6jPkh3rfcCYwqS3ihcOg0EXbLLFYLZoiynVR9Yc3CyyEqiCWSwC6tQI2Q",
+          "poster": null,
+          "mimeType": "video/mp4"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "🟧 🇫🇷 FRANCE · LE QUOTIDIEN\n📰 📥 @yuklavideolar_bot orqali yuklab olindi\n\n──────────\n📡 JujuNews\n\n#JujuNews #France",
+      "links": [
+        {
+          "label": "@yuklavideolar_bot",
+          "url": "https://t.me/yuklavideolar_bot"
+        }
+      ],
+      "createdAt": "2026-12-02T01:46:27.132Z",
+      "expiresAt": "2026-12-04T01:46:27.132Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-12-02T01:46:27.132Z",
+      "tag": "transport_auto",
+      "tags": [
+        "transport_auto",
+        "auto"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-12-02T01:46:27.132Z"
+      }
+    },
+    {
+      "id": 1585664222,
+      "postUrl": "https://t.me/chemtrails0/64397?single",
+      "source": {
+        "title": "Chemtrails",
+        "handle": "chemtrails0",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/pVC-VSScFdzX1iEgKL5qZEmcq9mAm1wxOTmD7lu4CdYnNaEjqKtJ4n74DgAjoahHl3RkshW4V5dhX53sl_uDr8B8P-NXJjrnXhqPL1WWurM0sTFPivGqooh6K0G3cMcRkxfUZPE8-zFzSllgK4qGWRHn23waUA3o8UCSo9QA3Mbj84NAMcqOJNg_QnpXb0ANysudetEe65cXv8PPjK8Pn5Zg0IRcX_NVdaWTDJfNdHlp5agSf0MJlxMtgayxAjkCSFl1mpkK2PLnLygV_UEeWoLKylT2n-mN3WVYZtajbD0HLohFG7b-_SeNC3akGwFJbF7Te-asLtNmo3Ix_HZAHg.jpg"
+      },
+      "sourceId": "fr:chemtrails0",
+      "sourceCountryCode": "fr",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "Terminator - 1984  À Los Angeles en 1984, un Terminator, cyborg surgi du futur, a pour mission d'exécuter Sarah Connor, une jeune femme dont l'enfant à naître doit sauver l'humanité. Kyle Reese, un résistant humain, débarque lui aussi pour combattre le robot…",
+      "links": [],
+      "createdAt": "2026-12-02T01:46:14.399Z",
+      "expiresAt": "2026-12-04T01:46:14.399Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-12-02T01:46:14.399Z",
+      "tag": "telegram_bots",
+      "tags": [
+        "telegram_bots",
+        "telegram"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-12-02T01:46:14.399Z"
+      }
+    },
+    {
+      "id": 1113110620,
+      "postUrl": "https://t.me/ceuxquinousgouvernement/105580?single",
+      "source": {
+        "title": "Ceux Qui Nous Gouverne---ment",
+        "handle": "ceuxquinousgouvernement",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/SNK2svnolOvmIhtAk4w_a7sj89RGddFYf76BQz7e7aobuLQgchZ_tb-o7kW1N7Wp4aNpYqqHv273Ek08tphBPRsSgSYh3SpJKK6quIPuFBLLCb-ePnFT3nRD-unSTFPpm_X0C_RKDGwIyVkpP4tjlpQOEHhfTW3e1pz2vXBulbK2pNKVpWhhn_DuZ_LqWV_Kx_r4hM-IxxEBtsU9axM1QI2Xe59S7sT4doGp0eTG-rog6ffFbblCtsncpPL_9PRuWsAsLMEO6vupGdBujIwJ-MeQDXyjJcm2mKmb06BTtw5JXpdcfggJpqM2tq0qllznkt4kAWY3UUUWZE_hPXbuvA.jpg"
+      },
+      "sourceId": "fr:ceuxquinousgouvernement",
+      "sourceCountryCode": "fr",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "Depuis LA LOI du 29 juin 2026 sur L'HYDROÉLECTRICITÉ\nla Commission européenne,\nqui CONTESTAIT la POSITION DOMINANTE de EDF\net l'absence de remise en concurrence des concessions échues.\n\nLa France a accepté qu'EDF mette \naux enchères 6 GW de CAPACITÉ hydroélectrique\npour 20 ans ouvrant au moins\n40 % des CAPACITÉS installées\nÀ D'AUTRES ACTEURS !\n\nhttps://lnkd.in/p/eY7j25CC\n-\n-\n-\n\"CONCURRENCE LIBRE ET NON FAUSSÉE\"\n[Mention retiré par la France du traité de Lisbonne de 2008]\n(Certains services publics (pouvoir régaliens pour dépendre de personnes) comme L'ÉNERGIE la moins chère d'Europe (47€ kwh) que fourni la France a l'obligation de vendre a 42€, 1/4 de sa production aux 130 acteurs (traders) alternatifs qui n'ont pas l'obligation d'investir dans les infrastructures, seulement de revendre avec une marge)\n\n2022 - \"Le coût de production de EDF est de 47€ du kilowatts heure (production, entretien, démontage, investissement,...)\"\n\"Vendu au consommateur 640€ du kilowatts heure sur le marché de l'énergie européen\"\n\nVidéo \nhttps://youtu.be/N3GeDOLvMYE?t=39m43s\n-\n-\n-\n2018 - ARTE Reportage \nMAIN BASSE SUR L'EAU PAR LES TRADERS (intermédiaires).\n\nVidéo\nhttps://youtu.be/xl98p9ck764\n-\n-\n-\n12/01/2023 -\nFabien GAY, sénateur :\nCONTRE LE MARCHÉ EUROPÉEN\nDE L'ÉLECTRICITÉ\net\ndes TRADERS (intermédiaires).\n\nGASELYS\nfiliale de trading d'ENGIE.\n\nEn 2021\n365€ millions de bénéfice\n\nEn 2022\n2 000 000 000€ de bénéfice \n\nVidéo \nhttps://youtu.be/fP6-ZrHjPIw?t=5m38s\n-\n-\n-\n18/07/2025 -\nCette COMMISSION d’enquête SÉNATORIALE (Fabien GAY)\na fait le travail \nque\nla COUR DES COMPTES\n(Pierre MOSCOVICI)\nN’A JAMAIS FAIT !\n\n211 milliards d’€\n1er budget de l’Etat !\nUn TRANSFERT d’argent public\nAU PRIVÉ\n\nSANS CONTRÔLE ni évaluation !\n\nMême LE PATRON DE TOTAL\nexplique que ce n’est pas normal ! \n\nVidéo \nhttps://x.com/platinium230/status/1946284467267436971\n-\n-\n-\n23/10/2012 - \n\"La France n'est plus un état.\nNous n'avons plus le pouvoir régalien,\nde battre monnaie,\nde faire les lois,\nde rendre justice,\nde décider de la paix ou de la guerre.\"\n\nMarie-France GARAUD\na été conseillère de Georges POMPIDOU lorsqu'il était Premier ministre puis Président de la République.\nEn 1981, elle a même été candidate à la présidence de la République.\n\nhttps://youtu.be/8CIueW1O7Xw?t=4m09s\n-\n-\n-\n2015 - Jacques ATTALI :\n\"VIVRE dans L'URGENCE PERMANENT \nc'est NORMAL\"\n\n\"Le principe de précaution\nc'est absurde\"\n\n\"Le président de la République\nn'as plus de pouvoir\"\n\n\"L'ÉTAT qui SORTIRA de L'ÉTAT D'URGENCE \nsera CONSIDÉRÉ COMME FAIBLE\"\n\nVidéo \nhttps://youtu.be/k1E2bX3Lh4g\n-\n-\n-\n2010 -\n\"Un JÉRUSALEM devenant\nLA CAPITALE de la PLANÈTE\nqui sera un jour UNIFIÉE autour \nd’un GOUVERNEMENT MONDIAL\"\n\nJacques ATTALI \nCONSEILLÉ SPÉCIAL\ndes PRÉSIDENTS de la république,\nMitterand\nChirac\nSarkozy\nHolland\nMacron\n\nPublic Sénat\nhttps://m.youtube.com/watch?v=D84_Kb2P6so&feature=emb_logo\n-\n-\n-\n2017 - MACRON :\n\"JE NE VAIS PAS DÉFENDRE les FRANÇAIS DEVANT BERLIN...\"\n\nVidéo \nhttps://youtu.be/715doRNXc2g?t=1m52s\n-\n-\n-\n2022 -\n\"L’Europe, ce SONT LES VALEURS du TALMUD\"\n\nUrsula VON DER LEYEN\nprésidente de la Commission européenne depuis 01/12/2019\n\nVidéo Ben-Gurion University\nhttps://youtu.be/QUBK3jdmw9k?t=15m29s\n-\n-\n-\nSuite\nhttps://t.me/ceuxquinousgouvernement/105228\n\n-",
+      "links": [
+        {
+          "label": "https://lnkd.in/p/eY7j25CC",
+          "url": "https://lnkd.in/p/eY7j25CC"
+        },
+        {
+          "label": "https://youtu.be/N3GeDOLvMYE?t=39m43s",
+          "url": "https://youtu.be/N3GeDOLvMYE?t=39m43s"
+        },
+        {
+          "label": "https://youtu.be/xl98p9ck764",
+          "url": "https://youtu.be/xl98p9ck764"
+        },
+        {
+          "label": "https://youtu.be/fP6-ZrHjPIw?t=5m38s",
+          "url": "https://youtu.be/fP6-ZrHjPIw?t=5m38s"
+        },
+        {
+          "label": "https://x.com/platinium230/status/1946284467267436971",
+          "url": "https://x.com/platinium230/status/1946284467267436971"
+        },
+        {
+          "label": "https://youtu.be/8CIueW1O7Xw?t=4m09s",
+          "url": "https://youtu.be/8CIueW1O7Xw?t=4m09s"
+        },
+        {
+          "label": "https://youtu.be/k1E2bX3Lh4g",
+          "url": "https://youtu.be/k1E2bX3Lh4g"
+        },
+        {
+          "label": "https://m.youtube.com/watch?v=D84_Kb2P6so&feature=emb_logo",
+          "url": "https://m.youtube.com/watch?v=D84_Kb2P6so&amp;feature=emb_logo"
+        },
+        {
+          "label": "https://youtu.be/715doRNXc2g?t=1m52s",
+          "url": "https://youtu.be/715doRNXc2g?t=1m52s"
+        },
+        {
+          "label": "https://youtu.be/QUBK3jdmw9k?t=15m29s",
+          "url": "https://youtu.be/QUBK3jdmw9k?t=15m29s"
+        },
+        {
+          "label": "https://t.me/ceuxquinousgouvernement/105228",
+          "url": "https://t.me/ceuxquinousgouvernement/105228"
+        }
+      ],
+      "createdAt": "2026-12-02T01:46:11.454Z",
+      "expiresAt": "2026-12-04T01:46:11.454Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-12-02T01:46:11.454Z",
+      "tag": "finance_investing",
+      "tags": [
+        "finance_investing",
+        "finance"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-12-02T01:46:11.454Z"
+      }
+    },
+    {
+      "id": 3904372852,
+      "postUrl": "https://t.me/actuintel/113179?single",
+      "source": {
+        "title": "Actu Intel - Info US et Internationale en Français",
+        "handle": "actuintel",
+        "verified": false,
+        "avatar": "https://cdn1.telesco.pe/file/IvOXuceIqpdZF-QuK7iiuiFn1IWhA1yS-KoDPsFPh5i7nIAgegUNviqSjJAp2ms210Kg-UGXTHNFYtR_76grdXCJ3J_ueJpJyPPhcsZYnvd39jiDprprWyBXjdAdhRTFAdWOKLhjcUxo9MtcdYsVhPZk_veyPUd1R7EwkpgRtKV7-HFHbxnQv3Uh4exKlSwJ7LqKyVrC4Sd6kkJfM0O2F8B36c435WYp8Sa7JwBdMAc4uWndqPNBm8bK23GSNX8JvRRGfU1JU-eTN2Zaj5OjorRzJ8VvdziY5XXYJd-a-Qs6id28gcDiSHpK9sRr7q22SXEuU6iVbUuoW2ECXhyqlQ.jpg"
+      },
+      "sourceId": "fr:actuintel",
+      "sourceCountryCode": "fr",
+      "contentType": "image",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn1.telesco.pe/file/cM9px-b7LU47FXlCcW5WHicktTLnhKZWYOc8syak4dcOMS8sHnY_-saa3d8t2hSQi5UCflBEGPsSywuAwA0S4OjlwzVE_zjx9o_7JwoypxnBQz6qF-dfXs_HqYdQdXivHBZA-LS2jja9-rMvDVy85tvTlmUJpkgcLYJaInCC-cYdQjH_zn4P9PHlq0N2cwxS0A0M2fAdQv9n_MeAZUW5pvIazpWPkMTje4VJjQm9SvPmjhTHa8x3nrthXCtmx1aucz8aVSa7GFey_SnWuHXSo3gJgMj24Xa9emm5NsjO4iCQGAhT8TQ2xHQE_6vdiwsMtYPak_YW0x2Ij_gYiIuMJw.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "SpaceX Super Intelligence :\n\nL'espace sera le lieu le plus intéressant d'un point de vue économique pour déployer des ressources de calcul. Nous sommes ravis de nous associer à NVIDIA afin de jeter les bases d'un calcul spatial à très grande échelle.\n\nhttps://x.com/SpaceXSI/status/2127749329909911850\n\n👉 Voir ce post : https://t.me/actuintel/113058",
+      "links": [
+        {
+          "label": "https://x.com/SpaceXSI/status/2127749329909911850",
+          "url": "https://x.com/SpaceXSI/status/2127749329909911850"
+        },
+        {
+          "label": "https://t.me/actuintel/113058",
+          "url": "https://t.me/actuintel/113058"
+        }
+      ],
+      "createdAt": "2026-12-02T01:46:03.824Z",
+      "expiresAt": "2026-12-04T01:46:03.824Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-12-02T01:46:03.824Z",
+      "tag": "space",
+      "tags": [
+        "space",
+        "science",
+        "electronics_pc",
+        "electronics"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-12-02T01:46:03.824Z"
+      }
+    },
+    {
+      "id": 2628574636,
+      "postUrl": "https://t.me/etresouverain/73124?single",
+      "source": {
+        "title": "etresouverain",
+        "handle": "etresouverain",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/L68a1gT61NRWA41TQI2Md0b7WY3Q6tafqY78ZdQyuO0ZVwVkJfQjWgT0LPMUARyCSve2KRTTx1rDXLR_UvHfeWiY9QXTyM0TZPKlNXfaogtmxDqoiCqk_qH8JC4zYJX7qRxwCwLrjuPNVFJsuSPzdML_UjeOgmmgHw51UJNONJJhTQ51WcR3UJGl9XDpYzulaV13XmVF9jHyMLY27K84X3uLEom0dxNBUSkRU5lmgUqSeYoX_1p3rs8hey_rguWmItyO5nr6G01Uyd8XSE_GspdkTCgloEUONB8iDJEgt-7l5WyWUBMKU6SwfCk1Yau6mBrcSo2y-rjMEtnlsP1O0w.jpg"
+      },
+      "sourceId": "fr:etresouverain",
+      "sourceCountryCode": "fr",
+      "contentType": "image",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/h85hjIPZYZDjZdYfzRkKAU9k4_lU7jB4ebLhUEIaHgtE9uhkp0eQdpXqSBfIgOkgoKGC63ptoeVIttZgTawUaoc8yQYVoSxNYspZW8-JfNjYyx0SzkvM63g-byhmm9PMTEb1C6jNtKQe9YPdjx0PMM-zg92R9_Kml1DYeECVwY84IBaLlZQpb3c9VCHRv35bt1NC8Cki0HDvnOX-5MZR3ONvOEUBGqxUrKcsNTQc8NnB9ZtinqlipDcUg6HvO5igcp2kVhH9seyDpwYxk_hpmpKeF_I2GbQ-SEHX0GOIiBqorECQvmHs1gncf4VLzRb9IqicbVVKyHk3TwEJJNrEaQ.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "Riches de par leur naissance\n\nBonjour, mes chers enfants bien-aimés ! Je souhaite aujourd’hui vous révéler un secret qui, en réalité, n’en est plus vraiment un pour ceux qui s’intéressent sérieusement à la question de la légitimité des actions des mondialistes à l’égard de l’humanité.\n\nhttps://www.etresouverain.com/01/12/2026/riches-de-par-leur-naissance/",
+      "links": [
+        {
+          "label": "https://www.etresouverain.com/01/12/2026/riches-de-par-leur-naissance/",
+          "url": "https://www.etresouverain.com/01/12/2026/riches-de-par-leur-naissance/"
+        }
+      ],
+      "createdAt": "2026-12-02T01:45:55.258Z",
+      "expiresAt": "2026-12-04T01:45:55.258Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-12-02T01:45:55.258Z",
+      "tag": "design",
+      "tags": [
+        "design",
+        "culture"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-12-02T01:45:55.258Z"
+      }
+    },
+    {
+      "id": 3278882715,
+      "postUrl": "https://t.me/nouvelordre/52202?single",
+      "source": {
+        "title": "Nouvel Ordre Mondial",
+        "handle": "nouvelordre",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/OeBJjYeekCSJB44oPix_PuBEBzaKcIwzNQ6XVgxL-ECSg4sCqO7DGcVIUW1cTG2Tj2sktO4mEUvos_Y5aYIXdHhjnpmfnLQ79-eFnavPgtJrqBS3cUeODAZvDtlGw4ff88M_tPjY0DERePJi9D85eNfrhwntASZLEgABzNhZuN6tIAhjFuMrjMMeCyBRrVnkJaNkztBy7PLr43MPYkXPNPYGnVdzE41ilTc7uN_5s95CJYAW5CUcCgrexIvuLkiYxLFwgqwqKV5XBoZHWxxYodjhC1oHHc5qmas-sHbdvEQF-gFFqTiHH6HtK9ExAHwfcLBvv16HyNAj-Tr5soX9KQ.jpg"
+      },
+      "sourceId": "fr:nouvelordre",
+      "sourceCountryCode": "fr",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "https://www.nouvelordremondial.cc/2026/11/30/le-nombre-de-deces-lies-au-virus-ebola-dans-lepidemie-galopante-au-congo-depasse-les-6-000-tandis-que-des-professionnels-de-sante-sont-pris-pour-cible/",
+      "links": [
+        {
+          "label": "https://www.nouvelordremondial.cc/2026/11/30/le-nombre-de-deces-lies-au-virus-ebola-dans-lepidemie-galopante-au-congo-depasse-les-6-000-tandis-que-des-professionnels-de-sante-sont-pris-pour-cible/",
+          "url": "https://www.nouvelordremondial.cc/2026/11/30/le-nombre-de-deces-lies-au-virus-ebola-dans-lepidemie-galopante-au-congo-depasse-les-6-000-tandis-que-des-professionnels-de-sante-sont-pris-pour-cible/"
+        }
+      ],
+      "createdAt": "2026-12-02T01:46:50.738Z",
+      "expiresAt": "2026-12-04T01:46:50.738Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-12-02T01:46:50.738Z",
+      "tag": "transport_auto",
+      "tags": [
+        "transport_auto",
+        "auto"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-12-02T01:46:50.738Z"
+      }
+    },
+    {
+      "id": 1239961518,
+      "postUrl": "https://t.me/infolibre_fil_d_actus/97326?single",
+      "source": {
+        "title": "InfoLibre_Actualités",
+        "handle": "infolibre_fil_d_actus",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/VBEohlFXfxerH66KYEkaprqQFMYGmvjqcurlXNrvHcZS-EfjG2BcqMxAqmKdvhAuARf4f5ZHTZbAswH6YmywQg_ktJhpfevBjg8bqV-tuGgYvuLU9WtwQ7beminJiFJ2YYRPamBIIt6wM7VLd6oqi5iuRFIAAT3fYASYlvf0fyJB3CkgKustCgpDYGRhA4f15VqpIJyUfdm8X5iC33oTSAUG5BVOsPbwI9iS2yFDPnGMsNN70Sv7w1EMWgId0j3NEwVm-D6L1BEZ8FoXZf4NrSHj1CFq3pchYf45BJcZWA73ILwHIsUvO1tfb_R5iUgznQDgJR1oilcd583JiJbKsQ.jpg"
+      },
+      "sourceId": "fr:infolibre_fil_d_actus",
+      "sourceCountryCode": "fr",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "Israël : Eisenkot dit avoir parlé à Trump et \"se réjouir de travailler en étroite collaboration\" avec lui",
+      "links": [],
+      "createdAt": "2026-12-02T01:46:31.018Z",
+      "expiresAt": "2026-12-04T01:46:31.018Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-12-02T01:46:31.018Z",
+      "tag": "design",
+      "tags": [
+        "design",
+        "culture"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-12-02T01:46:31.018Z"
+      }
+    },
+    {
+      "id": 3242031061,
+      "postUrl": "https://t.me/fabroots/122070?single",
+      "source": {
+        "title": "Fab Roots infos 🔥🔥🔥",
+        "handle": "fabroots",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/nKog-U5WMU3ZjuOL_MLNPXkMC5jDlkRV8oXCaSI9Ft5FTVO3oAquj-xva8HPQYi-_chCfA2FKizzqk7KXCQl4Zou5KG5eaB3g_xUX2Y_layqNa3Af6OdrnU2MsBVpVh18NwtAlh4W3Uh5c2hnJCwpEHZc4_yKhZU9SXi_0aMGCpIeWGNNTg8vltRO06NgHPK8otwqinHLKRrENYme5p0PhCPJZW7OYQa9FUw7PLir_17SD020at0NCbOBawSOatHyQWVFE30Kh4UlwVetEaGcELo6eT4rf7EFItWSf4f1-BBOC0j6NAYo7d4NLl3lbn8eGzdRNNHTdLmZ-YIIzZf9w.jpg"
+      },
+      "sourceId": "fr:fabroots",
+      "sourceCountryCode": "fr",
+      "contentType": "video",
+      "media": [
+        {
+          "id": "video-1",
+          "kind": "video",
+          "url": "https://cdn4.telesco.pe/file/ad8ce62c3b.mp4?token=MvcVfSkC8Qy2GNWXnoWooQ_bwdKXV78W0t8SQIgFlvOhivRxl4tPD1YphyRnuDoDeHUNb9Eq-o8pZURNTB7f5mzao4301ejf1GDAbdGWdV8hxMPE4mnD0P8usmmkDp-A62YM_bsV9McsoQqMZZAGqiSVzPgrSDLhLi2ZpDaXWHnWOEgIQe_ZX1aokXS3rmJ8uZhtfqmLVqilhB7uo4G6Y3-pXjLNSVZUMqnDeygxSkImfnchDH_cmI7JdcYCiGPfsE7zrOS03BIsoXrxiQSeAeV-uFMm6GAE0CxAnd-l5QtFBYrpCqgD8KJu472PLBpzcaqFxBp_jHFXl0m8ELAEuQ",
+          "poster": null,
+          "mimeType": "video/mp4"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "🟦 🇫🇷 FRANCE · POLITIQUE\n📰 🚨🚜 L’agricultrice Kyria INTERPELLÉE après avoir voulu déposer des DOLÉANCES à l’Assemblée nationale…\n\n❝ ! ❞\n\n──────────\n📡 🚜🇫🇷 Résistance Paysanne\n\n#JujuNews #France",
+      "links": [],
+      "createdAt": "2026-12-02T01:46:27.132Z",
+      "expiresAt": "2026-12-04T01:46:27.132Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-12-02T01:46:27.132Z",
+      "tag": "electronics_trends",
+      "tags": [
+        "electronics_trends",
+        "electronics"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-12-02T01:46:27.132Z"
+      }
+    },
+    {
+      "id": 3195767808,
+      "postUrl": "https://t.me/ceuxquinousgouvernement/105579?single",
+      "source": {
+        "title": "Ceux Qui Nous Gouverne---ment",
+        "handle": "ceuxquinousgouvernement",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/SNK2svnolOvmIhtAk4w_a7sj89RGddFYf76BQz7e7aobuLQgchZ_tb-o7kW1N7Wp4aNpYqqHv273Ek08tphBPRsSgSYh3SpJKK6quIPuFBLLCb-ePnFT3nRD-unSTFPpm_X0C_RKDGwIyVkpP4tjlpQOEHhfTW3e1pz2vXBulbK2pNKVpWhhn_DuZ_LqWV_Kx_r4hM-IxxEBtsU9axM1QI2Xe59S7sT4doGp0eTG-rog6ffFbblCtsncpPL_9PRuWsAsLMEO6vupGdBujIwJ-MeQDXyjJcm2mKmb06BTtw5JXpdcfggJpqM2tq0qllznkt4kAWY3UUUWZE_hPXbuvA.jpg"
+      },
+      "sourceId": "fr:ceuxquinousgouvernement",
+      "sourceCountryCode": "fr",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "https://lnkd.in/p/eDuznzM2",
+      "links": [
+        {
+          "label": "https://lnkd.in/p/eDuznzM2",
+          "url": "https://lnkd.in/p/eDuznzM2"
+        }
+      ],
+      "createdAt": "2026-12-02T01:46:11.454Z",
+      "expiresAt": "2026-12-04T01:46:11.454Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-12-02T01:46:11.454Z",
+      "tag": "transport_auto",
+      "tags": [
+        "transport_auto",
+        "auto"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-12-02T01:46:11.454Z"
+      }
+    },
+    {
+      "id": 1935678730,
+      "postUrl": "https://t.me/actuintel/113177?single",
+      "source": {
+        "title": "Actu Intel - Info US et Internationale en Français",
+        "handle": "actuintel",
+        "verified": false,
+        "avatar": "https://cdn1.telesco.pe/file/IvOXuceIqpdZF-QuK7iiuiFn1IWhA1yS-KoDPsFPh5i7nIAgegUNviqSjJAp2ms210Kg-UGXTHNFYtR_76grdXCJ3J_ueJpJyPPhcsZYnvd39jiDprprWyBXjdAdhRTFAdWOKLhjcUxo9MtcdYsVhPZk_veyPUd1R7EwkpgRtKV7-HFHbxnQv3Uh4exKlSwJ7LqKyVrC4Sd6kkJfM0O2F8B36c435WYp8Sa7JwBdMAc4uWndqPNBm8bK23GSNX8JvRRGfU1JU-eTN2Zaj5OjorRzJ8VvdziY5XXYJd-a-Qs6id28gcDiSHpK9sRr7q22SXEuU6iVbUuoW2ECXhyqlQ.jpg"
+      },
+      "sourceId": "fr:actuintel",
+      "sourceCountryCode": "fr",
+      "contentType": "text",
+      "media": [],
+      "hasMediaInOriginal": false,
+      "fallbackReason": null,
+      "text": "Warren Buffett, le sage milliardaire de l'investissement, s'éteint à l'âge de 96 ans\n\nWarren Buffett était devenu l'un des investisseurs les plus riches et les plus respectés au monde.\n\nL’« Oracle d’Omaha » était un fervent défenseur de la stratégie d’investissement dite du « buy-and-hold » (acheter et conserver).\n\nIl a investi dans un large éventail d’entreprises, allant de Coca-Cola aux ordinateurs IBM, en passant par les compagnies d’assurance, les groupes de médias, les chemins de fer et l’immobilier.\n\nBuffett s’était engagé à donner 99 % de sa fortune à des œuvres caritatives.\n\nhttps://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "links": [
+        {
+          "label": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+        }
+      ],
+      "createdAt": "2026-12-02T01:46:03.824Z",
+      "expiresAt": "2026-12-04T01:46:03.824Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-12-02T01:46:03.824Z",
+      "tag": "war",
+      "tags": [
+        "war",
+        "politics"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-12-02T01:46:03.824Z"
+      }
+    },
+    {
+      "id": 3254052803,
+      "postUrl": "https://t.me/etresouverain/73123?single",
+      "source": {
+        "title": "etresouverain",
+        "handle": "etresouverain",
+        "verified": false,
+        "avatar": "https://cdn4.telesco.pe/file/L68a1gT61NRWA41TQI2Md0b7WY3Q6tafqY78ZdQyuO0ZVwVkJfQjWgT0LPMUARyCSve2KRTTx1rDXLR_UvHfeWiY9QXTyM0TZPKlNXfaogtmxDqoiCqk_qH8JC4zYJX7qRxwCwLrjuPNVFJsuSPzdML_UjeOgmmgHw51UJNONJJhTQ51WcR3UJGl9XDpYzulaV13XmVF9jHyMLY27K84X3uLEom0dxNBUSkRU5lmgUqSeYoX_1p3rs8hey_rguWmItyO5nr6G01Uyd8XSE_GspdkTCgloEUONB8iDJEgt-7l5WyWUBMKU6SwfCk1Yau6mBrcSo2y-rjMEtnlsP1O0w.jpg"
+      },
+      "sourceId": "fr:etresouverain",
+      "sourceCountryCode": "fr",
+      "contentType": "image",
+      "media": [
+        {
+          "id": "image-1",
+          "kind": "image",
+          "url": "https://cdn4.telesco.pe/file/CSTTtvTFj39zmROfyaQ4Gatv11Yez3QD6T4-QeHhEokyTQ1DE9D53cdeYITu7ZkkGDmBeeP6fvq94eX3wpY4bdSRAQ0oNM_4PxSzvRlumZqvxLL5TlZPp2x1OwbNlevqb_kEXWPbeEI4EyY7OnuNK67drnaOdOkTvcq1xdIxSGvpKpj-q0yCPxMxOB7St2PkT9xQyOZdFi9mOyld8-rhx_scT498EColC2Ku1v31lG9x6AGcQ0S330-6PenPjrIvgYL5clCam7-vZ_QIkjfdteix-kDZos8XQIvBB51LMhzT1dxmELuq604akb4uMZE1lkfcyPowVyLnhQo4Ab_1Rg.jpg"
+        }
+      ],
+      "hasMediaInOriginal": true,
+      "fallbackReason": null,
+      "text": "Ascension et paysages en mutation\n\nBonjour à vous ! C’est de cœur à cœur que nous parlons en cet instant, je suis KejRaj ! La Terre est en pleine ascension.\n\nhttps://www.etresouverain.com/01/12/2026/ascension-et-paysages-en-mutation/",
+      "links": [
+        {
+          "label": "https://www.etresouverain.com/01/12/2026/ascension-et-paysages-en-mutation/",
+          "url": "https://www.etresouverain.com/01/12/2026/ascension-et-paysages-en-mutation/"
+        }
+      ],
+      "createdAt": "2026-12-02T01:45:55.258Z",
+      "expiresAt": "2026-12-04T01:45:55.258Z",
+      "ttlHours": 48,
+      "mediaRefreshedAt": "2026-12-02T01:45:55.258Z",
+      "tag": "transport_auto",
+      "tags": [
+        "transport_auto",
+        "auto"
+      ],
+      "addedBy": {
+        "telegramId": "system",
+        "username": "system"
+      },
+      "billing": {
+        "plan": "free",
+        "autopublishEnabled": true
+      },
+      "status": "published",
+      "role": "channel_owner",
+      "moderation": {
+        "status": "published",
+        "reason": null,
+        "reviewedAt": "2026-12-02T01:45:55.258Z"
       }
     }
   ]
