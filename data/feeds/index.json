@@ -1,142 +1,142 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T05:37:37.974Z",
+  "updatedAt": "2026-12-18T23:01:43.523Z",
   "countries": {
     "uz": {
       "code": "uz",
-      "posts": 305,
-      "chunks": 4,
+      "posts": 461,
+      "chunks": 5,
       "mode": "chunked",
       "path": "/feeds/uz.json",
-      "updatedAt": "2026-12-18T05:37:37.974Z"
+      "updatedAt": "2026-12-18T23:01:43.523Z"
     },
     "us": {
       "code": "us",
-      "posts": 769,
-      "chunks": 8,
+      "posts": 1098,
+      "chunks": 11,
       "mode": "chunked",
       "path": "/feeds/us.json",
-      "updatedAt": "2026-12-18T05:37:37.974Z"
+      "updatedAt": "2026-12-18T23:01:43.523Z"
     },
     "ua": {
       "code": "ua",
-      "posts": 96,
-      "chunks": 1,
-      "mode": "single",
+      "posts": 163,
+      "chunks": 2,
+      "mode": "chunked",
       "path": "/feeds/ua.json",
-      "updatedAt": "2026-12-18T05:37:37.974Z"
+      "updatedAt": "2026-12-18T23:01:43.523Z"
     },
     "tr": {
       "code": "tr",
-      "posts": 178,
-      "chunks": 2,
+      "posts": 394,
+      "chunks": 4,
       "mode": "chunked",
       "path": "/feeds/tr.json",
-      "updatedAt": "2026-12-18T05:37:37.974Z"
+      "updatedAt": "2026-12-18T23:01:43.523Z"
     },
     "ru": {
       "code": "ru",
-      "posts": 5407,
-      "chunks": 55,
+      "posts": 6963,
+      "chunks": 70,
       "mode": "chunked",
       "path": "/feeds/ru.json",
-      "updatedAt": "2026-12-18T05:37:37.974Z"
+      "updatedAt": "2026-12-18T23:01:43.523Z"
     },
     "kz": {
       "code": "kz",
-      "posts": 95,
-      "chunks": 1,
-      "mode": "single",
-      "path": "/feeds/kz.json",
-      "updatedAt": "2026-12-18T05:37:37.974Z"
-    },
-    "ir": {
-      "code": "ir",
-      "posts": 790,
-      "chunks": 8,
-      "mode": "chunked",
-      "path": "/feeds/ir.json",
-      "updatedAt": "2026-12-18T05:37:37.974Z"
-    },
-    "in": {
-      "code": "in",
-      "posts": 397,
-      "chunks": 4,
-      "mode": "chunked",
-      "path": "/feeds/in.json",
-      "updatedAt": "2026-12-18T05:37:37.974Z"
-    },
-    "de": {
-      "code": "de",
-      "posts": 2489,
-      "chunks": 25,
-      "mode": "chunked",
-      "path": "/feeds/de.json",
-      "updatedAt": "2026-12-18T05:37:37.974Z"
-    },
-    "cn": {
-      "code": "cn",
-      "posts": 1916,
-      "chunks": 20,
-      "mode": "chunked",
-      "path": "/feeds/cn.json",
-      "updatedAt": "2026-12-18T05:37:37.974Z"
-    },
-    "br": {
-      "code": "br",
-      "posts": 214,
-      "chunks": 3,
-      "mode": "chunked",
-      "path": "/feeds/br.json",
-      "updatedAt": "2026-12-18T05:37:37.974Z"
-    },
-    "it": {
-      "code": "it",
-      "posts": 352,
-      "chunks": 4,
-      "mode": "chunked",
-      "path": "/feeds/it.json",
-      "updatedAt": "2026-12-18T05:37:37.974Z"
-    },
-    "fr": {
-      "code": "fr",
       "posts": 187,
       "chunks": 2,
       "mode": "chunked",
+      "path": "/feeds/kz.json",
+      "updatedAt": "2026-12-18T23:01:43.523Z"
+    },
+    "ir": {
+      "code": "ir",
+      "posts": 1372,
+      "chunks": 14,
+      "mode": "chunked",
+      "path": "/feeds/ir.json",
+      "updatedAt": "2026-12-18T23:01:43.523Z"
+    },
+    "in": {
+      "code": "in",
+      "posts": 649,
+      "chunks": 7,
+      "mode": "chunked",
+      "path": "/feeds/in.json",
+      "updatedAt": "2026-12-18T23:01:43.523Z"
+    },
+    "de": {
+      "code": "de",
+      "posts": 2592,
+      "chunks": 26,
+      "mode": "chunked",
+      "path": "/feeds/de.json",
+      "updatedAt": "2026-12-18T23:01:43.523Z"
+    },
+    "cn": {
+      "code": "cn",
+      "posts": 3147,
+      "chunks": 32,
+      "mode": "chunked",
+      "path": "/feeds/cn.json",
+      "updatedAt": "2026-12-18T23:01:43.523Z"
+    },
+    "br": {
+      "code": "br",
+      "posts": 243,
+      "chunks": 3,
+      "mode": "chunked",
+      "path": "/feeds/br.json",
+      "updatedAt": "2026-12-18T23:01:43.523Z"
+    },
+    "it": {
+      "code": "it",
+      "posts": 487,
+      "chunks": 5,
+      "mode": "chunked",
+      "path": "/feeds/it.json",
+      "updatedAt": "2026-12-18T23:01:43.523Z"
+    },
+    "fr": {
+      "code": "fr",
+      "posts": 221,
+      "chunks": 3,
+      "mode": "chunked",
       "path": "/feeds/fr.json",
-      "updatedAt": "2026-12-18T05:37:37.974Z"
+      "updatedAt": "2026-12-18T23:01:43.523Z"
     },
     "my": {
       "code": "my",
-      "posts": 45,
+      "posts": 61,
       "chunks": 1,
       "mode": "single",
       "path": "/feeds/my.json",
-      "updatedAt": "2026-12-18T05:37:37.974Z"
+      "updatedAt": "2026-12-18T23:01:43.523Z"
     },
     "id": {
       "code": "id",
-      "posts": 437,
-      "chunks": 5,
+      "posts": 508,
+      "chunks": 6,
       "mode": "chunked",
       "path": "/feeds/id.json",
-      "updatedAt": "2026-12-18T05:37:37.974Z"
+      "updatedAt": "2026-12-18T23:01:43.523Z"
     },
     "eg": {
       "code": "eg",
-      "posts": 78,
-      "chunks": 1,
-      "mode": "single",
+      "posts": 111,
+      "chunks": 2,
+      "mode": "chunked",
       "path": "/feeds/eg.json",
-      "updatedAt": "2026-12-18T05:37:37.974Z"
+      "updatedAt": "2026-12-18T23:01:43.523Z"
     },
     "ae": {
       "code": "ae",
-      "posts": 293,
-      "chunks": 3,
+      "posts": 423,
+      "chunks": 5,
       "mode": "chunked",
       "path": "/feeds/ae.json",
-      "updatedAt": "2026-12-18T05:37:37.974Z"
+      "updatedAt": "2026-12-18T23:01:43.523Z"
     }
   }
 }
